@@ -7,6 +7,7 @@ export interface ServiceData {
   aboutImage?: string;
   aboutTitle: string;
   aboutDesc: string;
+  heroCtaText?: string;
   servicesHeading?: string;
   servicesSubheading?: string;
   longContentHtml?: string;
@@ -246,6 +247,7 @@ export const SERVICES_DATABASE: Record<string, ServiceData> = {
     aboutImage: '/abt-img/flipkart-web-about.png',
     aboutTitle: 'What Are Flipkart Account Management Services?',
     aboutDesc: 'Flipkart account management is a done-for-you marketplace management service in which an experienced team handles the day-to-day operational work inside your Flipkart Seller Hub account. This can include product listings, Flipkart SEO, advertising, inventory coordination, orders, returns, pricing, promotions and account-health monitoring. You remain the account owner and retain control of your business. EcomVanta manages the repetitive operational work, identifies issues and helps keep the account organised and performance-focused.',
+    heroCtaText: 'Talk to Our Flipkart Team →',
     servicesHeading: 'Our Flipkart Seller Account Management Services',
     longContentHtml: `
 <h2>How Our Flipkart Account Management Process Works</h2>
@@ -701,6 +703,7 @@ export const SERVICES_DATABASE: Record<string, ServiceData> = {
     aboutImage: '/myntra/Myntra Seller Account Setup & Onboarding.webp',
     aboutTitle: 'What Do Myntra Seller Account Management Services Include?',
     aboutDesc: 'Myntra is a curated, brand-focused marketplace with catalogue requirements built around styles and size-level inventory. Managing a Myntra account therefore involves more than uploading product listings. Accurate product data, stock availability by size, order processing, returns and sale planning all need regular attention. EcomVanta is an independent e-commerce agency. We support your operations through the Myntra Partner Portal; we are not affiliated with Myntra and do not represent Myntra’s official customer-support team.',
+    heroCtaText: 'Request a Free Account Audit',
     servicesHeading: 'What We Manage on Your Myntra Seller Account',
     longContentHtml: `
 <h2>How Our Myntra Account Management Process Works</h2>
@@ -833,6 +836,7 @@ export const SERVICES_DATABASE: Record<string, ServiceData> = {
     aboutImage: '/images/Etsy/Why Work with an Etsy Account Manager.webp',
     aboutTitle: 'Professional Etsy Shop Management Services for Sellers',
     aboutDesc: 'Running an Etsy shop involves more than uploading products. Search visibility, listing quality, advertising spend, inventory levels and buyer messages all need regular attention. Our Etsy shop management services put these tasks in the hands of a team that manages them every day.',
+    heroCtaText: 'Get an Etsy Store Consultation',
     servicesHeading: 'Our Etsy Account Management Services',
     longContentHtml: `
 <h2>What Etsy Account Management Includes</h2>
@@ -1104,6 +1108,7 @@ export const SERVICES_DATABASE: Record<string, ServiceData> = {
     aboutImage: '/home-img/Product Catalogue Creation & Management.webp',
     aboutTitle: 'Professional E-commerce Product Listing and Catalogue Management Services',
     aboutDesc: 'A product listing is the page customers see. Catalogue management covers the information behind that page, including SKUs, attributes, variations, images and prices, all of which must remain accurate as your product range grows. Our product listing and catalogue management services are available as a one-time project for a product launch or as an ongoing service as you add products. Each marketplace has its own listing requirements. Amazon maps products to categories and identifiers, Flipkart reviews new listings through a quality-check process, Meesho groups products into catalogues, and Myntra structures listings around styles and sizes. We begin with a master sheet containing your product information and adapt it to each marketplace’s template. This helps maintain consistency and reduce avoidable listing rejections.',
+    heroCtaText: 'Request a Free Listing Audit Call',
     servicesHeading: 'What Is Included in Our Product Listing Services?',
     longContentHtml: `
 <h2>Product Listing Services for Different Marketplaces</h2>
@@ -1184,13 +1189,13 @@ export const SERVICES_DATABASE: Record<string, ServiceData> = {
 
 <h2>Get Started with Our Product Listing Services</h2>
 <p>Share your product sheet or a list of your best-selling products, and let us know which marketplaces are most important to your business. We will review the information, identify the first improvements and share the proposed scope and cost.</p>
+<p><a href="#audit">Request a Free Listing Audit Call</a> <a href="https://wa.me/918787249407?text=Hi%20EcomVanta%2C%20I%20want%20to%20enquire%20about%20E-commerce%20Product%20Listing%20Services">WhatsApp: +91 878 724 9407</a></p>
 <ul>
   <li><strong>Phone and WhatsApp:</strong> <a href="tel:+918787249407">+91 878 724 9407</a></li>
   <li><strong>Email:</strong> <a href="mailto:ecomvanta40@gmail.com">ecomvanta40@gmail.com</a></li>
   <li><strong>Hours:</strong> Monday to Saturday, 10:00 AM to 7:00 PM</li>
   <li><strong>Location:</strong> New Delhi, India</li>
 </ul>
-<p><a href="#audit">Request a Free Listing Audit Call</a> <a href="https://wa.me/918787249407?text=Hi%20EcomVanta%2C%20I%20want%20to%20enquire%20about%20E-commerce%20Product%20Listing%20Services">WhatsApp: +91 878 724 9407</a></p>
 `.trim(),
     servicesGrid: [
       {

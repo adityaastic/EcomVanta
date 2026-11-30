@@ -169,7 +169,7 @@ export default function DynamicServicePage({ fixedSlug }: { fixedSlug?: string }
                     onClick={() => setPopupOpen(true)}
                     className="ecomvantaPulseBtn px-7 py-4 rounded-full bg-gradient-to-r from-[#0066FF] to-[#0052cc] text-white font-extrabold text-sm shadow-xl shadow-blue-500/25 hover:from-[#0052cc] hover:to-[#003d99] cursor-pointer transition-all duration-300"
                   >
-                    Request a Free Account Audit Call
+                    {serviceData?.heroCtaText || 'Request a Free Account Audit Call'}
                   </button>
                   <a
                     href={`https://wa.me/918787249407?text=${encodeURIComponent(`Hi EcomVanta, I want to enquire about ${formattedTitle}`)}`}
