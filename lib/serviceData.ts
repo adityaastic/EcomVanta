@@ -692,46 +692,573 @@ export const SERVICES_DATABASE: Record<string, ServiceData> = {
 
   'myntra-account-management-services': {
     slug: 'myntra-account-management-services',
-    badge: 'Premium Fashion & Lifestyle',
-    title: 'Myntra Account Management Services',
-    subtitle: 'Elevate your apparel, footwear, and accessory brand on India’s top fashion marketplace with curated listings and EORS campaign strategy.',
+    badge: 'EcomVanta · Fashion, Footwear & Lifestyle Marketplace Operations',
+    title: 'Myntra Seller Account Management Services in India',
+    seoTitle: 'Myntra Seller Account Management Services | EcomVanta',
+    metaDescription: 'Myntra seller account management in India for catalogue, size-level inventory, orders, returns, sale planning and ads. Contact EcomVanta.',
+    subtitle: 'EcomVanta provides Myntra seller account management services for fashion, footwear and lifestyle brands. We support day-to-day marketplace operations, including catalogue management, style and size data, inventory updates, order monitoring, returns, pricing, sale-event planning and advertising. Based in New Delhi, our team helps you manage these activities while you retain ownership and control of your seller account.',
     heroImage: '/myntra/about (8).webp',
     aboutImage: '/myntra/Myntra Seller Account Setup & Onboarding.webp',
-    aboutTitle: 'Dominate Fashion & Lifestyle on Myntra',
-    aboutDesc: 'Myntra is India’s premier destination for style. We ensure your brand complies with strict catalog guidelines, lifestyle imagery standards, and participates in blockbuster sales events.',
+    aboutTitle: 'What Do Myntra Seller Account Management Services Include?',
+    aboutDesc: 'Myntra is a curated, brand-focused marketplace with catalogue requirements built around styles and size-level inventory. Managing a Myntra account therefore involves more than uploading product listings. Accurate product data, stock availability by size, order processing, returns and sale planning all need regular attention. EcomVanta is an independent e-commerce agency. We support your operations through the Myntra Partner Portal; we are not affiliated with Myntra and do not represent Myntra’s official customer-support team.',
+    servicesHeading: 'What We Manage on Your Myntra Seller Account',
+    longContentHtml: `
+<h2>How Our Myntra Account Management Process Works</h2>
+<ol>
+  <li>We begin by reviewing your recent sales, return reasons, size-level inventory, advertising performance and any issues visible in the Partner Portal.</li>
+  <li>We share a prioritised action plan with the proposed scope, responsibilities and service fee before work begins.</li>
+  <li>Once approved, we work through the agreed priorities, which may include catalogue corrections, inventory coordination, return-related actions and advertising improvements.</li>
+  <li>We manage the agreed activities on an ongoing basis and share performance updates against the metrics established at the start of the engagement.</li>
+</ol>
+
+<h2>Myntra Account Management Pricing</h2>
+<p>Our service fee depends on the size of your catalogue, the number of style and size-level SKUs, the advertising support required and the level of order and returns assistance. We provide a quotation after reviewing your account and requirements.</p>
+<p>The following expenses are generally separate from EcomVanta’s management fee. Please confirm the applicable charges for your account before starting:</p>
+<ul>
+  <li>Marketplace commissions, logistics fees, return-related charges and applicable taxes charged by Myntra.</li>
+  <li>Advertising budget payable to Myntra.</li>
+  <li>Photography, model, packaging and other production costs, unless specifically included in the agreed scope.</li>
+</ul>
+<p>Consider the break-even point before choosing an account-management service. For example, if the monthly management fee is ₹15,000 and your contribution margin is 15% after product costs and marketplace-related expenses, you would need approximately ₹1,00,000 in additional sales to generate ₹15,000 in contribution. This is an illustration, not a sales or profit guarantee.</p>
+
+<h2>Myntra Seller Support vs. an Account Management Agency</h2>
+<p>For an individual issue, such as a payment query or a listing-related question, use the support options available in the Myntra Partner Portal. An account management agency is more relevant when you need ongoing help with catalogue updates, size-level inventory, returns analysis, claims, sale preparation and advertising. If these activities take significant time away from your team’s core work, outsourcing them may be worth considering. Brands with a small catalogue and sufficient in-house capacity may prefer to manage the account themselves.</p>
+
+<h2>Is EcomVanta’s Myntra Account Management Service Right for Your Brand?</h2>
+<h3>Our services may be suitable if:</h3>
+<ul>
+  <li>You already sell on Myntra, or are preparing to apply, and need operational support.</li>
+  <li>You want better visibility into return reasons and the styles or sizes contributing to returns.</li>
+  <li>Your team needs support with catalogue maintenance, size-level inventory and sale-event preparation.</li>
+</ul>
+
+<h3>Our services may not be suitable if:</h3>
+<ul>
+  <li>You do not have the required brand rights or authorisation. We cannot create or provide trademark ownership or brand authorisation on your behalf.</li>
+  <li>You expect guaranteed sales, rankings, account approval or a fixed approval timeline. Results and decisions depend on your products, pricing, inventory, marketplace policies and Myntra’s review.</li>
+  <li>You are looking to buy reviews or use fake feedback. EcomVanta does not provide or recommend such practices.</li>
+</ul>
+
+<h2>Also Selling on Shopify or Meesho?</h2>
+<p>Many brands sell through multiple channels, including Myntra, <a href="/shopify-store-management-services">Shopify</a> and <a href="/meesho-account-management-services">Meesho</a>. EcomVanta also provides <a href="/shopify-store-management-services">Shopify store support</a> and <a href="/meesho-account-management-services">Meesho seller-account services</a>. Where suitable, consistent product, style and size data can help streamline catalogue management across these channels.</p>
+
+<h2>Contact EcomVanta for Myntra Account Management</h2>
+<p>Call or WhatsApp EcomVanta on <a href="tel:+918787249407">+91 878 724 9407</a> to discuss Myntra seller account management services.</p>
+<ul>
+  <li><strong>Email:</strong> <a href="mailto:ecomvanta40@gmail.com">ecomvanta40@gmail.com</a></li>
+  <li><strong>Business Hours:</strong> Monday to Saturday, 10:00 AM to 7:00 PM</li>
+  <li><strong>Location:</strong> New Delhi, India</li>
+</ul>
+<p><strong>Security Notice:</strong> This is EcomVanta’s contact number, not Myntra customer care. Never share your Partner Portal password or OTP with anyone claiming to represent Myntra.</p>
+
+<h2>Get Your Myntra Seller Account Reviewed</h2>
+<p>Share your recent sales data, return reasons and size-level inventory details, and tell us which styles or operational issues need attention. EcomVanta will review the information, suggest practical next steps and provide a quotation based on the agreed scope.</p>
+<p><a href="#audit">Request a Free Account Audit</a> <a href="https://wa.me/918787249407?text=Hi%20EcomVanta%2C%20I%20want%20to%20enquire%20about%20Myntra%20Account%20Management">WhatsApp: +91 878 724 9407</a></p>
+`.trim(),
     servicesGrid: [
       {
         icon: '/Platform expertise.png',
-        title: 'Seller Onboarding & Curation',
-        desc: 'Brand gate approvals, style code allocation, and brand registry approval.',
+        title: 'Seller Onboarding and Brand Approval',
+        desc: 'We help you prepare and review the documents commonly required during seller onboarding, which may include GST details, PAN, bank proof, authorised-signatory information and documents establishing your rights to sell the brand. Brand owners and resellers may need different supporting documents. We check for inconsistencies across the documents and help prepare the application. Final approval rests solely with Myntra, and the applicable requirements may change. We confirm the current requirements through the Partner Portal before proceeding.',
+      },
+      {
+        icon: '/brand-img/inventory-management.png',
+        title: 'Fulfilment Model Assessment',
+        desc: 'The available fulfilment arrangements and their requirements may vary by seller and can change. We review the options shown in your Partner Portal, assess your warehouse and dispatch capabilities, and help you evaluate which model is operationally suitable. The final selection should be based on the current terms applicable to your account.',
       },
       {
         icon: '/content-creation.png',
-        title: 'Fashion Catalog & Style Tags',
-        desc: 'Attributes, fabric specs, color swatches, model size guides, and HD lifestyle shots.',
+        title: 'Catalogue, Style Data and Product Listing',
+        desc: 'Our Myntra listing support covers product titles, attributes, fabric and material details, colour information, size charts, model measurements and product images, in line with the requirements available to your account. We also help organise style-level and size-level SKU data so that product information and inventory are mapped consistently. Accurate mapping makes it easier to maintain stock records and investigate size-related returns.',
       },
       {
         icon: '/planning.png',
-        title: 'Inventory & Warehouse Sync',
-        desc: 'JIT (Just In Time) and PPMP (Partner Portal Marketplace Model) inventory fulfillment.',
+        title: 'Size-Level Inventory and Order Management',
+        desc: 'We monitor inventory at the size level, review stock availability and track order status and dispatch timelines. We also flag low-stock sizes, inventory mismatches and products that may need replenishment or attention, helping reduce avoidable cancellations and missed sales opportunities.',
+      },
+      {
+        icon: '/brand-img/policy.png',
+        title: 'Returns, Claims and Issue Resolution',
+        desc: 'We review return data and identify recurring reasons, such as size or fit concerns, product information gaps and listing-image issues. Where appropriate, we recommend updates to size charts, product descriptions and images. We also help prepare and submit claims for eligible damaged, incorrect or disputed returns, using the supporting evidence and process required by the Partner Portal. Example for illustration only: if a seller receives 2,000 orders in a month and 30% are returned, that represents 600 returned orders. If the return rate later falls to 25%, the number of returns would be 500—100 fewer, assuming the order volume remains unchanged. Actual results depend on the products, customers and operational factors.',
+      },
+      {
+        icon: '/brand-img/spending.png',
+        title: 'Pricing, End of Reason Sale (EORS) and Event Planning',
+        desc: 'We help plan pricing, stock availability and participation in Myntra sale events, including the End of Reason Sale (EORS), subject to the dates and terms announced by Myntra. Before participating, we review the proposed discounts against product costs, marketplace charges and your target contribution margin. Our focus is on commercially sensible participation rather than discounts alone.',
       },
       {
         icon: '/financial-analysis.png',
-        title: 'Myntra Ads & Visibility',
-        desc: 'Targeted fashion banners, brand days, and End of Reason Sale (EORS) promotions.',
+        title: 'Myntra Ads and Product Visibility',
+        desc: 'We support the setup, monitoring and optimisation of advertising campaigns available to your seller account. We review campaign spend and attributed sales, assess performance by product or style, and recommend budget adjustments where appropriate. Advertising charges are paid to Myntra and are separate from EcomVanta’s management fee.',
       },
-    ],
-    advantages: [
       {
-        icon: '/css/Special expertise (2).png',
-        title: 'Fashion Algorithm Mastery',
-        desc: 'Curated style indexing ensuring top spots in category trends.',
+        icon: '/brand-img/report.png',
+        title: 'Monthly Performance Reporting',
+        desc: 'You receive a monthly report covering sales performance, returns and their reasons, size-level inventory, advertising spend and key priorities for the following month.',
       },
     ],
+    advantages: [],
     faqs: [
       {
+        question: 'What is the contact number for Myntra account management services?',
+        answer: 'You can call or WhatsApp EcomVanta on +91 878 724 9407, Monday to Saturday, from 10:00 AM to 7:00 PM. Ask to speak with the Myntra account-management team.',
+      },
+      {
+        question: 'Is EcomVanta Myntra’s official support team?',
+        answer: 'No. EcomVanta is an independent e-commerce agency and is not part of Myntra. We provide account-management assistance with the access you authorise. For official marketplace support or Partner Portal tickets, use Myntra’s own support channels.',
+      },
+      {
         question: 'Can any brand sell on Myntra?',
-        answer: 'Myntra has a curated onboarding process. We help submit brand portfolios and secure fast-track approvals for quality brands.',
+        answer: 'Seller and brand approval is subject to Myntra’s onboarding requirements and review. Applicants may need GST, PAN, bank details and proof of brand ownership or authorisation. EcomVanta can help prepare and review the application, but Myntra makes the final decision.',
+      },
+      {
+        question: 'How long does Myntra seller onboarding take?',
+        answer: 'The timeline can vary depending on the completeness of your documents and Myntra’s review process. We can review your documents and highlight apparent gaps, but we cannot guarantee an approval date.',
+      },
+      {
+        question: 'Do you also provide Meesho account setup and Shopify store services?',
+        answer: 'Yes. EcomVanta also provides <a href="/meesho-account-management-services">Meesho seller-account setup</a> and <a href="/shopify-store-management-services">Shopify store support</a>. Contact our team to discuss the scope of work and the services required.',
+      },
+    ],
+  },
+
+  'etsy-account-management-services': {
+    slug: 'etsy-account-management-services',
+    badge: 'EcomVanta · Professional Etsy Shop Management',
+    title: 'Etsy Account Management Services',
+    seoTitle: 'Etsy Account Management Services | EcomVanta',
+    metaDescription: 'Etsy account management services by EcomVanta: shop setup, Etsy SEO, listing optimization, ads and order support. Get an Etsy store consultation today.',
+    subtitle: "Professional Etsy shop management support for sellers looking to manage and grow their marketplace business. EcomVanta's Etsy account management services cover everything between a new seller account and a busy, well-run shop: setup, Etsy SEO, listing optimization, ads, orders and customer support. A dedicated Etsy account manager handles the daily work, so you can spend your time on products.",
+    heroImage: '/images/Etsy/Etsy Seller Account Management .webp',
+    aboutImage: '/images/Etsy/Why Work with an Etsy Account Manager.webp',
+    aboutTitle: 'Professional Etsy Shop Management Services for Sellers',
+    aboutDesc: 'Running an Etsy shop involves more than uploading products. Search visibility, listing quality, advertising spend, inventory levels and buyer messages all need regular attention. Our Etsy shop management services put these tasks in the hands of a team that manages them every day.',
+    servicesHeading: 'Our Etsy Account Management Services',
+    longContentHtml: `
+<h2>What Etsy Account Management Includes</h2>
+<ul>
+  <li>Seller account setup and shop configuration</li>
+  <li>Etsy SEO, keyword research and listing optimization</li>
+  <li>Product upload and catalog management</li>
+  <li>Etsy Ads management and campaign optimization</li>
+  <li>Order, inventory and customer support coordination</li>
+  <li>Performance monitoring and regular reporting</li>
+</ul>
+
+<h3>Who needs professional Etsy management?</h3>
+<p>Sellers who are short on time, struggling to improve their visibility in Etsy search, or preparing to expand their product range can benefit from professional management. If listings receive few views, advertising delivers unclear returns, or buyer messages are piling up, a structured management approach can help.</p>
+
+<h3>New sellers vs existing Etsy sellers</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Comparison Factor</th>
+      <th>New sellers</th>
+      <th>Existing sellers</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Starting point</strong></td>
+      <td>No shop or a freshly opened one</td>
+      <td>Live shop with listings and sales history</td>
+    </tr>
+    <tr>
+      <td><strong>What we focus on</strong></td>
+      <td>Account setup, shop branding, first optimized listings</td>
+      <td>Store audit, listing rewrites, ads and catalog growth</td>
+    </tr>
+    <tr>
+      <td><strong>Main goal</strong></td>
+      <td>Launch correctly and get found</td>
+      <td>Raise visibility, conversion and order efficiency</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Our Etsy SEO and Product Listing Optimization Process</h2>
+<p>Etsy SEO works best as a repeatable process, not a one-time edit. This is how we handle it for every shop.</p>
+
+<h3>Etsy Keyword Research and Competitor Analysis</h3>
+<p>We study how buyers search for your products and which terms competing shops in your niche rank for. From this we build a keyword set for each listing, split between high-intent search terms and more specific long-tail phrases.</p>
+
+<h3>Product Titles, Tags and Attributes Optimization</h3>
+<p>We write clear, natural-sounding titles that lead with the most relevant keyword. We use all 13 available tag slots with relevant, distinct phrases and complete applicable listing attributes to help shoppers find products through relevant searches and filters.</p>
+
+<h3>Product Descriptions and Category Optimization</h3>
+<p>We write descriptions that answer buyer questions first, covering materials, size, use, care, personalization and shipping. We also check that every product sits in the most relevant category.</p>
+
+<h3>Listing Performance Monitoring</h3>
+<p>After optimization, we monitor views, favorites, clicks and orders for each listing. For listings that underperform, we may test revised titles, tags or photos. Strong-performing listings can provide useful insights for improving the wider catalog.</p>
+
+<h2>How Our Etsy Account Management Process Works</h2>
+<p>Our process has three stages, keeping you informed about the work taking place in your shop and the reasons behind it.</p>
+<ol>
+  <li><strong>Initial Etsy Store Audit</strong> — We review your shop, listings, keywords, photos, policies, ads and order flow. You get a short list of what is working, what is holding the shop back and what we recommend first.</li>
+  <li><strong>Account Setup and Listing Optimization</strong> — We address the essentials, complete or correct the shop configuration, and optimize priority listings. New sellers begin with account setup and their first listings.</li>
+  <li><strong>Ongoing Store Management and Reporting</strong> — Once the foundation is in place, we manage day-to-day shop activities, including listings, ads, orders, inventory and buyer messages. You receive regular reports on listing performance, advertising results and recommended next steps.</li>
+</ol>
+
+<h2>Why Choose EcomVanta for Etsy Account Management?</h2>
+<ul>
+  <li><strong>Dedicated account management:</strong> one point of contact who knows your shop, products and goals.</li>
+  <li><strong>Structured marketplace operations:</strong> clear checklists for setup, listings, ads and orders, so nothing depends on memory.</li>
+  <li><strong>Listing and catalog support:</strong> new uploads, rewrites and catalog cleanups handled by the same team.</li>
+  <li><strong>Performance monitoring:</strong> regular checks on views, clicks, conversion rates and advertising results.</li>
+  <li><strong>Transparent reporting:</strong> plain reports that show what was done and what we plan next.</li>
+</ul>
+
+<h2>Who Can Benefit from Our Etsy Management Services?</h2>
+<h3>New Etsy Sellers</h3>
+<p>If you are opening a shop, we handle account setup, policies, branding and your first optimized listings, so you launch on solid ground.</p>
+
+<h3>Handmade Product Businesses</h3>
+<p>Jewelry, home décor, candles, textiles and other handmade businesses benefit from listings that clearly explain materials, production methods and personalization options, while keeping production timelines and inventory in view.</p>
+
+<h3>Digital Product Sellers</h3>
+<p>Sellers of printables, templates, planners and digital downloads benefit from keyword-focused listings, clear file-delivery information and a catalog structure that can scale as their product range grows.</p>
+
+<h3>Established Etsy Store Owners</h3>
+<p>If your shop is already making sales, we audit its current performance, refresh underperforming listings, optimize advertising and take routine tasks off your plate.</p>
+
+<h3>Brands Expanding to International Marketplaces</h3>
+<p>Brands adding Etsy to other marketplaces get consistent product data, search-ready listings and order handling that fits international buyers.</p>
+
+<h2>Etsy Account Management Pricing and Service Packages</h2>
+<p>Every Etsy shop is different. Pricing depends on catalog size, the level of advertising support required and the volume of orders to coordinate. The packages below outline our service structure.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Launch</th>
+      <th>Growth</th>
+      <th>Full Management</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Best for</strong></td>
+      <td>New sellers</td>
+      <td>Live shops needing more visibility</td>
+      <td>Busy shops that want hands-off operations</td>
+    </tr>
+    <tr>
+      <td><strong>Account setup and shop configuration</strong></td>
+      <td>Included</td>
+      <td>Review only</td>
+      <td>Included</td>
+    </tr>
+    <tr>
+      <td><strong>Store audit</strong></td>
+      <td>Basic</td>
+      <td>Detailed</td>
+      <td>Detailed</td>
+    </tr>
+    <tr>
+      <td><strong>Etsy SEO and listing optimization</strong></td>
+      <td>First listings</td>
+      <td>Priority listings</td>
+      <td>Full catalog</td>
+    </tr>
+    <tr>
+      <td><strong>Product upload and catalog management</strong></td>
+      <td>Included</td>
+      <td>Included</td>
+      <td>Ongoing</td>
+    </tr>
+    <tr>
+      <td><strong>Etsy Ads management</strong></td>
+      <td>Not included</td>
+      <td>Included</td>
+      <td>Included</td>
+    </tr>
+    <tr>
+      <td><strong>Order and inventory support</strong></td>
+      <td>Not included</td>
+      <td>Optional</td>
+      <td>Included</td>
+    </tr>
+    <tr>
+      <td><strong>Customer support coordination</strong></td>
+      <td>Not included</td>
+      <td>Optional</td>
+      <td>Included</td>
+    </tr>
+    <tr>
+      <td><strong>Reporting</strong></td>
+      <td>One-time</td>
+      <td>Monthly</td>
+      <td>Monthly with review call</td>
+    </tr>
+    <tr>
+      <td><strong>Pricing</strong></td>
+      <td>Custom quote</td>
+      <td>Custom quote</td>
+      <td>Custom quote</td>
+    </tr>
+  </tbody>
+</table>
+<p>Share your shop link and product count, and we will provide a clear quotation following an initial store review.</p>
+<p><a href="#quote">Get an Etsy Store Consultation</a></p>
+
+<h2>Get Professional Etsy Account Management Support from EcomVanta</h2>
+<p>Whether you are opening your first shop or trying to get more from an existing one, our team can review where you stand and recommend a clear plan. Tell us about your products and goals, and we will show you what EcomVanta's Etsy account management services can do for your shop.</p>
+<ul>
+  <li>A review of your shop, listings and keywords</li>
+  <li>Clear priorities for setup, SEO and listing optimization</li>
+  <li>A package recommendation that fits your catalog</li>
+</ul>
+<p><a href="#audit">Get an Etsy Store Consultation</a></p>
+`.trim(),
+    servicesGrid: [
+      {
+        icon: '/images/Etsy/Etsy Seller Registration Services.png',
+        title: 'Etsy Seller Account Setup and Shop Configuration',
+        desc: 'We help set up your seller account and configure key shop details, including your shop name, policies, shipping profiles, payment and tax information, banner and About section. A well-organized setup helps you meet platform requirements and gives buyers confidence in your shop from day one.',
+      },
+      {
+        icon: '/images/Etsy/Shop Setup & Branding.png',
+        title: 'Etsy Shop Management and Store Optimization',
+        desc: "Our Etsy account manager looks after your shop's day-to-day presentation, including sections, featured items, shop announcements, policies and branding. We review the storefront regularly to keep it consistent, up to date and easy to browse on mobile and desktop.",
+      },
+      {
+        icon: '/brand-img/dashboard.png',
+        title: 'Etsy SEO and Keyword Research',
+        desc: "Etsy search visibility depends in part on how well listings match buyers' search terms. Our Etsy SEO services begin with keyword research for your products and niche. We then map relevant terms to each listing to help your products reach shoppers searching for them.",
+      },
+      {
+        icon: '/images/Etsy/Product Listing Optimisation.png',
+        title: 'Etsy Product Listing Optimization',
+        desc: 'We optimize titles, tags, attributes, descriptions and categories for existing listings. Our Etsy listing optimization services also include guidance on photo order and image alt text, helping shoppers understand each product and making listing information clearer.',
+      },
+      {
+        icon: '/brand-img/report.png',
+        title: 'Etsy Product Upload and Catalog Management',
+        desc: 'We upload new products individually or in bulk, including product details, variations, pricing and shipping settings. As your catalog grows, we help keep it organized, review outdated listings and manage renewals or updates where needed.',
+      },
+      {
+        icon: '/images/Etsy/Promoted Listings & Ads.png',
+        title: 'Etsy Ads Management and Campaign Optimization',
+        desc: 'We plan Etsy Ads around your budget and promising listings, then monitor campaign performance and make adjustments. Our aim is to use your advertising budget thoughtfully and focus on listings that show potential to convert.',
+      },
+      {
+        icon: '/images/Etsy/Order & Inventory Support.png',
+        title: 'Etsy Order and Inventory Management',
+        desc: 'We track incoming orders, help maintain accurate stock counts and flag low inventory early. These steps can help reduce overselling, dispatch delays and cancellations, which can affect the buyer experience and shop performance.',
+      },
+      {
+        icon: '/images/Etsy/Customer Service Handling.png',
+        title: 'Etsy Customer Support and Order Coordination',
+        desc: 'We help respond to buyer messages, coordinate order-related questions with you and follow up on delivery issues. Prompt, courteous communication can support a better buyer experience and encourage repeat purchases.',
+      },
+    ],
+    advantages: [],
+    faqs: [
+      {
+        question: 'What are Etsy account management services?',
+        answer: 'Etsy account management services provide hands-on support for running your Etsy shop. They can include shop setup, Etsy SEO, listing optimization, product uploads, advertising, order and inventory coordination, and buyer messages, handled by an account manager on your behalf.',
+      },
+      {
+        question: 'What does an Etsy account manager do?',
+        answer: "An Etsy account manager supports your shop's day-to-day operations. This may include optimizing listings, adding products, managing Etsy Ads, tracking orders and inventory, responding to buyer messages and reporting on performance.",
+      },
+      {
+        question: 'Can you help me set up a new Etsy seller account?',
+        answer: 'Yes. We help with account setup and shop configuration, including your shop name, policies, shipping profiles, branding and initial listings. You provide the information and documents required by Etsy.',
+      },
+      {
+        question: 'Do you offer Etsy SEO services?',
+        answer: 'Yes. Our Etsy SEO services include keyword research, competitor analysis and optimization of listing titles, tags, attributes, descriptions and categories.',
+      },
+      {
+        question: 'How is Etsy listing optimization different from uploading products?',
+        answer: 'Uploading adds a product to your shop. Listing optimization improves how clearly and effectively that product is presented to shoppers through relevant keywords, tags, photos and descriptions, with the aim of improving search visibility and conversion.',
+      },
+      {
+        question: 'Can you manage Etsy Ads for my shop?',
+        answer: 'Yes. We set up campaigns based on your budget and selected listings, monitor performance and make adjustments to help use your advertising spend more effectively. Results will vary.',
+      },
+      {
+        question: 'Do you work with both handmade and digital product sellers?',
+        answer: 'Yes. We work with handmade product businesses, digital product sellers, new shops and established stores.',
+      },
+      {
+        question: 'Can I see what is being done in my shop?',
+        answer: 'Yes. You receive regular reports covering listing performance, ads and the actions taken, along with recommended next steps.',
+      },
+      {
+        question: 'Can results be guaranteed?',
+        answer: "No marketplace service can guarantee sales or search rankings. Results depend on factors such as your products, pricing, competition, customer demand and Etsy's search systems. We focus on the areas we can influence and report transparently on progress.",
+      },
+    ],
+  },
+
+  'ecommerce-product-listing-services': {
+    slug: 'ecommerce-product-listing-services',
+    badge: 'EcomVanta · Multi-Marketplace Master Catalogue & Listing Management',
+    title: 'E-commerce Product Listing Services',
+    seoTitle: 'E-commerce Product Listing Services in India | EcomVanta',
+    metaDescription: 'E-commerce product listing services for Amazon, Flipkart, Meesho and Myntra: listing creation, bulk upload, A+ content and catalog management.',
+    subtitle: 'E-commerce product listing services cover every step involved in turning a product into a live, searchable and approved marketplace listing. This includes titles, descriptions, images, categories, attributes, variations and bulk uploads. EcomVanta creates listings for Amazon, Flipkart, Meesho and Myntra using a well-organised master catalogue. We adapt the information to each marketplace’s requirements while keeping your product details consistent across platforms.',
+    heroImage: '/home-img/Product Listing Optimization.webp',
+    aboutImage: '/home-img/Product Catalogue Creation & Management.webp',
+    aboutTitle: 'Professional E-commerce Product Listing and Catalogue Management Services',
+    aboutDesc: 'A product listing is the page customers see. Catalogue management covers the information behind that page, including SKUs, attributes, variations, images and prices, all of which must remain accurate as your product range grows. Our product listing and catalogue management services are available as a one-time project for a product launch or as an ongoing service as you add products. Each marketplace has its own listing requirements. Amazon maps products to categories and identifiers, Flipkart reviews new listings through a quality-check process, Meesho groups products into catalogues, and Myntra structures listings around styles and sizes. We begin with a master sheet containing your product information and adapt it to each marketplace’s template. This helps maintain consistency and reduce avoidable listing rejections.',
+    servicesHeading: 'What Is Included in Our Product Listing Services?',
+    longContentHtml: `
+<h2>Product Listing Services for Different Marketplaces</h2>
+
+<h3>Amazon Product Listing Services</h3>
+<p>We provide listing creation, bulk uploads, optimisation, variation setup and A+ Content support for Amazon.in. We also help with GTIN-related queries, including exemption applications, and catalogue clean-up for duplicate or suppressed ASINs. Our process takes account of Amazon’s applicable title requirements, including the 75-character limit introduced for relevant categories on 27 July 2026. For more details, see our dedicated <a href="/amazon-product-listing-catalogue-services">Amazon Product Listing Services page</a>.</p>
+
+<h3>Flipkart Product Listing Services</h3>
+<p>Branded products may require brand approval on Flipkart, so we check the approval status before creating listings. We build listings through Seller Hub and Catalog Manager and prepare the required attributes, images and HSN details. We also review common quality-check issues, such as missing mandatory attributes, brand or MRP mismatches, and image-related errors. Bulk-upload options are used for larger product ranges where available.</p>
+
+<h3>Meesho Product Listing Services</h3>
+<p>On Meesho, a catalogue generally groups related products within the same category and can be uploaded individually or in bulk using the relevant category sheet. Meesho indicates that a catalogue may take approximately 72 hours to go live after upload. Although Meesho advertises 0% commission, sellers should also account for shipping charges, applicable GST on shipping and return-shipping fees. We help structure catalogues and pricing with these costs in mind. We also check images for issues such as watermarks or text that may lead to rejection.</p>
+
+<h3>Myntra Product Listing Services</h3>
+<p>Myntra is a curated, brand-led marketplace with a style- and size-based listing structure. We prepare the required fashion attributes, fabric details, size charts, model measurements and image sets, and map your SKUs to Myntra’s style codes. Brand approval is subject to Myntra’s decision. For ongoing support with activities such as returns and sale events, explore our <a href="/myntra-account-management-services">Myntra Account Management Services</a>.</p>
+
+<h2>Our E-commerce Product Listing Process</h2>
+<ol>
+  <li><strong>Product Data Collection</strong> — We collect your product sheet, brand details, barcodes, tax information, images and supporting details for any product claims. During the initial review, we identify missing information and let you know what is needed before the listing work begins.</li>
+  <li><strong>Keyword Research and Content Preparation</strong> — We research relevant search phrases for each marketplace and prepare titles, bullet points and descriptions for your approval. For image-led categories, we also plan the required image set at this stage.</li>
+  <li><strong>Product Listing Creation and Upload</strong> — We create the listings and upload them individually or in bulk. We begin with a small sample batch for your review and approval. Once approved, we proceed with the remaining catalogue.</li>
+  <li><strong>Quality Checks and Listing Updates</strong> — We review each upload against the marketplace’s error reports, correct issues and provide a record of the listings that have gone live. We also update listings when prices, stock levels or marketplace requirements change.</li>
+</ol>
+
+<h2>Product Categories We Support</h2>
+<p>We work with sellers across the following categories. Before listing, we confirm whether any category-specific licence, documentation or marketplace approval is required:</p>
+<ul>
+  <li>Fashion, apparel and footwear</li>
+  <li>Jewellery and fashion accessories</li>
+  <li>Home, kitchen and furnishings</li>
+  <li>Beauty and personal care</li>
+  <li>Electronics accessories</li>
+  <li>Toys, baby and children’s products</li>
+  <li>Food, dry fruits and wellness products</li>
+  <li>Industrial and B2B products</li>
+</ul>
+<p>Categories such as food, supplements, cosmetics and electronics may require additional documents, licences or compliance information, such as an FSSAI licence where applicable. We check these requirements during the audit, as the necessary approvals and documents must be in place before a listing can go live.</p>
+
+<h2>Product Listing Management vs. Account Management</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Comparison Factor</th>
+      <th>Product listing management</th>
+      <th>Account management</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Focus</strong></td>
+      <td>The product page: titles, images, attributes, variations and uploads</td>
+      <td>The business: orders, returns, advertising, pricing and account health</td>
+    </tr>
+    <tr>
+      <td><strong>Work style</strong></td>
+      <td>A one-time project or an ongoing service as the catalogue grows</td>
+      <td>A continuing monthly service</td>
+    </tr>
+    <tr>
+      <td><strong>Best suited for</strong></td>
+      <td>Launching products, migrating a product range or improving existing listings</td>
+      <td>Businesses that need day-to-day marketplace account management</td>
+    </tr>
+    <tr>
+      <td><strong>Reporting</strong></td>
+      <td>A record of listings created, updated and corrected</td>
+      <td>Sales, returns, advertising spend and account priorities</td>
+    </tr>
+  </tbody>
+</table>
+<p>Many sellers begin with listing services and add account management once their catalogue is organised. If you need day-to-day marketplace support, explore our <a href="/amazon-seller-account-management-services">Amazon</a>, <a href="/flipkart-account-management-services">Flipkart</a>, <a href="/meesho-account-management-services">Meesho</a> and <a href="/myntra-account-management-services">Myntra Account Management Services</a>.</p>
+
+<h2>Why Choose EcomVanta for Product Listing Services?</h2>
+<p>We build catalogues from a master sheet to help keep product information consistent across marketplaces. We prepare content according to each platform’s applicable requirements and review those requirements before starting a project. We share a sample batch before proceeding with the full catalogue, so you can review the work. We also maintain a record of the listings we create or update. We do not buy or fabricate reviews, and we do not make unsupported claims about your products.</p>
+
+<h2>Our Product Listing Portfolio and Case Studies</h2>
+<p>The best way to assess listing quality is to review an example. During an audit call, we can walk you through the structure of a completed listing, including its title, bullet points, image set, attributes and variations. You can request a sample from a category similar to yours. Results depend on factors such as the product, price, reviews, stock availability and competition; therefore, we do not promise specific rankings or sales figures.</p>
+
+<h2>Get Started with Our Product Listing Services</h2>
+<p>Share your product sheet or a list of your best-selling products, and let us know which marketplaces are most important to your business. We will review the information, identify the first improvements and share the proposed scope and cost.</p>
+<ul>
+  <li><strong>Phone and WhatsApp:</strong> <a href="tel:+918787249407">+91 878 724 9407</a></li>
+  <li><strong>Email:</strong> <a href="mailto:ecomvanta40@gmail.com">ecomvanta40@gmail.com</a></li>
+  <li><strong>Hours:</strong> Monday to Saturday, 10:00 AM to 7:00 PM</li>
+  <li><strong>Location:</strong> New Delhi, India</li>
+</ul>
+<p><a href="#audit">Request a Free Listing Audit Call</a> <a href="https://wa.me/918787249407?text=Hi%20EcomVanta%2C%20I%20want%20to%20enquire%20about%20E-commerce%20Product%20Listing%20Services">WhatsApp: +91 878 724 9407</a></p>
+`.trim(),
+    servicesGrid: [
+      {
+        icon: '/brand-img/writer.png',
+        title: 'Product Title and Description Writing',
+        desc: 'We write clear, informative titles that help customers identify a product at a glance. Our descriptions answer common pre-purchase questions about size, material, usage, care and package contents. Because each marketplace has its own content limits, we follow the applicable format and character limits. For Amazon India, we also account for the title and Item Highlights requirements applicable to the relevant category. We avoid keyword stuffing and prioritise clarity.',
+      },
+      {
+        icon: '/brand-img/dashboard.png',
+        title: 'Marketplace Keyword Research and Optimisation',
+        desc: 'We research the phrases customers use when searching on each marketplace. We then place relevant, high-intent keywords in titles, bullet points, attributes and backend fields wherever the platform allows. We prioritise specific buyer-intent phrases over overly broad terms to help attract more relevant traffic.',
+      },
+      {
+        icon: '/content-creation.png',
+        title: 'Product Image Editing and Optimisation',
+        desc: 'We clean up, crop and retouch product photos and prepare the image set required by each marketplace. This may include a compliant main image, additional angles, detail shots, size or dimension graphics, and lifestyle images where permitted. Image specifications vary by marketplace and category, so we check the current requirements in your seller panel before preparing the files. Where appropriate, we provide high-resolution images of at least 1,000 × 1,000 pixels. We do not add watermarks, prices or promotional text to the main image.',
+      },
+      {
+        icon: '/brand-img/data.png',
+        title: 'Product Category and Attribute Mapping',
+        desc: 'A product placed in the wrong category may be difficult for customers to find, while missing attributes can lead to listing rejection. We select the appropriate category and product type, complete all mandatory and relevant attributes, and map your product data to each marketplace’s template. We also include tax details, such as HSN and GST information, wherever applicable.',
+      },
+      {
+        icon: '/brand-img/inventory-management.png',
+        title: 'Product Variations and Catalogue Creation',
+        desc: 'We group sizes, colours and pack options according to each marketplace’s requirements. On Amazon, this may involve parent and child ASINs; on Myntra, style and size-level details; and on Meesho, related products grouped within a catalogue. Correct variation mapping helps keep related product options organised and makes it easier for customers to choose.',
+      },
+      {
+        icon: '/brand-img/report.png',
+        title: 'Bulk Product Upload and Listing Management',
+        desc: 'For large product ranges, we use each marketplace’s bulk-upload tools, including category templates in Amazon Seller Central, Excel templates in Flipkart Catalog Manager and category sheets in the Meesho Supplier Panel. We complete the templates, run the available validations, correct rejected rows and re-upload the data until the batch is processed successfully. We can also keep your catalogue updated as prices, stock and product content change.',
+      },
+      {
+        icon: '/abt-img/Amazon A+ Content creation.png',
+        title: 'A+ Content Creation for Amazon',
+        desc: 'For eligible registered brands enrolled in Amazon Brand Registry, we plan and create A+ Content using accurate product information. This may include comparison charts, feature modules, lifestyle images and brand-story sections. Amazon controls Brand Registry eligibility and content approval, so we check your brand’s status and applicable requirements before starting.',
+      },
+      {
+        icon: '/brand-img/policy.png',
+        title: 'Product Listing Quality Checks and Error Resolution',
+        desc: 'Before and after uploading, we review listings against the marketplace’s requirements and our quality checklist. This includes category selection, attributes, image compliance, price, MRP and applicable tax details. If a listing is rejected, suppressed or returned during a quality check, we review the stated reason, correct the relevant information and resubmit it where possible. We also maintain a change log for your reference.',
+      },
+    ],
+    advantages: [],
+    faqs: [
+      {
+        question: 'Which marketplaces do you create listings for?',
+        answer: 'We create and upload product listings for Amazon, Flipkart, Meesho and Myntra. If you sell on other platforms, please mention them during the audit call so we can discuss the requirements.',
+      },
+      {
+        question: 'How long does it take to list my products?',
+        answer: 'The timeline depends on the number of SKUs, the quality of your product data and images, and how quickly you approve the sample batch. Marketplace review times also vary and may take a day or two, or longer when brand approval is required. We provide an estimated timeline after the initial audit.',
+      },
+      {
+        question: 'Can you do bulk product uploads for a large catalogue?',
+        answer: 'Yes. Bulk uploads are a core part of our service. We use the relevant marketplace templates, run the available validations, correct errors and re-upload the data as required.',
+      },
+      {
+        question: 'Do I need to provide product images?',
+        answer: 'Providing product images is helpful. If your existing photos need improvement, we can edit them to meet the applicable marketplace requirements. If new photos are required, we can share a shot list or discuss the photography scope separately.',
+      },
+      {
+        question: 'Do you handle brand approval and barcodes?',
+        answer: 'We can help prepare the documents and applications required for brand approval and GTIN exemptions, and explain what each marketplace requires. The marketplace makes the final decision. We cannot create or provide a trademark or brand authorisation that you do not own or hold.',
+      },
+      {
+        question: 'Will you guarantee better rankings or sales?',
+        answer: 'No. We do not guarantee rankings or sales. We commit to the agreed listing scope, quality checks and a record of the work completed.',
       },
     ],
   },
