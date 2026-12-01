@@ -1,7 +1,16 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { buildNextMetadataForRoute } from '@/lib/seoServer';
+import { SERVICES_DATABASE } from '@/lib/serviceData';
 import SeoJsonLd from '@/components/SeoJsonLd';
+
+export const revalidate = 300;
+
+export function generateStaticParams() {
+  return Object.keys(SERVICES_DATABASE)
+    .filter((slug) => slug !== 'amazon-seller-account-management-services')
+    .map((serviceSlug) => ({ serviceSlug }));
+}
 
 export async function generateMetadata({
   params,
