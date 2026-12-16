@@ -340,7 +340,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'ecommerce-account-management',
     title: 'eCommerce Account Management: What Does an Account Manager Actually Do?',
     category: 'eCommerce',
-    image: '/blog/images/ecom-into.png',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/ecommerce-account-management-cover.jpg',
     imageAlt: 'eCommerce Account Management workflow and seller dashboard',
     imageTitle: 'eCommerce Account Management by EcomVanta',
     imageCaption: 'End-to-end marketplace account management drives sustained GMV growth across Amazon, Flipkart, and Blinkit.',
@@ -386,86 +386,295 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     }),
   },
   {
-    id: '2',
-    slug: 'how-to-sell-on-ajio-seller-registration-guide',
-    title: 'How to Sell on AJIO: Complete Seller Registration and Account Setup Guide',
-    category: 'Ajio',
-    image: '/blog/images/ajio-into.png',
-    imageAlt: 'How to Sell on AJIO Seller Registration Guide',
-    imageTitle: 'AJIO Seller Onboarding & Registration Guide',
-    author: 'Arvind Ajmera',
-    authorRole: 'Fashion Marketplace Consultant',
-    date: 'August 22, 2026',
-    publishedAt: '2026-08-22T10:00:00.000Z',
-    updatedAt: '2026-09-10T10:00:00.000Z',
+    id: "2",
+    slug: "how-to-sell-on-ajio-seller-registration-guide",
+    title: "How to Sell on AJIO in 2027: A Step-by-Step Guide for Indian Brands",
+    category: "Ajio",
+    image: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-ajio-seller-registration-guide-cover.jpg",
+    imageAlt: "How to Sell on AJIO in 2027 Seller Registration Guide",
+    imageTitle: "How to Sell on AJIO in 2027",
+    author: "Arvind Ajmera",
+    authorRole: "Fashion Marketplace Consultant",
+    date: "August 22, 2026",
+    publishedAt: "2026-08-22T10:00:00.000Z",
+    updatedAt: "2026-12-16T07:30:00.000Z",
     status: 'published',
     showToc: true,
-    tags: ['AJIO Seller Registration', 'Fashion eCommerce', 'Reliance Retail', 'Apparel Onboarding'],
-    relatedSlugs: ['how-to-sell-on-myntra-seller-onboarding-guide', 'ecommerce-account-management'],
-    excerpt: 'Step-by-step tutorial on registering as a brand partner on AJIO, listing catalog products, and scaling fashion sales.',
-    content: `<h2>Why Fashion &amp; Lifestyle Brands Must Sell on AJIO</h2>
-<p><strong>AJIO</strong> is Reliance Retail’s premier digital fashion powerhouse, attracting millions of trend-conscious shoppers across Tier 1, Tier 2, and Tier 3 cities in India. Through our <a href="/ajio-seller-onboarding-services">AJIO Seller Onboarding Services</a>, fashion and D2C apparel brands can fast-track their vendor approval.</p>
-<h2>Documents Required for AJIO Seller Registration</h2>
+    tags: ["AJIO Seller Registration", "Fashion eCommerce", "Reliance Retail", "Apparel Onboarding"],
+    relatedSlugs: ["how-to-sell-on-myntra-seller-onboarding-guide", "ecommerce-account-management"],
+    excerpt: "To sell on AJIO you need a regular GSTIN, a PAN, a bank account and either a registered trademark or a brand authorisation letter. Here is the complete 2027 step-by-step guide.",
+    content: `<blockquote><p><strong>Quick answer:</strong> To sell on AJIO you need a regular GSTIN, a PAN, a bank account and either a registered trademark or a brand authorisation letter. You register your interest on AJIO Seller Central (<a href="https://seller.ajio.com" target="_blank" rel="noopener noreferrer">seller.ajio.com</a>), get reviewed by the onboarding team, sign the seller agreement, upload your catalogue and start fulfilling orders. AJIO does not publish its commission, so you agree it during onboarding.</p></blockquote>
+
+<h2>Key Takeaways</h2>
 <ul>
-  <li>Active GSTIN Certificate and PAN Card of the business entity.</li>
-  <li>Trademark Registration Certificate or official Brand Authorization Letter.</li>
-  <li>Cancelled cheque and bank account verification details.</li>
-  <li>High-resolution brand lookbook and SKU catalog sheet with HSN codes.</li>
+  <li>AJIO is brand-led and curated. A regular GSTIN and brand proof are non-negotiable.</li>
+  <li>Composition-scheme GST is not accepted.</li>
+  <li>AJIO buys your goods and sells to shoppers (a B2B2C model), with JIT and dropship fulfilment options.</li>
+  <li>Commission is negotiated, not listed. Third-party estimates vary widely, so get your rate in writing.</li>
+  <li>Approval time is not published. Reports range from about one to five weeks.</li>
 </ul>
-<h2>Step-by-Step AJIO Onboarding Process</h2>
-<h3>Step 1: Brand Evaluation &amp; Portal Application</h3>
-<p>Submit your brand profile, category mix, and price range for curation approval by the AJIO category merchandising team.</p>
-<h3>Step 2: Model Shoot &amp; Cataloging Guidelines</h3>
-<p>AJIO enforces strict visual merchandising standards. Ensure your product photography follows AJIO's background, pose, and lighting specifications before uploading master catalog templates.</p>
-<p>Need help getting approved? Explore our <a href="/myntra-account-management-services">Myntra &amp; Fashion Portal Management</a> or <a href="/contact-us">book a free fashion onboarding consultation</a> today.</p>`,
-    link: '/blogs/how-to-sell-on-ajio-seller-registration-guide',
+
+<h2>Is AJIO Right for Your Brand?</h2>
+<p>AJIO is a Reliance Retail fashion and lifestyle marketplace built around brands rather than anonymous resellers. It suits you if you own a brand or are an authorised distributor, sell genuine products within India, and sit in categories such as fashion, footwear, beauty, home, luggage or Indian crafts.</p>
+<p>It is a weaker fit if you sell unbranded goods, cannot show brand rights, or only have composition-scheme GST.</p>
+
+<h2>What You Need Before You Apply</h2>
+<ul>
+  <li>Regular GSTIN</li>
+  <li>PAN card</li>
+  <li>Bank account with KYC (a cancelled cheque is standard)</li>
+  <li>Trademark certificate, or brand authorisation letter if you are a retailer or distributor</li>
+  <li>Company details, registered address and fulfilment centre address</li>
+  <li>CIN and TAN, if your entity has them</li>
+</ul>
+<p><strong>Tip:</strong> the name and details on your PAN, GST and bank account should match exactly. Mismatches are a common reason applications stall.</p>
+
+<h2>How to Sell on AJIO, Step by Step</h2>
+<ol>
+  <li><strong>Step 1: Register your interest.</strong> Go to <a href="https://seller.ajio.com" target="_blank" rel="noopener noreferrer">seller.ajio.com</a> and submit your business and brand details. There is no separate public sign-up form for a different seller type. Everything starts here.</li>
+  <li><strong>Step 2: Speak with the onboarding team.</strong> AJIO reviews your brand fit and, if approved, shares the seller agreement.</li>
+  <li><strong>Step 3: Read the agreement properly.</strong> Check commission or margin, logistics charges, return and RTO charges, payment cycle and any exclusivity terms before signing.</li>
+  <li><strong>Step 4: Choose your fulfilment model.</strong> Covered in the next section.</li>
+  <li><strong>Step 5: Build your catalogue.</strong> Once your account is active you can create listings one at a time or in bulk with the Excel/CSV template.</li>
+  <li><strong>Step 6: Process orders.</strong> Orders appear on the seller portal. Pick, pack and mark them Ready for Dispatch within the cut-off, and AJIO's logistics partner collects them.</li>
+  <li><strong>Step 7: Get paid and reconcile.</strong> Payment arrives by bank transfer on the schedule agreed at onboarding. Settlements are net of commission, logistics, return charges and taxes including TCS, so reconcile every cycle.</li>
+</ol>
+
+<h2>JIT vs Dropship: Which Fulfilment Model Should You Pick?</h2>
+<figure class="my-8 rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm"><img src="https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-ajio-seller-registration-guide-inline-1.jpg" alt="Comparison of AJIO JIT via AJIO Warehouse versus Dropship fulfilment models for Indian brands" class="w-full h-auto" loading="lazy" /><figcaption class="px-4 py-2.5 text-xs text-slate-500 bg-slate-50 border-t border-slate-200 text-center">AJIO fulfilment comparison: JIT via AJIO Warehouse vs Dropship direct dispatch.</figcaption></figure>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>JIT (via AJIO warehouse)</th>
+      <th>Dropship</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>How it works</strong></td>
+      <td>You ship to an AJIO warehouse, which does quality checks and then delivers</td>
+      <td>AJIO's logistics partner collects from your location and delivers to the customer</td>
+    </tr>
+    <tr>
+      <td><strong>Strength</strong></td>
+      <td>Quality check before delivery, positioned as lower-return</td>
+      <td>Faster delivery to the customer</td>
+    </tr>
+    <tr>
+      <td><strong>Risk</strong></td>
+      <td>Inbound shipping and stock lock-in</td>
+      <td>Your own packing and QC must be tight</td>
+    </tr>
+  </tbody>
+</table>
+<p>Choose based on your stock depth, packing discipline and category return rate.</p>
+
+<h2>How Much Does It Cost to Sell on AJIO?</h2>
+<p>AJIO does not publish a rate card. According to its seller FAQ, fees combine a margin that depends on category, brand and order value, shipping costs, and GST on all fees. They are charged only when an order is placed.</p>
+<p>Online calculators quote anything from single-digit percentages to around 40 percent. Treat them as rough estimates only. Your actual rate depends on your category, brand and fulfilment model. Ask for it in writing and model your net margin per SKU, including returns and TCS, before you list.</p>
+
+<h2>Catalogue Tips That Help Listings Get Found</h2>
+<ul>
+  <li>Use clean model shots (front, back, detail) in a consistent style.</li>
+  <li>Fill every attribute: fabric, fit, occasion, wash care, neck type. These drive AJIO's filters.</li>
+  <li>Make size charts match real garment measurements. Wrong sizing is a leading cause of fashion returns.</li>
+  <li>Use bulk upload to keep naming consistent across large ranges.</li>
+</ul>
+
+<h2>AJIO Luxe and AJIO Business: What They Mean for Sellers</h2>
+<p><strong>AJIO Luxe</strong> is AJIO's storefront for luxury and premium labels. You register interest through the same seller portal, and the Luxe team curates brands. Mass-market brands should apply to the main platform.</p>
+<p><strong>AJIO Business</strong> is a wholesale app for retailers to buy fashion stock. It is a buying channel, not a seller registration route.</p>
+
+<h2>Returns and Seller Protection</h2>
+<p>AJIO's Seller Protection Fund covers items damaged or lost in transit and items returned damaged, but you must file the claim with documentation within three working days. Fit-based and preference returns are a normal cost on every fashion marketplace, so price them in.</p>
+
+<h2>Sale Events</h2>
+<p>AJIO runs large seasonal events such as the All Stars Sale and the Big Bold Sale, plus festive and end-of-season sales. Before opting in, confirm your stock cover, packing capacity and net margin at the event price.</p>
+
+<h2>Common Mistakes That Hurt AJIO Sellers</h2>
+<ul>
+  <li>Applying with composition-scheme GST</li>
+  <li>Applying without trademark or authorisation proof</li>
+  <li>Leaving attributes incomplete so listings do not surface</li>
+  <li>Signing the agreement without reading commission, logistics and return clauses</li>
+  <li>Missing the Ready for Dispatch cut-off</li>
+  <li>Not filing Seller Protection claims in time</li>
+  <li>Skipping settlement reconciliation</li>
+</ul>`,
+    link: "/blogs/how-to-sell-on-ajio-seller-registration-guide",
     seo: createEmptySeoMeta({
-      focusKeyword: 'How to Sell on AJIO',
-      secondaryKeywords: ['AJIO Seller Registration', 'AJIO Onboarding Guide', 'Sell Fashion on AJIO'],
-      seoTitle: 'How to Sell on AJIO: Complete Seller Registration & Setup Guide | EcomVanta',
-      metaDescription: 'Step-by-step tutorial on how to sell on AJIO. Learn the required documents, brand approval workflow, catalog standards, and strategies to scale fashion sales.',
-      canonicalUrl: 'https://www.ecomvanta.in/blogs/how-to-sell-on-ajio-seller-registration-guide',
-      breadcrumbTitle: 'How to Sell on AJIO',
+      focusKeyword: "How to Sell on AJIO",
+      secondaryKeywords: ["AJIO Seller Registration", "AJIO Onboarding Guide", "Sell Fashion on AJIO"],
+      seoTitle: "How to Sell on AJIO in 2027: A Step-by-Step Guide for Indian Brands",
+      metaDescription: "How to sell on AJIO in 2027: documents, seller.ajio.com registration, JIT vs Dropship fulfilment, fees, returns, and onboarding timeline for Indian brands.",
+      canonicalUrl: "https://www.ecomvanta.in/blogs/how-to-sell-on-ajio-seller-registration-guide",
+      ogImage: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-ajio-seller-registration-guide-cover.jpg",
+      twitterImage: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-ajio-seller-registration-guide-cover.jpg",
+      breadcrumbTitle: "How to Sell on AJIO",
       schemaType: 'BlogPosting',
       ogType: 'article',
+      faqSchemaEnabled: true,
+      customFaqs: [
+        {
+          question: "How do I register as a seller on AJIO?",
+          answer: "Submit your interest on seller.ajio.com, complete onboarding with the AJIO team and sign the seller agreement.",
+        },
+        {
+          question: "Can I sell on AJIO without GST?",
+          answer: "No. A regular GSTIN is required.",
+        },
+        {
+          question: "Do I need my own website?",
+          answer: "No.",
+        },
+        {
+          question: "How long does approval take?",
+          answer: "AJIO does not publish a timeline. Third-party reports range from roughly 7 to 25 business days.",
+        },
+        {
+          question: "How does AJIO pay sellers?",
+          answer: "By direct bank transfer on the cycle agreed at onboarding.",
+        },
+        {
+          question: "Can I sell on AJIO and Myntra together?",
+          answer: "Yes. Both are curated, brand-first marketplaces with similar document requirements, but each has its own approval process and commercial terms.",
+        },
+      ],
       isCustomized: true,
     }),
   },
   {
-    id: '3',
-    slug: 'how-to-sell-on-myntra-seller-onboarding-guide',
-    title: 'How to Sell on Myntra: Seller Onboarding Guide 2026',
-    category: 'Myntra',
-    image: '/blog/images/Become a Myntra Seller.jpeg',
-    imageAlt: 'How to Sell on Myntra Seller Onboarding Guide 2026',
-    imageTitle: 'Myntra Seller Onboarding Guide 2026',
-    author: 'Arvind Ajmera',
-    authorRole: 'Fashion Marketplace Consultant',
-    date: 'August 11, 2026',
-    publishedAt: '2026-08-11T10:00:00.000Z',
-    updatedAt: '2026-09-05T10:00:00.000Z',
+    id: "3",
+    slug: "how-to-sell-on-myntra-seller-onboarding-guide",
+    title: "How to Sell on Myntra: Seller Onboarding Guide 2027",
+    category: "Myntra",
+    image: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-myntra-seller-onboarding-guide-cover.jpg",
+    imageAlt: "How to Sell on Myntra Seller Onboarding Guide 2027",
+    imageTitle: "Myntra Seller Onboarding Guide 2027",
+    author: "Arvind Ajmera",
+    authorRole: "Fashion Marketplace Consultant",
+    date: "August 11, 2026",
+    publishedAt: "2026-08-11T10:00:00.000Z",
+    updatedAt: "2026-12-16T07:30:00.000Z",
     status: 'published',
     showToc: true,
-    tags: ['Myntra Seller Onboarding', 'Sell on Myntra', 'Fashion Marketplace', 'EORS Sale'],
-    relatedSlugs: ['how-to-sell-on-ajio-seller-registration-guide', 'ecommerce-account-management'],
-    excerpt: 'Complete walkthrough of getting your apparel or lifestyle brand listed on Myntra Seller Portal in 2026.',
-    content: `<h2>Scaling Your Fashion Brand on Myntra in 2026</h2>
-<p><strong>How to Sell on Myntra</strong> is one of the most searched questions among Indian apparel, footwear, beauty, and home decor founders. Myntra offers unmatched brand prestige and massive order volume during flagship events like the End of Reason Sale (EORS).</p>
-<h2>Eligibility &amp; Brand Approval Criteria</h2>
-<p>Unlike open marketplaces, Myntra curates brands based on product quality, catalog depth (minimum 30–50 live styles recommended), and trademark ownership. Our <a href="/myntra-seller-onboarding-services">Myntra Seller Onboarding Services</a> handle the entire pitch deck and category manager approval for your brand.</p>
-<h2>Key Steps to Launch on Myntra Partner Portal</h2>
-<h3>1. Brand Pitch Deck &amp; Sample Quality Check</h3>
-<p>Prepare a compelling lookbook showcasing fabric quality, MRP positioning, and manufacturing capacity.</p>
-<h3>2. Style Tagging &amp; Attribute Mapping</h3>
-<p>Accurate attribute mapping (neck type, sleeve length, fabric composition, occasion) is critical for Myntra's internal search engine. Partner with our <a href="/myntra-account-management-services">Myntra Account Management Services</a> team to maximize visibility and PLA ad ROI.</p>`,
-    link: '/blogs/how-to-sell-on-myntra-seller-onboarding-guide',
+    tags: ["Myntra Seller Onboarding", "Sell on Myntra", "Fashion Marketplace", "EORS Sale"],
+    relatedSlugs: ["how-to-sell-on-ajio-seller-registration-guide", "ecommerce-account-management"],
+    excerpt: "How to sell on Myntra in 2027: documents, the six-step registration form, fees, business models and a realistic onboarding timeline for brands.",
+    content: `<p>Myntra does not charge an onboarding fee. It does charge new sellers a one-time Growth Enablement Fee of ₹15,000 or ₹25,000, taken out of your future payouts, according to a seller guide that copies Myntra's partner portal screens. Plenty of "free registration" guides skip that line.</p>
+<p>This guide covers how to sell on Myntra from Myntra seller registration to the first live listing: who gets in, the documents, what the registration form really asks, how to pick a business model, what it costs and how long it takes. It is written for brands. Myntra does not let individuals sell without a registered business, GST and brand proof.</p>
+
+<h2>Myntra approves brands, not sellers</h2>
+<p>On most marketplaces you open an account and start listing. On Myntra, a team reviews your brand, your prices and your catalogue before it lets you list anything, and by some accounts it turns down most of the applications it receives. One D2C advisory site says the biggest factor in approval is already selling with documented volume on another marketplace. That is one source's view, but it matches how a curated store behaves.</p>
+<p>Eligible businesses run from sole proprietorships to private limited companies, as long as the paperwork is in order. GST registration is mandatory, and an Indian current account in the business name is expected. You also need the right to sell the brand: the owner or manufacturer uploads a trademark certificate, and a distributor, reseller or importer uploads an NOC or authorization letter from the brand owner on letterhead. Guides differ on whether a pending trademark application is enough, so check the current rule in the portal before you pay anyone to file.</p>
+
+<h2>The paperwork, in one list</h2>
+<p>Have these ready before you register, because the form checks them as you go:</p>
+<ul>
+  <li>GST registration certificate and the business PAN</li>
+  <li>A cancelled cheque from a current account, with the business name printed on it, not stamped</li>
+  <li>A signature copy of the authorized signatory on a plain white background, with no date or other text</li>
+  <li>Trademark certificate, or an NOC from the brand owner if you are a reseller</li>
+  <li>Your brand logo and a catalogue sheet for the brand (more on that below)</li>
+</ul>
+<p>Small things stall applications. A stamped cheque, a savings account or a signature with a date written next to it can send you back a step.</p>
+
+<h2>What the six-step form really asks</h2>
+<p>You register at the official partner portal, <a href="https://partners.myntrainfo.com" target="_blank" rel="noopener noreferrer">partners.myntrainfo.com</a>, with a mobile number and email, each confirmed by OTP. Then you set a password and work through six sections in any order once the first one is done. Use only that portal. Myntra warns sellers against third-party registration links, and Unicommerce says outright that it does not do Myntra seller onboarding for anyone.</p>
+<figure class="my-8 rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm"><img src="https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-myntra-seller-onboarding-guide-inline-1.jpg" alt="Myntra Partner Portal 6-step seller registration flow from GSTIN check to brand pitch" class="w-full h-auto" loading="lazy" /><figcaption class="px-4 py-2.5 text-xs text-slate-500 bg-slate-50 border-t border-slate-200 text-center">Myntra Partner Portal: 6-step registration workflow, settlement cadence, and launch timeline.</figcaption></figure>
+
+<h3>GSTIN check</h3>
+<p>You enter your GSTIN and confirm the details that fill in. This unlocks the rest.</p>
+
+<h3>Basic information</h3>
+<p>The email and mobile fill in. You add the owner's contact and upload the signature.</p>
+
+<h3>Business details</h3>
+<p>You pick your business model. The next section explains the choices.</p>
+
+<h3>Warehouse details</h3>
+<p>You add pickup addresses. The PIN code has to sit in the same state as your GSTIN. If a warehouse is in another state, you need a GSTIN for that state and the address of the person who manages it. You also enter how many units you can pack and hand over in a day, so be honest about that number.</p>
+
+<h3>Bank details</h3>
+<p>You enter the account in your business name and upload the cancelled cheque. Myntra credits a small amount to verify it, and you type in the amount. If this step fails, onboarding does not stop, and Myntra's team checks the details by hand.</p>
+
+<h3>Brand details</h3>
+<p>This is where the application is won or lost. You can add up to 10 brands.</p>
+<p>For each, you upload a logo, your nature of business and proof, and fill an Excel sheet for catalogue details. You enter your average MRP and your average selling price, your catalogue width by article type, your brand's USP and, for apparel, sizing information. Then you declare and submit.</p>
+<p>The first five sections are admin. The sixth is a pitch, and Myntra's team reads it to decide whether your brand, at your price points, fills a gap in its range. Work out your average selling price and how many styles you have per article type before you open the form, and write the USP as if a buyer will read it in thirty seconds.</p>
+
+<h2>PPMP, MSA or Omni: picking a business model</h2>
+<p>Myntra offers a few ways to work, and the choice changes your costs.</p>
+<p>In <strong>PPMP (Pure Play Marketplace)</strong> you store and pack the products, and Myntra handles delivery and returns. In <strong>MSA (Myntra Smart Assist)</strong> your stock sits in Myntra's warehouses, and Myntra packs and ships it. <strong>Omni</strong> is for brands that fulfil orders from retail stores.</p>
+<p>Within PPMP you also choose an order management system. Myntra's own, M-Direct, is free and manages inventory and orders for Myntra only.</p>
+<p>A third-party system such as Increff, Unicommerce or Browntape costs you money but keeps stock in sync across marketplaces. If Myntra is your only channel, start with M-Direct. If you sell on three or four marketplaces, a third-party system saves you from overselling the same pair of sneakers twice. In the form, the third-party route is labelled <strong>PPMP C+L</strong>, and the Myntra-system route is labelled <strong>PPMP C+L M</strong>.</p>
+
+<h2>What it costs to start</h2>
+<p>Here is what to budget for:</p>
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>What the guides report</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Growth Enablement Fee, default</td>
+      <td>₹15,000, with ₹30,000 of product listing ad credits valid for 6 months</td>
+    </tr>
+    <tr>
+      <td>Growth Enablement Fee, enhanced</td>
+      <td>₹25,000, with ₹50,000 of ad credits valid for 6 months</td>
+    </tr>
+    <tr>
+      <td>How it is collected</td>
+      <td>Deducted from your future payouts</td>
+    </tr>
+    <tr>
+      <td>Order management system</td>
+      <td>Free with M-Direct, paid for third-party systems</td>
+    </tr>
+    <tr>
+      <td>Operations</td>
+      <td>Thermal printer, 4 by 6 inch barcode labels, barcode scanner, Myntra-approved paper packaging if you pack yourself</td>
+    </tr>
+    <tr>
+      <td>Photography</td>
+      <td>Not covered by the fee, and a real cost for most new brands</td>
+    </tr>
+  </tbody>
+</table>
+<p>Myntra can change its fee structure and announces updates in the portal, so read the current policy before you accept a plan. Commission and other charges sit in the partner agreement you sign after approval, and no public rate card covers them.</p>
+<p>Cash flow matters as much as fees. Settlements run on Monday, Wednesday and Friday, 15 days after delivery. A pair of shoes delivered on 1 March pays out in the first cycle after 16 March. You fund stock, packaging and ads for at least three weeks before the money comes back, and returns shorten what you keep.</p>
+
+<h2>How long onboarding takes</h2>
+<p>Nobody agrees, and nobody quoting a number is Myntra. Published estimates for approval range from 7 working days to a month, and for full onboarding from 15 business days to 60 days. One guide says it can stretch to 45 days around major sale periods. Treat the short numbers as best cases. If you are planning a launch, assume six to eight weeks from application to your first live listing, and start earlier if the End of Reason Sale is near.</p>
+
+<h2>After approval: catalogue, inventory, first listing</h2>
+<p>Approval gets you into the Partner Portal and its learning material, Partner University. The remaining steps are cataloguing and stock:</p>
+<ol>
+  <li>Learn Myntra's cataloguing rules in Partner University.</li>
+  <li>Upload your product catalogue and wait for approval.</li>
+  <li>Upload inventory. Your products go live and you start selling.</li>
+</ol>
+<p>Fashion catalogues live or die on size charts, model measurements and photography, and fit problems drive returns. Myntra runs an Assured Shoot Program and video cataloguing, and new sellers get free access to a Partner Insights tool from month 2 to month 4. Myntra also offers account management services for a fee, and agencies like us offer them too, so compare what each covers.</p>
+<p>Check your category rules early. Cosmetics must not be tested on animals, electronics need BIS certification, gold jewellery must be hallmarked, and tobacco and e-cigarettes are banned.</p>
+
+<h2>Before you open the portal</h2>
+<p>Write a one-page sheet with five lines: your average MRP and average selling price, your styles by article type, the brand USP in two sentences, the documents you hold and the state of your warehouse and GSTIN. If you cannot fill it in confidently, wait until you can before you apply.</p>
+<p>If you want a second pair of eyes on the sheet, or help with the form, catalogue and your first month on the portal, our <a href="/myntra-account-management-services">Myntra Seller Account Management Services</a> page explains how we work.</p>`,
+    link: "/blogs/how-to-sell-on-myntra-seller-onboarding-guide",
     seo: createEmptySeoMeta({
-      focusKeyword: 'How to Sell on Myntra',
-      secondaryKeywords: ['Myntra Seller Onboarding', 'Myntra Partner Registration', 'Sell Apparel on Myntra'],
-      seoTitle: 'How to Sell on Myntra: Complete Seller Onboarding Guide 2026 | EcomVanta',
-      metaDescription: 'Complete walkthrough on how to sell on Myntra in 2026. Learn eligibility criteria, required documents, style cataloging, and EORS growth strategies.',
-      canonicalUrl: 'https://www.ecomvanta.in/blogs/how-to-sell-on-myntra-seller-onboarding-guide',
-      breadcrumbTitle: 'How to Sell on Myntra',
+      focusKeyword: "How to Sell on Myntra",
+      secondaryKeywords: ["Myntra Seller Onboarding", "Myntra Partner Registration", "Sell Apparel on Myntra"],
+      seoTitle: "How to Sell on Myntra: Seller Onboarding Guide 2027",
+      metaDescription: "How to sell on Myntra in 2027: documents, the six-step registration form, fees, business models and a realistic onboarding timeline for brands.",
+      canonicalUrl: "https://www.ecomvanta.in/blogs/how-to-sell-on-myntra-seller-onboarding-guide",
+      ogImage: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-myntra-seller-onboarding-guide-cover.jpg",
+      twitterImage: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-on-myntra-seller-onboarding-guide-cover.jpg",
+      breadcrumbTitle: "How to Sell on Myntra",
       schemaType: 'BlogPosting',
       ogType: 'article',
       isCustomized: true,
@@ -476,7 +685,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'amazon-selling-mistakes-that-reduce-sales-and-profits',
     title: '10 Amazon Selling Mistakes That Reduce Sales and Profits',
     category: 'Amazon',
-    image: '/blogs-img/10 Amazon Selling Mistakes That Reduce Sales and Profits.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/amazon-selling-mistakes-that-reduce-sales-and-profits-cover.jpg',
     imageAlt: '10 Amazon Selling Mistakes That Reduce Sales and Profits',
     imageTitle: 'Top 10 Amazon Selling Mistakes to Avoid',
     author: 'Arvind Ajmera',
@@ -516,7 +725,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'blinkit-seller-onboarding-guide',
     title: 'Blinkit Seller Onboarding Guide: How to Sell on Blinkit Successfully',
     category: 'Blinkit',
-    image: '/blogs-img/Blinkit Seller Onboarding Guide (2026) How to Sell on Blinkit Successfully.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/blinkit-seller-onboarding-guide-cover.jpg',
     imageAlt: 'Blinkit Seller Onboarding Guide - Sell on Quick Commerce',
     imageTitle: 'Blinkit Seller Onboarding Guide',
     author: 'Arvind Ajmera',
@@ -554,40 +763,282 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     }),
   },
   {
-    id: '6',
-    slug: 'zepto-seller-registration-guide',
-    title: 'How to Sell on Zepto: Complete Zepto Seller Registration Guide',
-    category: 'Zepto',
-    image: '/blogs-img/How to Sell on Zepto in 2026- Complete Zepto Seller Registration Guide3.webp',
-    imageAlt: 'Zepto Seller Registration Guide for 10-Minute Delivery Brands',
-    imageTitle: 'Zepto Seller Registration Guide',
-    author: 'Arvind Ajmera',
-    authorRole: 'Quick Commerce Lead',
-    date: 'June 20, 2026',
-    publishedAt: '2026-06-20T10:00:00.000Z',
-    updatedAt: '2026-08-18T10:00:00.000Z',
+    id: "6",
+    slug: "zepto-seller-registration-guide",
+    title: "How to Sell on Zepto: Complete Zepto Seller Registration Guide",
+    category: "Zepto Seller",
+    image: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/zepto-seller-registration-guide-cover.jpg",
+    imageAlt: "Zepto Seller Registration Guide for 10-Minute Delivery Brands",
+    imageTitle: "How to Sell on Zepto: Seller Registration Guide 2026",
+    author: "Arvind Ajmera",
+    authorRole: "Quick Commerce Lead",
+    date: "June 20, 2026",
+    publishedAt: "2026-06-20T10:00:00.000Z",
+    updatedAt: "2026-12-16T07:30:00.000Z",
     status: 'published',
     showToc: true,
-    tags: ['Zepto Seller Registration', 'Quick Commerce', '10 Minute Delivery', 'D2C FMCG'],
-    relatedSlugs: ['blinkit-seller-onboarding-guide', 'ecommerce-account-management'],
-    excerpt: 'Detailed process for D2C FMCG and grocery brands to partner with Zepto for 10-minute delivery.',
-    content: `<h2>How to Complete Your Zepto Seller Registration</h2>
-<p>Partnering with Zepto puts your consumer brand in front of millions of high-frequency urban buyers seeking 10-minute doorstep delivery. Our <a href="/zepto-seller-onboarding-and-account-management-service">Zepto Seller Onboarding &amp; Account Management Service</a> helps FMCG, beauty, wellness, and electronics brands launch smoothly.</p>
-<h2>Step-by-Step Zepto Vendor Onboarding Workflow</h2>
-<h3>1. Category Pitch &amp; Commercial Margin Alignment</h3>
-<p>Zepto's category buyers evaluate brand search demand, shelf life, unit economics, and margin structure before issuing a vendor code.</p>
-<h3>2. Mother Hub &amp; Dark Store PO Fulfillment</h3>
-<p>Once onboarded, brands dispatch inventory to Zepto's regional Mother Hubs with strict appointment scheduling, ASN generation, and barcode labeling compliance. Combine Zepto with <a href="/blinkit-seller-account-management-services">Blinkit Account Management</a> for nationwide Quick Commerce dominance.</p>`,
-    link: '/blogs/zepto-seller-registration-guide',
+    tags: ["Zepto Seller Registration", "Quick Commerce", "10 Minute Delivery", "D2C FMCG"],
+    relatedSlugs: ["blinkit-seller-onboarding-guide", "ecommerce-account-management"],
+    excerpt: "To sell on Zepto, apply as a brand on the Zepto brand portal with your GST, address and bank details. Learn registration steps, documents, fees, margins and PO fulfilment.",
+    content: `<blockquote><p><strong>Quick answer:</strong> To sell on Zepto, apply as a brand on the Zepto brand portal with your GST, address and bank details. If Zepto selects your brand, you agree commercial terms, submit your catalogue and supply stock against purchase orders.</p></blockquote>
+<p>Your customer wants it in minutes. If your product is not on the app, they will simply pick another brand. This guide shows you how to get ready, apply and avoid common mistakes.</p>
+
+<h2>How does selling on Zepto work?</h2>
+<p>Zepto is a quick commerce app that delivers from local dark stores. A dark store is a small warehouse that serves online orders only.</p>
+<p>It does not work like a typical open marketplace where you ship each customer order yourself. Zepto raises purchase orders (POs), and you deliver stock to the location named in each PO.</p>
+<ul>
+  <li><strong>PO (Purchase Order):</strong> what Zepto wants, how much, where and by when</li>
+  <li><strong>ASN (Advance Shipment Notice):</strong> your advance details of the shipment</li>
+  <li><strong>GRN (Goods Receipt Note):</strong> the record of what Zepto accepted</li>
+</ul>
+<figure class="my-8 rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm"><img src="https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/zepto-seller-registration-guide-inline-1.jpg" alt="How selling on Zepto works: 5-step brand to dark store PO, ASN, and GRN workflow" class="w-full h-auto" loading="lazy" /><figcaption class="px-4 py-2.5 text-xs text-slate-500 bg-slate-50 border-t border-slate-200 text-center">How selling on Zepto works: Brand Portal to Purchase Order (PO), ASN, GRN, and 10-minute dark store delivery.</figcaption></figure>
+<p>Brand partner is not dark store partner. This guide is for brands that want to sell products. Running a dark store is a separate programme. Use only Zepto's own channels, and be careful if anyone asks for money to "guarantee" approval.</p>
+
+<h2>Who can become a Zepto seller?</h2>
+<p>Manufacturers, brand owners and authorised distributors can apply. Registration does not guarantee selection.</p>
+<p>Before applying, ask yourself:</p>
+<ul>
+  <li>Is there demand for this product as a quick, everyday purchase?</li>
+  <li>Can you supply repeat orders on time?</li>
+  <li>Are your barcodes, MRP and pack labels ready?</li>
+  <li>Does your margin survive platform terms, freight and ads?</li>
+</ul>
+
+<h2>Documents required for Zepto seller registration</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Document</th>
+      <th>When you need it</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PAN of the business</td>
+      <td>All applicants</td>
+    </tr>
+    <tr>
+      <td>GSTIN certificate</td>
+      <td>All applicants on the brand route</td>
+    </tr>
+    <tr>
+      <td>Cancelled cheque and bank details</td>
+      <td>All applicants</td>
+    </tr>
+    <tr>
+      <td>Business registration and address proof</td>
+      <td>Keep ready</td>
+    </tr>
+    <tr>
+      <td>Authorised signatory details or signature</td>
+      <td>Keep ready</td>
+    </tr>
+    <tr>
+      <td>Trademark certificate</td>
+      <td>Brand owners</td>
+    </tr>
+    <tr>
+      <td>Authorisation letter or NOC</td>
+      <td>Distributors</td>
+    </tr>
+    <tr>
+      <td>FSSAI licence</td>
+      <td>Food and beverage products</td>
+    </tr>
+    <tr>
+      <td>Other category licences</td>
+      <td>Where the law requires them</td>
+    </tr>
+    <tr>
+      <td>Product catalogue: images, barcodes, MRP, HSN, shelf life, pack size</td>
+      <td>Catalogue approval</td>
+    </tr>
+  </tbody>
+</table>
+<p>The list can change by category, so confirm it on the portal before you upload.</p>
+
+<h2>Zepto seller registration process: step by step</h2>
+<ol>
+  <li><strong>Open the official portal.</strong> Go to <a href="https://brands.zepto.co.in" target="_blank" rel="noopener noreferrer">brands.zepto.co.in</a> and sign up with your contact details.</li>
+  <li><strong>Add business details.</strong> Enter your GST, address, bank details, brand name and categories.</li>
+  <li><strong>Share your product portfolio.</strong> Show your best sellers, price points and supply capacity.</li>
+  <li><strong>Wait for review.</strong> Zepto checks product fit, category demand and your ability to supply.</li>
+  <li><strong>Submit documents.</strong> Upload clear copies. Names and addresses should match across them.</li>
+  <li><strong>Agree commercial terms.</strong> Read margins, payment terms, deductions and returns before signing.</li>
+  <li><strong>Get your catalogue approved.</strong> Submit each SKU (each product variant) with correct images and details.</li>
+  <li><strong>Complete tax setup.</strong> Ask your CA whether you need an APOB (Additional Place of Business) on your GST registration. It depends on who owns the stock and where it is kept.</li>
+  <li><strong>Deliver your first PO.</strong> Pack as instructed, send matching invoices and check the GRN.</li>
+</ol>
+
+<h2>How long does Zepto onboarding take?</h2>
+<p>Zepto's stated timeline, as reported from its brand FAQ, is about 15 business days for qualifying brands, and up to 45 days during major sale events.</p>
+<p>Some consultants report longer waits. Plan your production and launch budget with a buffer of two to three months.</p>
+
+<h2>Zepto seller registration fee, commission and costs</h2>
+<p>Zepto does not publish a registration fee or a commission rate card. Your actual terms are in your agreement.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Cost</th>
+      <th>What to check</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Registration</td>
+      <td>No published fee</td>
+    </tr>
+    <tr>
+      <td>Margin or commission</td>
+      <td>Varies by category and contract. Third-party estimates range from 8% to 25%</td>
+    </tr>
+    <tr>
+      <td>Freight and replenishment</td>
+      <td>Cost of reaching each supply location</td>
+    </tr>
+    <tr>
+      <td>Returns, expiry and deductions</td>
+      <td>Who bears the loss, and how to dispute</td>
+    </tr>
+    <tr>
+      <td>Ads and discounts</td>
+      <td>Optional budget for visibility</td>
+    </tr>
+    <tr>
+      <td>GST on platform charges</td>
+      <td>Confirm with your CA</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Margin example (illustrative only)</h3>
+<p>Assume an MRP of ₹200, sold at MRP. These are not Zepto rates, and GST is left out to keep it simple.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Amount per unit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Selling price</td>
+      <td>₹200</td>
+    </tr>
+    <tr>
+      <td>Platform margin at an assumed 20%</td>
+      <td>−₹40</td>
+    </tr>
+    <tr>
+      <td>Product and packaging cost</td>
+      <td>−₹90</td>
+    </tr>
+    <tr>
+      <td>Freight</td>
+      <td>−₹12</td>
+    </tr>
+    <tr>
+      <td>Ads and discounts</td>
+      <td>−₹20</td>
+    </tr>
+    <tr>
+      <td>Wastage and deductions</td>
+      <td>−₹8</td>
+    </tr>
+    <tr>
+      <td><strong>What you keep</strong></td>
+      <td><strong>₹30 (15%)</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p>Run this sheet with your own numbers before you accept any terms.</p>
+
+<h2>How to grow sales after your Zepto listing goes live</h2>
+<p>Going live is only the start. Shoppers can buy only the stock that has reached their nearby dark store.</p>
+<ul>
+  <li><strong>Stay in stock:</strong> track city-wise and SKU-wise inventory every day.</li>
+  <li><strong>Fill POs fully:</strong> short or late deliveries mean lost sales.</li>
+  <li><strong>Keep titles clear:</strong> brand, product, variant and pack size.</li>
+  <li><strong>Use readable images:</strong> the pack should be recognisable on a small mobile screen.</li>
+  <li><strong>Start small with ads:</strong> test a few keywords, then scale what pays back.</li>
+  <li><strong>Reconcile payments:</strong> match PO, invoice, GRN and settlement.</li>
+</ul>
+
+<h2>Common mistakes to avoid</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Mistake</th>
+      <th>Fix</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mismatched business details</td>
+      <td>Match PAN, GST and bank records</td>
+    </tr>
+    <tr>
+      <td>Poor catalogue images</td>
+      <td>Check them at thumbnail size</td>
+    </tr>
+    <tr>
+      <td>Launching in too many cities</td>
+      <td>Begin where you can supply reliably</td>
+    </tr>
+    <tr>
+      <td>Ignoring deductions</td>
+      <td>Review GRNs and statements regularly</td>
+    </tr>
+    <tr>
+      <td>No expiry planning</td>
+      <td>Match production to demand and shelf life</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>How Ecomvanta can help</h2>
+<p>Selling on quick commerce needs correct paperwork, a clean catalogue and daily follow-up. Ecomvanta's Zepto seller onboarding and account management service covers account setup, inventory sync, ads, listing SEO, account health and review management.</p>
+<p>Final approval always rests with Zepto.</p>
+<p>Ready to check your brand's readiness? <a href="/contact-us">Request a free account audit</a> or call <a href="tel:+918787249407">+91 878 724 9407</a> (Mon–Sat, 10 AM–7 PM).</p>`,
+    link: "/blogs/zepto-seller-registration-guide",
     seo: createEmptySeoMeta({
-      focusKeyword: 'Zepto Seller Registration',
-      secondaryKeywords: ['How to Sell on Zepto', 'Zepto Vendor Onboarding', 'Quick Commerce India'],
-      seoTitle: 'How to Sell on Zepto: Complete Zepto Seller Registration Guide | EcomVanta',
-      metaDescription: 'Detailed guide to Zepto Seller Registration for D2C FMCG, beauty, and grocery brands. Learn vendor onboarding, margin setup, and dark store PO fulfillment.',
-      canonicalUrl: 'https://www.ecomvanta.in/blogs/zepto-seller-registration-guide',
-      breadcrumbTitle: 'Zepto Seller Registration Guide',
+      focusKeyword: "Zepto Seller Registration",
+      secondaryKeywords: ["How to Sell on Zepto", "Zepto Vendor Onboarding", "Quick Commerce India"],
+      seoTitle: "How to Sell on Zepto: Seller Registration Guide 2026",
+      metaDescription: "Want to sell on Zepto? See registration steps, documents, fees and timelines for 2026. Get your brand ready and book a free Ecomvanta account audit today.",
+      canonicalUrl: "https://www.ecomvanta.in/blogs/zepto-seller-registration-guide",
+      ogImage: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/zepto-seller-registration-guide-cover.jpg",
+      twitterImage: "https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/zepto-seller-registration-guide-cover.jpg",
+      breadcrumbTitle: "Zepto Seller Registration Guide",
       schemaType: 'BlogPosting',
       ogType: 'article',
+      faqSchemaEnabled: true,
+      customFaqs: [
+        {
+          question: "Can I sell on Zepto without GST?",
+          answer: "The brand route asks for a GSTIN certificate. Plan to register for GST before applying.",
+        },
+        {
+          question: "Is Zepto seller registration free?",
+          answer: "Zepto does not publish a registration fee. Selling still has costs such as margins, freight and optional ads.",
+        },
+        {
+          question: "Where is the Zepto seller login?",
+          answer: "Brands use the Zepto brand portal at brands.zepto.co.in. Check the address before entering your details.",
+        },
+        {
+          question: "Can I sell on Zepto from home?",
+          answer: "A home-based business still needs valid registrations, licences for its category and the capacity to fill purchase orders.",
+        },
+        {
+          question: "Do I need FSSAI to sell on Zepto?",
+          answer: "Yes, if you sell food or beverages. Other categories may need different licences.",
+        },
+        {
+          question: "Can a new brand sell on Zepto?",
+          answer: "A new brand can apply. Selection depends on Zepto's review of your products, demand and supply capacity.",
+        },
+      ],
       isCustomized: true,
     }),
   },
@@ -596,7 +1047,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'top-20-best-selling-products-on-ecommerce-marketplaces-during-rakhi',
     title: 'Top 20 Best-Selling Products on eCommerce Marketplaces During Rakhi in India',
     category: 'Sell Online',
-    image: '/blog/images/new-blogimag.jpg',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/top-20-best-selling-products-on-ecommerce-marketplaces-during-rakhi-cover.jpg',
     imageAlt: 'Top 20 Best-Selling Products on eCommerce Marketplaces During Rakhi in India',
     author: 'Arvind Ajmera',
     date: 'August 04, 2026',
@@ -611,7 +1062,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'how-to-sell-online-in-india-step-by-step-guide-for-beginners',
     title: 'How to Sell Online in India: Step-by-Step Guide for Beginners',
     category: 'Sell Online',
-    image: '/blogs-img/How to Sell Online in India- Step-by-Step Guide for Beginners1.png',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-sell-online-in-india-step-by-step-guide-for-beginners-cover.jpg',
     imageAlt: 'How to Sell Online in India Step-by-Step Guide for Beginners',
     author: 'Arvind Ajmera',
     date: 'June 18, 2026',
@@ -626,7 +1077,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'how-to-solve-flipkart-seller-account-suspension-issues',
     title: 'How to Solve Flipkart Seller Account Suspension Issues',
     category: 'Flipkart',
-    image: '/blogs-img/How to Solve Flipkart Seller Account Suspension Issues.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-solve-flipkart-seller-account-suspension-issues-cover.jpg',
     imageAlt: 'How to Solve Flipkart Seller Account Suspension Issues',
     author: 'Arvind Ajmera',
     date: 'June 17, 2026',
@@ -641,7 +1092,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'how-to-list-products-on-flipkart-seller-central-2026',
     title: 'How to List Products on Flipkart Seller Central 2026',
     category: 'Flipkart',
-    image: '/blogs-img/How to List Products on Flipkart Seller Central.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-list-products-on-flipkart-seller-central-2026-cover.jpg',
     imageAlt: 'How to List Products on Flipkart Seller Central 2026',
     author: 'Arvind Ajmera',
     date: 'May 28, 2026',
@@ -656,7 +1107,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'how-to-create-a-flipkart-seller-account-in-2026',
     title: 'How to Create a Flipkart Seller Account in 2026 | Step-by-Step Guide',
     category: 'Flipkart',
-    image: '/blogs-img/How to Create a Flipkart Seller Account in 2026 Step-by-Step 1.png',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-create-a-flipkart-seller-account-in-2026-cover.jpg',
     imageAlt: 'How to Create a Flipkart Seller Account in 2026 Step-by-Step Guide',
     author: 'Arvind Ajmera',
     date: 'May 25, 2026',
@@ -671,7 +1122,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'complete-guide-on-how-to-sell-products-online-on-meesho',
     title: 'A Complete Guide on How to Sell Products Online on Meesho',
     category: 'Meesho',
-    image: '/images/A Complete Guide on How to Sell Products Online on Meesho in 2026.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/complete-guide-on-how-to-sell-products-online-on-meesho-cover.jpg',
     imageAlt: 'A Complete Guide on How to Sell Products Online on Meesho',
     author: 'Arvind Ajmera',
     date: 'April 08, 2026',
@@ -686,7 +1137,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'understanding-acos-tacos-and-roas-for-amazon-advertising',
     title: 'Understanding ACoS, TACoS & ROAS for Amazon Advertising',
     category: 'Amazon',
-    image: '/images/Understanding ACoS, TACoS & ROAS for Amazon Advertising.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/understanding-acos-tacos-and-roas-for-amazon-advertising-cover.jpg',
     imageAlt: 'Understanding ACoS, TACoS & ROAS for Amazon Advertising',
     author: 'Arvind Ajmera',
     date: 'Feb 23, 2026',
@@ -701,7 +1152,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'essential-shopify-product-listing-optimization-for-maximum-visibility',
     title: 'Essential Shopify Product Listing Optimization for Maximum Visibility',
     category: 'Shopify',
-    image: '/images/understanding-acos-tacos-and-roas-for-amazon-advertising.jpg',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/essential-shopify-product-listing-optimization-for-maximum-visibility-cover.jpg',
     imageAlt: 'Essential Shopify Product Listing Optimization for Maximum Visibility',
     author: 'Arvind Ajmera',
     date: 'Feb 12, 2026',
@@ -716,7 +1167,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'complete-guide-to-choosing-the-right-etsy-account-management-services',
     title: 'Complete Guide to Choosing the Right Etsy Account Management Services',
     category: 'Etsy',
-    image: '/blogs-img/complete-guide-to-choosing-the-right-etsy-account-management-services.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/complete-guide-to-choosing-the-right-etsy-account-management-services-cover.jpg',
     imageAlt: 'Complete Guide to Choosing the Right Etsy Account Management Services',
     author: 'Arvind Ajmera',
     date: 'January 27, 2026',
@@ -731,7 +1182,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'top-10-essentials-for-high-converting-amazon-product-descriptions',
     title: 'Top 10 Essentials for High-Converting Amazon Product Descriptions',
     category: 'Amazon',
-    image: '/images/how-to-write-high-converting-amazon-product-descriptions.php.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/top-10-essentials-for-high-converting-amazon-product-descriptions-cover.jpg',
     imageAlt: 'Top 10 Essentials for High-Converting Amazon Product Descriptions',
     author: 'Arvind Ajmera',
     date: 'January 07, 2026',
@@ -746,7 +1197,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'vendor-central-vs-seller-central-migration-when-to-move',
     title: 'Vendor Central vs. Seller Central Migration: When to Move',
     category: 'Amazon',
-    image: '/images/Vendor Central vs. Seller Central Migration When to Move and How an Agency Manages the Transition.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/vendor-central-vs-seller-central-migration-when-to-move-cover.jpg',
     imageAlt: 'Vendor Central vs. Seller Central Migration: When to Move',
     author: 'Arvind Ajmera',
     date: 'November 24, 2025',
@@ -761,7 +1212,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'master-amazon-promotions-coupons-deals-and-vouchers-explained',
     title: 'Master Amazon Promotions: Coupons, Deals & Vouchers Explained',
     category: 'Amazon',
-    image: '/images/Master Amazon Promotions Coupons, Deals & Vouchers Explained.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/master-amazon-promotions-coupons-deals-and-vouchers-explained-cover.jpg',
     imageAlt: 'Master Amazon Promotions: Coupons, Deals & Vouchers Explained',
     author: 'Arvind Ajmera',
     date: 'November 24, 2025',
@@ -776,7 +1227,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'how-to-optimise-amazon-ppc-campaigns-and-reduce-acos',
     title: 'How to Optimise Amazon PPC Campaigns and Reduce ACoS',
     category: 'Amazon',
-    image: '/images/How to Optimise Amazon PPC Campaigns.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-optimise-amazon-ppc-campaigns-and-reduce-acos-cover.jpg',
     imageAlt: 'How to Optimise Amazon PPC Campaigns and Reduce ACoS',
     author: 'Arvind Ajmera',
     date: 'November 13, 2025',
@@ -791,7 +1242,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'amazon-advertising-strategy-proven-tactics-to-maximize-roi',
     title: 'Amazon Advertising Strategy: Proven Tactics to Maximize ROI',
     category: 'Amazon',
-    image: '/images/Amazon Advertising Strategy Proven Tactics to Maximize.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/amazon-advertising-strategy-proven-tactics-to-maximize-roi-cover.jpg',
     imageAlt: 'Amazon Advertising Strategy: Proven Tactics to Maximize ROI',
     author: 'Arvind Ajmera',
     date: 'November 13, 2025',
@@ -806,7 +1257,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'top-mistakes-sellers-make-when-managing-their-amazon-account',
     title: 'Top Mistakes Sellers Make When Managing Their Amazon Account',
     category: 'Amazon',
-    image: '/blogs-img/Top Mistakes Sellers Make When Managing Their Amazon Account01.webp',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/top-mistakes-sellers-make-when-managing-their-amazon-account-cover.jpg',
     imageAlt: 'Top Mistakes Sellers Make When Managing Their Amazon Account',
     author: 'Arvind Ajmera',
     date: 'September 10, 2025',
@@ -821,7 +1272,7 @@ export const INITIAL_BLOGS: BlogPostItem[] = [
     slug: 'how-to-increase-sales-on-flipkart-tips-for-new-sellers',
     title: 'How to Increase Sales on Flipkart: Tips for New Sellers',
     category: 'Flipkart',
-    image: '/blogs-img/How to Increase Sales on Flipkart Tips for New Sellers.png',
+    image: 'https://pub-91fbf9d4fa5f4d0c945a1423b54df277.r2.dev/blogs/v2/how-to-increase-sales-on-flipkart-tips-for-new-sellers-cover.jpg',
     imageAlt: 'How to Increase Sales on Flipkart: Tips for New Sellers',
     author: 'Arvind Ajmera',
     date: 'August 27, 2025',
