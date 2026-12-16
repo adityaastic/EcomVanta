@@ -15,6 +15,7 @@ import AnimatedCounter from '@/components/AnimatedCounter';
 import HomeServicesTicker from '@/components/HomeServicesTicker';
 import EcommercePlatformsSlider from '@/components/EcommercePlatformsSlider';
 import VideoHeroSection from '@/components/VideoHeroSection';
+import { HomeFestiveSaleSection, SaleMarqueeRibbon } from '@/components/FestiveSaleShowcase';
 import { useCmsContent } from '@/lib/useCmsContent';
 import { 
   ArrowRight, 
@@ -126,6 +127,9 @@ export default function HomePage() {
           videoUrl={hp.videoHero?.videoUrl || ''}
         />
 
+        {/* FESTIVE SALE TICKER: SALE • SALE • SALE — Christmas & New Year 30% OFF */}
+        <SaleMarqueeRibbon href="/christmas-new-year-sale" />
+
         {/* SECTION 1.1: 4-Column Live Stats & Growth Counter Strip (Directly below Video Hero, Full Page Width) */}
         <section className="relative w-full bg-slate-50/70 border-b border-slate-200/80 py-6 sm:py-8 lg:py-10 z-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
@@ -186,6 +190,9 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* SECTION 1.2: Christmas & Happy New Year Mega Sale Offer (30% OFF for 3 Months) */}
+        <HomeFestiveSaleSection onClaimPopup={() => setPopupOpen(true)} />
 
         {/* SECTION 2: Scaling Growth Hero Section (Shifted from position 1) */}
         <section id="growth-overview" className="relative overflow-hidden pt-14 pb-12 md:pt-16 md:pb-20 bg-gradient-to-b from-blue-50/70 via-white to-white flex flex-col justify-center hero-grid-pattern border-b border-slate-100">

@@ -1,0 +1,771 @@
+'use client';
+
+import React, { useState } from 'react';
+import Link from 'next/link';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import FloatingActions from '@/components/FloatingActions';
+import ContactPopupModal from '@/components/ContactPopupModal';
+import { SaleCountdown, SaleMarqueeRibbon } from '@/components/FestiveSaleShowcase';
+import {
+  ArrowRight,
+  Award,
+  Calendar,
+  Check,
+  CheckCircle2,
+  Clock,
+  Copy,
+  Gift,
+  HelpCircle,
+  Loader2,
+  Mail,
+  MapPin,
+  Percent,
+  Phone,
+  ShieldCheck,
+  Snowflake,
+  Sparkles,
+  Store,
+  Tag,
+  TrendingUp,
+  User,
+} from 'lucide-react';
+
+interface EligibleService {
+  id: string;
+  name: string;
+  tagline: string;
+  logo: string;
+  href: string;
+  highlights: string[];
+}
+
+const ELIGIBLE_SERVICES: EligibleService[] = [
+  {
+    id: 'Amazon Account Management',
+    name: 'Amazon Account Management',
+    tagline: 'Seller Central & FBA Scaling',
+    logo: '/ecommerce-logos/amazon.svg',
+    href: '/amazon-seller-account-management-services',
+    highlights: ['Listing SEO & A+ Content', 'PPC & ACoS Optimization', 'Account Health & Buy Box'],
+  },
+  {
+    id: 'Flipkart Account Management',
+    name: 'Flipkart Account Management',
+    tagline: 'F-Assured & PLA Growth',
+    logo: '/ecommerce-logos/flipkart.svg',
+    href: '/flipkart-account-management-services',
+    highlights: ['Catalog & Quality Score', 'PLA Campaigns & Promotions', 'Returns & Claims Recovery'],
+  },
+  {
+    id: 'Myntra Account Management',
+    name: 'Myntra Account Management',
+    tagline: 'Fashion Brand Scaling & EORS',
+    logo: '/ecommerce-logos/myntra.svg',
+    href: '/myntra-account-management-services',
+    highlights: ['Partner Portal & Style Tagging', 'PLA Ads & Visibility Boost', 'Size Charts & Return Reduction'],
+  },
+  {
+    id: 'Meesho Account Management',
+    name: 'Meesho Account Management',
+    tagline: 'High-Volume Order Scaling',
+    logo: '/ecommerce-logos/meesho.svg',
+    href: '/meesho-account-management-services',
+    highlights: ['Catalog Optimization & Pricing', 'Meesho Ads ROI Management', 'RTO & Claims Protection'],
+  },
+  {
+    id: 'Shopify Store Management',
+    name: 'Shopify Store Management',
+    tagline: 'D2C Storefront & Conversion',
+    logo: '/header-img/shopify_logo.png',
+    href: '/shopify-store-management-services',
+    highlights: ['CRO & Speed Optimization', 'Catalog & Collection SEO', 'Meta / Google Ads Funnel Sync'],
+  },
+  {
+    id: 'Blinkit Account Management',
+    name: 'Blinkit Account Management',
+    tagline: '10-Minute Quick Commerce',
+    logo: '/ecommerce-logos/blinkit.svg',
+    href: '/blinkit-seller-account-management-services',
+    highlights: ['Onboarding & Dark Store POs', 'Inventory Fill Rate Tracking', 'Search Ads & Promo Calendar'],
+  },
+  {
+    id: 'Zepto Account Management',
+    name: 'Zepto Account Management',
+    tagline: 'PO, ASN & GRN Execution',
+    logo: '/ecommerce-logos/zepto.svg',
+    href: '/blogs/zepto-seller-registration-guide',
+    highlights: ['Brand Portal & Catalogue Setup', 'City-wise Replenishment Sync', 'GRN & Payout Reconciliation'],
+  },
+  {
+    id: 'AJIO Account Management',
+    name: 'AJIO Account Management',
+    tagline: 'JIT & Dropship Fashion Growth',
+    logo: '/ecommerce-logos/ajio.svg',
+    href: '/blogs/how-to-sell-on-ajio-seller-registration-guide',
+    highlights: ['Seller Central Onboarding', 'Attribute & Lookbook Compliance', 'All Stars & Big Bold Sale Prep'],
+  },
+  {
+    id: 'Etsy Account Management',
+    name: 'Etsy Account Management',
+    tagline: 'Global Handmade & Export Sales',
+    logo: '/header-img/Etsy-logo.png',
+    href: '/etsy-account-management-services',
+    highlights: ['International Keyword SEO', 'Etsy Ads & Star Seller Badge', 'Global Pricing & Conversion'],
+  },
+];
+
+const GROWTH_MONTHS = [
+  {
+    month: 'Month 1',
+    badge: '30% OFF Applied',
+    title: 'Full Store Audit, SEO & Foundation',
+    points: [
+      'Deep catalog, keyword, pricing & competitor audit',
+      'High-converting title, bullet & backend keyword rewrite',
+      'Account health, suppression fixes & compliance cleanup',
+    ],
+  },
+  {
+    month: 'Month 2',
+    badge: '30% OFF Applied',
+    title: 'Ad Scaling, ACoS Cut & Traffic Surge',
+    points: [
+      'Structured PPC / PLA campaign launch & negative keyword pruning',
+      'New Year 2027 deals, coupons & promotional calendar execution',
+      'Weekly transparent GMV, ROAS & SKU profitability reports',
+    ],
+  },
+  {
+    month: 'Month 3',
+    badge: '30% OFF Applied',
+    title: 'Buy Box Dominance & Profit Scaling',
+    points: [
+      'Winner SKU scaling & inventory velocity forecasting',
+      'Return / RTO reduction & review rating protection',
+      'Full Q2–Q4 2027 multi-channel expansion roadmap',
+    ],
+  },
+];
+
+const SALE_FAQS = [
+  {
+    q: 'How does the 30% OFF for 3 months Christmas & New Year offer work?',
+    a: 'When you sign up for any EcomVanta marketplace account management service during the festive sale window, you get a flat 30% discount on our monthly management fee for your first 3 consecutive months (Month 1, Month 2, and Month 3).',
+  },
+  {
+    q: 'Which account management services are eligible for this 30% OFF offer?',
+    a: 'All marketplace account management plans are eligible — Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, and Etsy. You can apply the 30% discount to one platform or bundle multiple platforms together.',
+  },
+  {
+    q: 'Can I combine multiple marketplaces under the same festive offer?',
+    a: 'Yes! If you want us to manage 2 or more marketplaces (for example, Amazon + Flipkart, or Myntra + AJIO, or Blinkit + Zepto), the flat 30% discount for 3 months applies to every marketplace you onboard during this offer.',
+  },
+  {
+    q: 'Are there any hidden charges or extra onboarding fees?',
+    a: 'No hidden charges. Your discounted monthly fee covers dedicated account management, catalog optimization, ad management, account health monitoring, and weekly reporting. Marketplace ad spend is paid directly to the platform.',
+  },
+  {
+    q: 'Until when is the Christmas & Happy New Year 2027 offer valid?',
+    a: 'This festive offer is valid through January 5, 2027 (or until our limited festive onboarding slots are filled). Submit the claim form below to lock your 30% discount rate immediately.',
+  },
+];
+
+export default function ChristmasNewYearSalePage() {
+  const [popupOpen, setPopupOpen] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const [selectedService, setSelectedService] = useState('Amazon Account Management');
+  const [formData, setFormData] = useState({
+    name: '',
+    phone: '',
+    email: '',
+    city: '',
+    message: '',
+  });
+  const [loading, setLoading] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState('');
+
+  const handleCopyCode = () => {
+    if (typeof navigator !== 'undefined' && navigator.clipboard) {
+      navigator.clipboard.writeText('XMASNY30').catch(() => {});
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2500);
+  };
+
+  const handleSelectPlatform = (serviceName: string) => {
+    setSelectedService(serviceName);
+    const el = document.getElementById('claim-offer');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoading(true);
+    setError('');
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: formData.name,
+          phone: formData.phone,
+          email: formData.email,
+          city: formData.city,
+          service: `${selectedService} (30% OFF × 3 Months)`,
+          message: `[Christmas & New Year Sale — Code: XMASNY30 | 30% OFF for 3 Months] ${formData.message}`.trim(),
+          sourcePage: 'Christmas & New Year Sale Page (30% OFF - 3 Months)',
+        }),
+      });
+      const data = await res.json();
+      if (res.ok && data.success) {
+        setSubmitted(true);
+        setFormData({ name: '', phone: '', email: '', city: '', message: '' });
+      } else {
+        setError(data.error || 'Could not submit your offer claim. Please try again.');
+      }
+    } catch {
+      setError('Network error. Please try again or call +91 878 724 9407 directly.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <>
+      <Header onOpenPopup={() => setPopupOpen(true)} />
+
+      <main className="min-h-screen pt-[88px] md:pt-[130px] bg-white">
+        {/* Top Animated SALE • SALE • SALE Ticker */}
+        <SaleMarqueeRibbon href="#claim-offer" />
+
+        {/* FESTIVE HERO SECTION */}
+        <section className="relative overflow-hidden bg-gradient-to-br from-[#081325] via-[#3F0B1C] to-[#0B1E36] text-white py-14 sm:py-20 lg:py-24">
+          <div className="absolute -top-32 -left-24 w-96 h-96 bg-red-600/30 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute top-1/4 right-0 w-96 h-96 bg-amber-400/20 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-32 left-1/3 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none" />
+
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              {/* Left Column */}
+              <div className="lg:col-span-7 space-y-6">
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-rose-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-red-600/30 border border-red-300/30">
+                    <Sparkles className="w-3.5 h-3.5" />
+                    SALE • SALE • SALE
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-400/15 text-amber-200 text-xs font-extrabold border border-amber-300/35">
+                    <Gift className="w-3.5 h-3.5" />
+                    Christmas 2026 &amp; Happy New Year 2027
+                  </span>
+                </div>
+
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black !text-white leading-[1.05] tracking-tight">
+                  Flat{' '}
+                  <span className="bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400 bg-clip-text text-transparent">
+                    30% OFF
+                  </span>{' '}
+                  for 3 Months
+                  <span className="block text-2xl sm:text-3xl lg:text-4xl text-rose-100 mt-3 font-extrabold">
+                    On ANY Account Management Service
+                  </span>
+                </h1>
+
+                <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-2xl">
+                  Make 2027 your highest-revenue year across Indian and global marketplaces. Start with EcomVanta this
+                  Christmas &amp; New Year and save <strong className="text-amber-200">30% every month for 3 full months</strong>{' '}
+                  on Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy account management.
+                </p>
+
+                {/* Countdown */}
+                <div className="space-y-2.5 pt-1">
+                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-200">
+                    <Clock className="w-4 h-4" />
+                    <span>Festive Offer Closes In:</span>
+                  </div>
+                  <SaleCountdown />
+                </div>
+
+                {/* Primary Hero CTAs */}
+                <div className="pt-3 flex flex-wrap items-center gap-4">
+                  <a
+                    href="#claim-offer"
+                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-slate-950 font-black text-base shadow-[0_14px_35px_rgba(251,191,36,0.4)] transition-all hover:-translate-y-0.5"
+                  >
+                    <span>Claim My 30% OFF Now</span>
+                    <ArrowRight className="w-5 h-5" />
+                  </a>
+                  <a
+                    href="tel:+918787249407"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm sm:text-base border border-white/25 backdrop-blur-md transition-all"
+                  >
+                    <Phone className="w-4 h-4 text-amber-300" />
+                    <span>+91 878 724 9407</span>
+                  </a>
+                </div>
+
+                {/* Trust Strip */}
+                <div className="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-200 font-semibold">
+                  <span className="inline-flex items-center gap-1.5">
+                    <ShieldCheck className="w-4 h-4 text-emerald-400" /> Zero Hidden Fees
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <Award className="w-4 h-4 text-amber-300" /> 500+ Brands Managed
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <TrendingUp className="w-4 h-4 text-[#00C2FF]" /> Free Store Audit Included
+                  </span>
+                </div>
+              </div>
+
+              {/* Right Column: 3-Month Savings Pass */}
+              <div className="lg:col-span-5">
+                <div className="rounded-3xl bg-white/[0.08] backdrop-blur-xl border border-amber-300/40 p-6 sm:p-8 shadow-2xl space-y-6">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-2 text-amber-300 text-xs font-black uppercase tracking-widest">
+                      <Snowflake className="w-4 h-4" />
+                      <span>Official Festive Voucher</span>
+                    </div>
+                    <span className="px-2.5 py-1 rounded-full bg-red-500/25 border border-red-300/40 text-rose-100 text-[11px] font-black">
+                      LIMITED SLOTS
+                    </span>
+                  </div>
+
+                  {/* 3-Month Discount Breakdown */}
+                  <div className="grid grid-cols-3 gap-2.5 text-center">
+                    {['Month 1', 'Month 2', 'Month 3'].map((m) => (
+                      <div
+                        key={m}
+                        className="rounded-2xl bg-gradient-to-b from-red-600/80 to-rose-700/80 border border-amber-200/30 p-3.5"
+                      >
+                        <p className="text-[11px] font-bold text-amber-100 uppercase">{m}</p>
+                        <p className="text-2xl font-black text-white mt-0.5">30%</p>
+                        <p className="text-[10px] font-black text-amber-300 uppercase">OFF</p>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Coupon Code Box */}
+                  <div className="flex items-center justify-between gap-3 rounded-2xl bg-slate-950/70 border border-dashed border-amber-300/70 px-5 py-4">
+                    <div>
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-slate-300">
+                        Use Festive Promo Code
+                      </p>
+                      <p className="text-2xl font-black tracking-[0.18em] text-amber-300">
+                        XMASNY30
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={handleCopyCode}
+                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition-colors cursor-pointer"
+                    >
+                      {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
+                      <span>{copied ? 'Copied!' : 'Copy'}</span>
+                    </button>
+                  </div>
+
+                  <ul className="space-y-2.5 text-sm text-slate-100">
+                    {[
+                      'Flat 30% OFF every month for 3 full months',
+                      'Valid on ANY single or multi-platform account management plan',
+                      'Dedicated Key Account Manager + Weekly Growth Calls',
+                      'FREE Listing, SEO & Ad Account Audit (Worth ₹10,000)',
+                    ].map((point) => (
+                      <li key={point} className="flex items-start gap-2.5">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ELIGIBLE ACCOUNT MANAGEMENT SERVICES */}
+        <section className="py-16 lg:py-20 bg-slate-50 border-b border-slate-200/80">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div className="text-center max-w-3xl mx-auto space-y-3">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-red-50 text-red-600 border border-red-200 text-xs font-black uppercase tracking-wider">
+                <Tag className="w-3.5 h-3.5" />
+                Applies to Every Platform
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+                Choose Any Account Management Service — Get 30% OFF for 3 Months
+              </h2>
+              <p className="text-sm sm:text-base text-slate-600">
+                Click any marketplace below to pre-select it in the claim form and lock in your Christmas &amp; New Year discount.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {ELIGIBLE_SERVICES.map((srv) => {
+                const isSelected = selectedService === srv.id;
+                return (
+                  <div
+                    key={srv.id}
+                    className={`rounded-3xl bg-white p-6 border transition-all duration-300 flex flex-col justify-between shadow-xs hover:shadow-xl hover:-translate-y-1 ${
+                      isSelected
+                        ? 'border-red-500 ring-2 ring-red-500/20'
+                        : 'border-slate-200 hover:border-blue-300'
+                    }`}
+                  >
+                    <div className="space-y-4">
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="w-14 h-14 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center p-2.5 shrink-0">
+                          <img
+                            src={srv.logo}
+                            alt={srv.name}
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
+                        <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-red-600 to-amber-600 text-white text-[11px] font-black uppercase tracking-wide shadow-xs">
+                          <Percent className="w-3 h-3" />
+                          30% OFF × 3 Mo
+                        </span>
+                      </div>
+
+                      <div>
+                        <h3 className="text-lg font-black text-slate-900">{srv.name}</h3>
+                        <p className="text-xs font-semibold text-[#0066FF] mt-0.5">{srv.tagline}</p>
+                      </div>
+
+                      <ul className="space-y-2 text-xs sm:text-sm text-slate-600">
+                        {srv.highlights.map((item) => (
+                          <li key={item} className="flex items-center gap-2">
+                            <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <div className="pt-5 mt-5 border-t border-slate-100 flex items-center gap-2.5">
+                      <button
+                        type="button"
+                        onClick={() => handleSelectPlatform(srv.id)}
+                        className="flex-1 py-2.5 px-4 rounded-xl bg-[#081325] hover:bg-red-600 text-white font-extrabold text-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+                      >
+                        <span>Claim 30% OFF</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </button>
+                      <Link
+                        href={srv.href}
+                        className="py-2.5 px-3.5 rounded-xl bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-[#0066FF] font-bold text-xs transition-colors"
+                      >
+                        Details
+                      </Link>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* 3-MONTH GROWTH SPRINT ROADMAP */}
+        <section className="py-16 lg:py-20 bg-white">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div className="text-center max-w-3xl mx-auto space-y-3">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 text-[#0066FF] border border-blue-200 text-xs font-black uppercase tracking-wider">
+                <Calendar className="w-3.5 h-3.5" />
+                90-Day Festive Growth Plan
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+                What Happens in Your First 3 Discounted Months
+              </h2>
+              <p className="text-sm sm:text-base text-slate-600">
+                You pay 30% less — while receiving our complete, full-stack senior account management execution.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {GROWTH_MONTHS.map((step, i) => (
+                <div
+                  key={step.month}
+                  className="relative rounded-3xl p-7 bg-gradient-to-b from-slate-50 to-white border border-slate-200 shadow-sm space-y-4"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="w-11 h-11 rounded-2xl bg-[#0066FF] text-white font-black text-lg flex items-center justify-center shadow-md shadow-blue-600/25">
+                      0{i + 1}
+                    </span>
+                    <span className="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-extrabold">
+                      {step.badge}
+                    </span>
+                  </div>
+                  <div>
+                    <p className="text-xs font-black uppercase tracking-wider text-red-600">
+                      {step.month}
+                    </p>
+                    <h3 className="text-xl font-black text-slate-900 mt-1">{step.title}</h3>
+                  </div>
+                  <ul className="space-y-2.5 text-sm text-slate-600">
+                    {step.points.map((pt) => (
+                      <li key={pt} className="flex items-start gap-2">
+                        <CheckCircle2 className="w-4 h-4 text-[#0066FF] shrink-0 mt-0.5" />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* CLAIM OFFER LEAD FORM */}
+        <section
+          id="claim-offer"
+          className="py-16 lg:py-20 bg-gradient-to-br from-[#081325] via-[#1A1030] to-[#0B1E36] text-white scroll-mt-32"
+        >
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="rounded-[2rem] bg-white text-slate-900 overflow-hidden shadow-2xl border border-amber-300/40 grid grid-cols-1 lg:grid-cols-12">
+              {/* Left Offer Summary Panel */}
+              <div className="lg:col-span-5 bg-gradient-to-br from-[#991B1B] via-[#B91C1C] to-[#081325] text-white p-8 flex flex-col justify-between space-y-6">
+                <div className="space-y-4">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-300 text-slate-950 text-[11px] font-black uppercase tracking-wider">
+                    <Gift className="w-3.5 h-3.5" />
+                    Code: XMASNY30
+                  </span>
+                  <h2 className="text-3xl font-black !text-white leading-tight">
+                    Lock Your Flat 30% OFF for 3 Months
+                  </h2>
+                  <p className="text-sm text-rose-100 leading-relaxed">
+                    Fill in your details and our senior marketplace strategist will share your discounted 3-month plan + a
+                    complimentary store audit within 2 business hours.
+                  </p>
+                </div>
+
+                <div className="space-y-3 pt-4 border-t border-white/15 text-xs text-rose-100">
+                  <div className="flex items-center gap-2.5">
+                    <Phone className="w-4 h-4 text-amber-300 shrink-0" />
+                    <a href="tel:+918787249407" className="font-bold hover:text-amber-200">
+                      +91 878 724 9407 (Mon–Sat, 9 AM–7 PM)
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-2.5">
+                    <Mail className="w-4 h-4 text-amber-300 shrink-0" />
+                    <a href="mailto:ecomvanta40@gmail.com" className="font-bold hover:text-amber-200">
+                      ecomvanta40@gmail.com
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-2.5">
+                    <ShieldCheck className="w-4 h-4 text-emerald-300 shrink-0" />
+                    <span>No upfront payment required to lock your offer slot</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Right Form */}
+              <div className="lg:col-span-7 p-7 sm:p-10">
+                {submitted ? (
+                  <div className="text-center py-12 space-y-4">
+                    <div className="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-600 flex items-center justify-center mx-auto">
+                      <CheckCircle2 className="w-9 h-9" />
+                    </div>
+                    <h3 className="text-2xl font-black text-slate-900">
+                      Your 30% OFF Festive Slot is Locked!
+                    </h3>
+                    <p className="text-sm text-slate-600 max-w-md mx-auto">
+                      Thank you for claiming EcomVanta&apos;s Christmas &amp; Happy New Year Offer (Code:{' '}
+                      <strong>XMASNY30</strong>). Our growth strategist will contact you shortly with your 3-month
+                      discounted proposal.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setSubmitted(false)}
+                      className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#0066FF] text-white font-bold text-sm hover:bg-[#004ecc] transition-colors cursor-pointer"
+                    >
+                      Claim for Another Marketplace
+                    </button>
+                  </div>
+                ) : (
+                  <form onSubmit={handleSubmit} className="space-y-4">
+                    <div className="flex items-center justify-between gap-2 pb-2 border-b border-slate-100">
+                      <h3 className="text-xl font-black text-slate-900">Claim Christmas &amp; New Year Offer</h3>
+                      <span className="text-xs font-extrabold text-red-600 bg-red-50 px-2.5 py-1 rounded-full">
+                        30% OFF × 3 Mo
+                      </span>
+                    </div>
+
+                    {error && (
+                      <div className="p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold">
+                        {error}
+                      </div>
+                    )}
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block text-xs font-bold text-slate-700 mb-1.5">
+                          Full Name *
+                        </label>
+                        <div className="relative">
+                          <User className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                          <input
+                            type="text"
+                            required
+                            value={formData.name}
+                            onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                            placeholder="Your full name"
+                            className="w-full pl-10 pr-3.5 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0066FF]"
+                          />
+                        </div>
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-bold text-slate-700 mb-1.5">
+                          Phone / WhatsApp *
+                        </label>
+                        <div className="relative">
+                          <Phone className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                          <input
+                            type="tel"
+                            required
+                            value={formData.phone}
+                            onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                            placeholder="+91 98XXXXXXXX"
+                            className="w-full pl-10 pr-3.5 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0066FF]"
+                          />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block text-xs font-bold text-slate-700 mb-1.5">
+                          Work Email *
+                        </label>
+                        <div className="relative">
+                          <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                          <input
+                            type="email"
+                            required
+                            value={formData.email}
+                            onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                            placeholder="you@brand.com"
+                            className="w-full pl-10 pr-3.5 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0066FF]"
+                          />
+                        </div>
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-bold text-slate-700 mb-1.5">
+                          City
+                        </label>
+                        <div className="relative">
+                          <MapPin className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                          <input
+                            type="text"
+                            value={formData.city}
+                            onChange={(e) => setFormData({ ...formData, city: e.target.value })}
+                            placeholder="Delhi, Mumbai, Bengaluru..."
+                            className="w-full pl-10 pr-3.5 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0066FF]"
+                          />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <label className="block text-xs font-bold text-slate-700 mb-1.5">
+                        Select Account Management Service (30% OFF for 3 Months) *
+                      </label>
+                      <div className="relative">
+                        <Store className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                        <select
+                          value={selectedService}
+                          onChange={(e) => setSelectedService(e.target.value)}
+                          className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 text-sm font-semibold text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-[#0066FF]"
+                        >
+                          {ELIGIBLE_SERVICES.map((s) => (
+                            <option key={s.id} value={s.id}>
+                              {s.name} — 30% OFF (3 Months)
+                            </option>
+                          ))}
+                          <option value="Multi-Marketplace Bundle (2+ Platforms)">
+                            Multi-Marketplace Bundle (2+ Platforms) — 30% OFF (3 Months)
+                          </option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div>
+                      <label className="block text-xs font-bold text-slate-700 mb-1.5">
+                        Brand / Store Details (Optional)
+                      </label>
+                      <textarea
+                        rows={3}
+                        value={formData.message}
+                        onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                        placeholder="Share your brand name, current marketplaces, or monthly sales goal..."
+                        className="w-full px-3.5 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0066FF]"
+                      />
+                    </div>
+
+                    <button
+                      type="submit"
+                      disabled={loading}
+                      className="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-red-600 via-rose-600 to-amber-600 hover:from-red-500 hover:to-amber-500 text-white font-black text-sm sm:text-base shadow-lg shadow-red-600/25 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+                    >
+                      {loading ? (
+                        <>
+                          <Loader2 className="w-5 h-5 animate-spin" />
+                          <span>Locking Your 30% OFF Offer...</span>
+                        </>
+                      ) : (
+                        <>
+                          <span>Claim Flat 30% OFF for 3 Months</span>
+                          <ArrowRight className="w-5 h-5" />
+                        </>
+                      )}
+                    </button>
+                  </form>
+                )}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* SALE FAQs */}
+        <section className="py-16 bg-slate-50 border-t border-slate-200">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div className="text-center space-y-2">
+              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 flex items-center justify-center gap-2">
+                <HelpCircle className="w-7 h-7 text-red-600" />
+                <span>Festive Offer FAQs</span>
+              </h2>
+              <p className="text-sm text-slate-600">
+                Everything you need to know about our Christmas &amp; Happy New Year 30% OFF offer.
+              </p>
+            </div>
+
+            <div className="space-y-3.5">
+              {SALE_FAQS.map((faq) => (
+                <div
+                  key={faq.q}
+                  className="p-6 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-2"
+                >
+                  <h3 className="text-base font-extrabold text-slate-900">{faq.q}</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">{faq.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <Footer />
+      <FloatingActions />
+      <ContactPopupModal
+        isOpen={popupOpen}
+        onClose={() => setPopupOpen(false)}
+        sourcePage="Christmas & New Year Sale Page (30% OFF - 3 Months)"
+      />
+    </>
+  );
+}

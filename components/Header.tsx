@@ -72,9 +72,12 @@ export default function Header({ onOpenPopup }: HeaderProps) {
               >
                 Sitemap
               </a>
-              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-blue-500/10 text-[#00C2FF] text-xs font-semibold border border-cyan-500/20">
-                <Sparkles className="w-3 h-3" /> E-commerce Growth Partner
-              </span>
+              <Link
+                href="/christmas-new-year-sale"
+                className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white text-xs font-black border border-amber-300/40 shadow-sm hover:brightness-110 transition-all"
+              >
+                <Sparkles className="w-3 h-3" /> SALE: 30% OFF (3 Months) &rarr;
+              </Link>
             </div>
           </div>
         </div>
@@ -309,6 +312,14 @@ export default function Header({ onOpenPopup }: HeaderProps) {
               </Link>
               <Link href="/portfolio" className="hover:text-[#0066FF] transition-colors py-2">
                 Portfolio
+              </Link>
+
+              <Link
+                href="/christmas-new-year-sale"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white text-xs font-black shadow-sm shadow-red-600/25 hover:brightness-110 transition-all"
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>30% OFF Sale</span>
               </Link>
 
               {/* More Dropdown (Blog, Career, Founder, Download Catalogue) */}
@@ -595,6 +606,15 @@ export default function Header({ onOpenPopup }: HeaderProps) {
           </a>
 
           <div className="pt-4 space-y-2.5">
+            <Link
+              href="/christmas-new-year-sale"
+              onClick={() => setMobileMenuOpen(false)}
+              className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 text-white font-black text-sm shadow-lg shadow-red-600/25"
+            >
+              <Sparkles className="w-4 h-4" />
+              <span>Christmas &amp; New Year Sale — 30% OFF</span>
+            </Link>
+
             {branding.showCatalogInHeader !== false && (
               <a
                 href={branding.catalogPdfUrl || '/contact-us'}

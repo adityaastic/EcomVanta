@@ -428,5 +428,26 @@
   display: block;
 }
 
+/* Festive Christmas & New Year Sale Marquee */
+@keyframes saleMarquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-sale-marquee {
+  display: flex;
+  width: max-content;
+  animation: saleMarquee 26s linear infinite;
+}
+
+.animate-sale-marquee:hover {
+  animation-play-state: paused;
+}
+
+
 
 
