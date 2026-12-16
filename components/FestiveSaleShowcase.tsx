@@ -138,7 +138,7 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
 
   const handleCopyCode = () => {
     if (typeof navigator !== 'undefined' && navigator.clipboard) {
-      navigator.clipboard.writeText('XMASNY30').catch(() => {});
+      navigator.clipboard.writeText('ECOMVANT30').catch(() => {});
     }
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
@@ -270,7 +270,7 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                       Offer Code
                     </p>
                     <p className="text-lg font-black tracking-widest text-amber-300">
-                      XMASNY30
+                      ECOMVANT30
                     </p>
                   </div>
                   <button

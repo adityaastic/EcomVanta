@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Christmas & Happy New Year Sale — Flat 30% OFF for 3 Months | EcomVanta',
     description:
-      'Flat 30% OFF for 3 months on any e-commerce account management service. Use code XMASNY30 and claim your free store audit today.',
+      'Flat 30% OFF for 3 months on any e-commerce account management service. Use code ECOMVANT30 and claim your free store audit today.',
     url: 'https://www.ecomvanta.in/christmas-new-year-sale',
     type: 'website',
   },

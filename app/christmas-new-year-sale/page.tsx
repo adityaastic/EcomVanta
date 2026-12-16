@@ -188,7 +188,7 @@ export default function ChristmasNewYearSalePage() {
 
   const handleCopyCode = () => {
     if (typeof navigator !== 'undefined' && navigator.clipboard) {
-      navigator.clipboard.writeText('XMASNY30').catch(() => {});
+      navigator.clipboard.writeText('ECOMVANT30').catch(() => {});
     }
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
@@ -217,7 +217,7 @@ export default function ChristmasNewYearSalePage() {
           email: formData.email,
           city: formData.city,
           service: `${selectedService} (30% OFF × 3 Months)`,
-          message: `[Christmas & New Year Sale — Code: XMASNY30 | 30% OFF for 3 Months] ${formData.message}`.trim(),
+          message: `[Christmas & New Year Sale — Code: ECOMVANT30 | 30% OFF for 3 Months] ${formData.message}`.trim(),
           sourcePage: 'Christmas & New Year Sale Page (30% OFF - 3 Months)',
         }),
       });
@@ -356,7 +356,7 @@ export default function ChristmasNewYearSalePage() {
                         Use Festive Promo Code
                       </p>
                       <p className="text-2xl font-black tracking-[0.18em] text-amber-300">
-                        XMASNY30
+                        ECOMVANT30
                       </p>
                     </div>
                     <button
@@ -531,7 +531,7 @@ export default function ChristmasNewYearSalePage() {
                 <div className="space-y-4">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-300 text-slate-950 text-[11px] font-black uppercase tracking-wider">
                     <Gift className="w-3.5 h-3.5" />
-                    Code: XMASNY30
+                    Code: ECOMVANT30
                   </span>
                   <h2 className="text-3xl font-black !text-white leading-tight">
                     Lock Your Flat 30% OFF for 3 Months
@@ -574,7 +574,7 @@ export default function ChristmasNewYearSalePage() {
                     </h3>
                     <p className="text-sm text-slate-600 max-w-md mx-auto">
                       Thank you for claiming EcomVanta&apos;s Christmas &amp; Happy New Year Offer (Code:{' '}
-                      <strong>XMASNY30</strong>). Our growth strategist will contact you shortly with your 3-month
+                      <strong>ECOMVANT30</strong>). Our growth strategist will contact you shortly with your 3-month
                       discounted proposal.
                     </p>
                     <button
