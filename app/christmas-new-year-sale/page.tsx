@@ -244,48 +244,55 @@ export default function ChristmasNewYearSalePage() {
         <SaleMarqueeRibbon href="#claim-offer" />
 
         {/* FESTIVE HERO SECTION */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-[#081325] via-[#3F0B1C] to-[#0B1E36] text-white py-14 sm:py-20 lg:py-24">
-          <div className="absolute -top-32 -left-24 w-96 h-96 bg-red-600/30 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute top-1/4 right-0 w-96 h-96 bg-amber-400/20 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute -bottom-32 left-1/3 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none" />
+        <section className="relative overflow-hidden bg-[#1D030A] text-white py-14 sm:py-20 lg:py-24">
+          {/* Full-bleed Christmas & New Year Fireworks Background */}
+          <img
+            src="/festive/christmas-new-year-bg.jpg"
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover object-center scale-[1.01] pointer-events-none select-none"
+          />
+          {/* Rich burgundy gradient scrim for crisp text legibility while preserving tree, snow & fireworks */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#2A040E]/92 via-[#420716]/80 to-[#20030C]/78 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1D030A]/85 via-transparent to-[#1D030A]/45 pointer-events-none" />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Column */}
               <div className="lg:col-span-7 space-y-6">
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-rose-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-red-600/30 border border-red-300/30">
-                    <Sparkles className="w-3.5 h-3.5" />
-                    SALE • SALE • SALE
+                  <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#B91C1C] text-white text-xs font-black tracking-wide shadow-lg shadow-red-900/40 border border-red-300/35">
+                    <Snowflake className="w-3.5 h-3.5 text-amber-200" />
+                    Christmas &amp; New Year Special Offer
                   </span>
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-400/15 text-amber-200 text-xs font-extrabold border border-amber-300/35">
-                    <Gift className="w-3.5 h-3.5" />
-                    Christmas 2026 &amp; Happy New Year 2027
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#2B0712]/80 backdrop-blur-md text-amber-200 text-xs font-extrabold border border-amber-300/40">
+                    <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+                    SALE • 2026–2027
                   </span>
                 </div>
 
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black !text-white leading-[1.05] tracking-tight">
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black !text-white leading-[1.06] tracking-tight drop-shadow-[0_4px_18px_rgba(0,0,0,0.45)]">
                   Flat{' '}
-                  <span className="bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-[#FDE047] via-[#FACC15] to-[#F59E0B] bg-clip-text text-transparent">
                     30% OFF
                   </span>{' '}
                   on 3-Month Plans
-                  <span className="block text-2xl sm:text-3xl lg:text-4xl text-rose-100 mt-3 font-extrabold">
+                  <span className="block text-2xl sm:text-3xl lg:text-[2rem] text-white/95 mt-3 font-extrabold">
                     On ANY 3-Month Account Management Plan
                   </span>
                 </h1>
 
-                <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-2xl">
+                <p className="text-base sm:text-lg text-rose-50/90 leading-relaxed max-w-2xl drop-shadow-xs">
                   Make 2027 your highest-revenue year across Indian and global marketplaces. Enroll in{' '}
-                  <strong className="text-amber-200">any 3-month plan and get flat 30% OFF across all 3 months</strong>{' '}
+                  <strong className="text-[#FDE047]">any 3-month plan and get flat 30% OFF across all 3 months</strong>{' '}
                   on Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy account management.
                 </p>
 
                 {/* Countdown */}
                 <div className="space-y-2.5 pt-1">
-                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-200">
+                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-300">
                     <Clock className="w-4 h-4" />
-                    <span>Festive Offer Closes In:</span>
+                    <span>Offer Ends In:</span>
                   </div>
                   <SaleCountdown />
                 </div>
@@ -294,93 +301,95 @@ export default function ChristmasNewYearSalePage() {
                 <div className="pt-3 flex flex-wrap items-center gap-4">
                   <a
                     href="#claim-offer"
-                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-slate-950 font-black text-base shadow-[0_14px_35px_rgba(251,191,36,0.4)] transition-all hover:-translate-y-0.5"
+                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#EAB308] hover:from-[#FDE047] hover:to-[#FACC15] text-slate-950 font-black text-base shadow-[0_14px_35px_rgba(250,204,21,0.4)] transition-all hover:-translate-y-0.5"
                   >
                     <span>Claim My 30% OFF Now</span>
                     <ArrowRight className="w-5 h-5" />
                   </a>
                   <a
                     href="tel:+918787249407"
-                    className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm sm:text-base border border-white/25 backdrop-blur-md transition-all"
+                    className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full bg-[#240610]/80 hover:bg-[#3A0A19]/90 text-white font-bold text-sm sm:text-base border border-white/25 backdrop-blur-md transition-all"
                   >
-                    <Phone className="w-4 h-4 text-amber-300" />
+                    <Phone className="w-4 h-4 text-[#FACC15]" />
                     <span>+91 878 724 9407</span>
                   </a>
                 </div>
 
                 {/* Trust Strip */}
-                <div className="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-200 font-semibold">
+                <div className="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-rose-100/95 font-semibold">
                   <span className="inline-flex items-center gap-1.5">
                     <ShieldCheck className="w-4 h-4 text-emerald-400" /> Zero Hidden Fees
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    <Award className="w-4 h-4 text-amber-300" /> 500+ Brands Managed
+                    <Award className="w-4 h-4 text-[#FACC15]" /> 500+ Brands Managed
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    <TrendingUp className="w-4 h-4 text-[#00C2FF]" /> Free Store Audit Included
+                    <TrendingUp className="w-4 h-4 text-amber-300" /> Free Store Audit Included
                   </span>
                 </div>
               </div>
 
-              {/* Right Column: 3-Month Savings Pass */}
+              {/* Right Column: Official Festive Voucher */}
               <div className="lg:col-span-5">
-                <div className="rounded-3xl bg-white/[0.08] backdrop-blur-xl border border-amber-300/40 p-6 sm:p-8 shadow-2xl space-y-6">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2 text-amber-300 text-xs font-black uppercase tracking-widest">
-                      <Snowflake className="w-4 h-4" />
+                <div className="rounded-3xl bg-[#270611]/88 backdrop-blur-xl border border-amber-400/45 p-6 sm:p-8 shadow-[0_25px_70px_rgba(0,0,0,0.55)] space-y-5">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2 text-[#FACC15] text-xs font-black uppercase tracking-widest">
+                      <Gift className="w-4 h-4" />
                       <span>Official Festive Voucher</span>
                     </div>
-                    <span className="px-2.5 py-1 rounded-full bg-red-500/25 border border-red-300/40 text-rose-100 text-[11px] font-black">
+                    <span className="px-3 py-1 rounded-full bg-[#DC2626] text-white text-[10px] font-black uppercase tracking-wider shadow-sm">
                       LIMITED SLOTS
                     </span>
                   </div>
 
                   {/* 3-Month Plan Eligibility Highlight */}
-                  <div className="rounded-xl bg-amber-400/15 border border-amber-300/40 px-4 py-2.5 text-center">
-                    <p className="text-xs font-extrabold text-amber-200 tracking-wide">
+                  <div className="rounded-xl bg-amber-400/15 border border-amber-300/45 px-4 py-2 text-center">
+                    <p className="text-xs font-extrabold text-[#FDE047] tracking-wide">
                       Applicable on ANY 3-Month Plan — Get Flat 30% OFF
                     </p>
                   </div>
 
-                  {/* 3-Month Discount Breakdown */}
-                  <div className="grid grid-cols-3 gap-2.5 text-center">
-                    {['Month 1', 'Month 2', 'Month 3'].map((m) => (
-                      <div
-                        key={m}
-                        className="rounded-2xl bg-gradient-to-b from-red-600/80 to-rose-700/80 border border-amber-200/30 p-3.5"
-                      >
-                        <p className="text-[11px] font-bold text-amber-100 uppercase">{m}</p>
-                        <p className="text-2xl font-black text-white mt-0.5">30%</p>
-                        <p className="text-[10px] font-black text-amber-300 uppercase">OFF</p>
-                      </div>
+                  {/* 3-Month Discount Breakdown with + connectors */}
+                  <div className="flex items-center gap-1.5 sm:gap-2 text-center">
+                    {['Month 1', 'Month 2', 'Month 3'].map((m, idx) => (
+                      <React.Fragment key={m}>
+                        <div className="flex-1 rounded-2xl bg-gradient-to-b from-[#DC2626] to-[#B91C1C] border border-red-300/35 py-3.5 px-2 shadow-md">
+                          <p className="text-[11px] font-bold text-rose-100 uppercase">{m}</p>
+                          <p className="text-2xl sm:text-[1.7rem] font-black text-white mt-0.5 leading-none">30%</p>
+                          <p className="text-[10px] font-black text-amber-200 uppercase mt-1">OFF</p>
+                        </div>
+                        {idx < 2 && (
+                          <span className="text-amber-300 font-black text-sm select-none">+</span>
+                        )}
+                      </React.Fragment>
                     ))}
                   </div>
 
                   {/* Coupon Code Box */}
-                  <div className="flex items-center justify-between gap-3 rounded-2xl bg-slate-950/70 border border-dashed border-amber-300/70 px-5 py-4">
+                  <div className="flex items-center justify-between gap-3 rounded-2xl bg-[#14040A]/85 border-2 border-dashed border-amber-400/75 px-5 py-4">
                     <div>
-                      <p className="text-[10px] font-bold uppercase tracking-wider text-slate-300">
-                        Use Festive Promo Code
+                      <p className="text-[11px] font-bold text-rose-100/80">
+                        Use Promo Code:
                       </p>
-                      <p className="text-2xl font-black tracking-[0.18em] text-amber-300">
+                      <p className="text-2xl font-black tracking-[0.14em] text-[#FACC15]">
                         ECOMVANT30
                       </p>
                     </div>
                     <button
                       type="button"
                       onClick={handleCopyCode}
-                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#FDE047] text-slate-950 font-black text-xs transition-colors cursor-pointer shadow-md"
                     >
                       {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                       <span>{copied ? 'Copied!' : 'Copy'}</span>
                     </button>
                   </div>
 
-                  <ul className="space-y-2.5 text-sm text-slate-100">
+                  <ul className="space-y-2.5 text-sm text-rose-50/95">
                     {[
                       'Flat 30% OFF when you choose any 3-month plan (Month 1, 2 & 3)',
                       'Valid on ANY single or multi-platform 3-month account management plan',
-                      'Dedicated Key Account Manager + Weekly Growth Calls',
+                      'Dedicated Key Account Manager • Weekly Growth Calls',
                       'FREE Listing, SEO & Ad Account Audit (Worth ₹10,000)',
                     ].map((point) => (
                       <li key={point} className="flex items-start gap-2.5">

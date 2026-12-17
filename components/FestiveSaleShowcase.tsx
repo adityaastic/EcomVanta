@@ -69,8 +69,8 @@ export function SaleCountdown({ compact = false }: { compact?: boolean }) {
       {units.map((u) => (
         <div
           key={u.label}
-          className={`flex flex-col items-center justify-center rounded-xl bg-white/10 border border-amber-300/30 backdrop-blur-md ${
-            compact ? 'min-w-[52px] px-2 py-1.5' : 'min-w-[62px] sm:min-w-[72px] px-2.5 py-2.5'
+          className={`flex flex-col items-center justify-center rounded-xl bg-[#270611]/85 border border-white/20 backdrop-blur-md shadow-md ${
+            compact ? 'min-w-[52px] px-2 py-1.5' : 'min-w-[64px] sm:min-w-[74px] px-2.5 py-2.5'
           }`}
         >
           <span
@@ -80,7 +80,7 @@ export function SaleCountdown({ compact = false }: { compact?: boolean }) {
           >
             {String(u.value).padStart(2, '0')}
           </span>
-          <span className="text-[10px] font-bold uppercase tracking-wider text-amber-200 mt-1">
+          <span className="text-[10px] font-bold uppercase tracking-wider text-rose-200/90 mt-1">
             {u.label}
           </span>
         </div>
@@ -150,14 +150,21 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
       className="relative py-10 sm:py-14 bg-gradient-to-b from-slate-50 via-white to-slate-50 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-[#081325] via-[#3B0A1A] to-[#0B1E36] border border-amber-400/35 shadow-[0_25px_70px_-15px_rgba(185,28,28,0.35)]">
-          {/* Decorative Festive Glows */}
-          <div className="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-red-600/25 blur-3xl pointer-events-none" />
-          <div className="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-amber-400/20 blur-3xl pointer-events-none" />
-          <div className="absolute top-12 right-1/3 w-64 h-64 rounded-full bg-emerald-500/15 blur-3xl pointer-events-none" />
+        <div className="relative rounded-[2rem] overflow-hidden bg-[#1D030A] border border-amber-400/45 shadow-[0_25px_70px_-15px_rgba(185,28,28,0.45)]">
+          {/* Full-bleed Christmas & New Year Fireworks Background */}
+          <img
+            src="/festive/christmas-new-year-bg.jpg"
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#2A040E]/92 via-[#420716]/82 to-[#20030C]/80 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1D030A]/85 via-transparent to-[#1D030A]/40 pointer-events-none" />
 
           {/* Top SALE • SALE • SALE Strip inside card */}
-          <SaleMarqueeRibbon href="/christmas-new-year-sale" />
+          <div className="relative z-10">
+            <SaleMarqueeRibbon href="/christmas-new-year-sale" />
+          </div>
 
           <div className="relative z-10 p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Copy & CTAs */}
@@ -211,7 +218,7 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
               <div className="pt-2 flex flex-wrap items-center gap-3.5">
                 <Link
                   href="/christmas-new-year-sale#claim-offer"
-                  className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-slate-950 font-black text-sm sm:text-base shadow-[0_12px_30px_rgba(251,191,36,0.35)] transition-all hover:-translate-y-0.5"
+                  className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#EAB308] hover:from-[#FDE047] hover:to-[#FACC15] text-slate-950 font-black text-sm sm:text-base shadow-[0_12px_30px_rgba(250,204,21,0.4)] transition-all hover:-translate-y-0.5"
                 >
                   <span>Claim 30% OFF Offer</span>
                   <ArrowRight className="w-5 h-5" />
@@ -221,14 +228,14 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                   <button
                     type="button"
                     onClick={onClaimPopup}
-                    className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/25 backdrop-blur-md transition-all cursor-pointer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-[#240610]/80 hover:bg-[#3A0A19]/90 text-white font-bold text-sm border border-white/25 backdrop-blur-md transition-all cursor-pointer"
                   >
                     <span>Book Free Strategy Call</span>
                   </button>
                 ) : (
                   <Link
                     href="/christmas-new-year-sale"
-                    className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/25 backdrop-blur-md transition-all"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-[#240610]/80 hover:bg-[#3A0A19]/90 text-white font-bold text-sm border border-white/25 backdrop-blur-md transition-all"
                   >
                     <span>View Full Offer Details</span>
                   </Link>
@@ -238,7 +245,7 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
 
             {/* Right Offer Pass Card */}
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl bg-white/[0.07] backdrop-blur-xl border border-amber-300/35 p-6 sm:p-7 space-y-5 shadow-2xl">
+              <div className="relative rounded-3xl bg-[#270611]/88 backdrop-blur-xl border border-amber-400/45 p-6 sm:p-7 space-y-5 shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-widest text-amber-300">
                     <Tag className="w-4 h-4" />
