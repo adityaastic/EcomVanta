@@ -245,44 +245,42 @@ export default function ChristmasNewYearSalePage() {
 
         {/* FESTIVE HERO SECTION */}
         <section className="relative overflow-hidden bg-[#1D030A] text-white py-14 sm:py-20 lg:py-24">
-          {/* Full-bleed Christmas & New Year Fireworks Background */}
+          {/* Full-bleed Christmas & New Year Fireworks Background (sharp, unblurred) */}
           <img
             src="/festive/christmas-new-year-bg.jpg"
-            alt=""
-            aria-hidden="true"
-            className="absolute inset-0 w-full h-full object-cover object-center scale-[1.01] pointer-events-none select-none"
+            alt="Christmas and New Year fireworks festive background"
+            className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
           />
-          {/* Rich burgundy gradient scrim for crisp text legibility while preserving tree, snow & fireworks */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#2A040E]/92 via-[#420716]/80 to-[#20030C]/78 pointer-events-none" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#1D030A]/85 via-transparent to-[#1D030A]/45 pointer-events-none" />
+          {/* Light gradient scrim only for text contrast — keeps tree, snow, gifts & fireworks clearly visible */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-black/20 pointer-events-none" />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Column */}
               <div className="lg:col-span-7 space-y-6">
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#B91C1C] text-white text-xs font-black tracking-wide shadow-lg shadow-red-900/40 border border-red-300/35">
+                  <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#B91C1C] text-white text-xs font-black tracking-wide shadow-lg shadow-black/40 border border-red-300/35">
                     <Snowflake className="w-3.5 h-3.5 text-amber-200" />
                     Christmas &amp; New Year Special Offer
                   </span>
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#2B0712]/80 backdrop-blur-md text-amber-200 text-xs font-extrabold border border-amber-300/40">
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#2B0712]/80 text-amber-200 text-xs font-extrabold border border-amber-300/40">
                     <Sparkles className="w-3.5 h-3.5 text-amber-300" />
                     SALE • 2026–2027
                   </span>
                 </div>
 
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black !text-white leading-[1.06] tracking-tight drop-shadow-[0_4px_18px_rgba(0,0,0,0.45)]">
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black !text-white leading-[1.06] tracking-tight drop-shadow-[0_3px_14px_rgba(0,0,0,0.8)]">
                   Flat{' '}
                   <span className="bg-gradient-to-r from-[#FDE047] via-[#FACC15] to-[#F59E0B] bg-clip-text text-transparent">
                     30% OFF
                   </span>{' '}
                   on 3-Month Plans
-                  <span className="block text-2xl sm:text-3xl lg:text-[2rem] text-white/95 mt-3 font-extrabold">
+                  <span className="block text-2xl sm:text-3xl lg:text-[2rem] text-white mt-3 font-extrabold drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
                     On ANY 3-Month Account Management Plan
                   </span>
                 </h1>
 
-                <p className="text-base sm:text-lg text-rose-50/90 leading-relaxed max-w-2xl drop-shadow-xs">
+                <p className="text-base sm:text-lg text-white/95 leading-relaxed max-w-2xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] font-medium">
                   Make 2027 your highest-revenue year across Indian and global marketplaces. Enroll in{' '}
                   <strong className="text-[#FDE047]">any 3-month plan and get flat 30% OFF across all 3 months</strong>{' '}
                   on Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy account management.
@@ -290,7 +288,7 @@ export default function ChristmasNewYearSalePage() {
 
                 {/* Countdown */}
                 <div className="space-y-2.5 pt-1">
-                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-300 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">
                     <Clock className="w-4 h-4" />
                     <span>Offer Ends In:</span>
                   </div>
@@ -301,14 +299,14 @@ export default function ChristmasNewYearSalePage() {
                 <div className="pt-3 flex flex-wrap items-center gap-4">
                   <a
                     href="#claim-offer"
-                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#EAB308] hover:from-[#FDE047] hover:to-[#FACC15] text-slate-950 font-black text-base shadow-[0_14px_35px_rgba(250,204,21,0.4)] transition-all hover:-translate-y-0.5"
+                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#EAB308] hover:from-[#FDE047] hover:to-[#FACC15] text-slate-950 font-black text-base shadow-[0_14px_35px_rgba(0,0,0,0.45)] transition-all hover:-translate-y-0.5"
                   >
                     <span>Claim My 30% OFF Now</span>
                     <ArrowRight className="w-5 h-5" />
                   </a>
                   <a
                     href="tel:+918787249407"
-                    className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full bg-[#240610]/80 hover:bg-[#3A0A19]/90 text-white font-bold text-sm sm:text-base border border-white/25 backdrop-blur-md transition-all"
+                    className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full bg-[#1C040B]/85 hover:bg-[#3A0A19]/95 text-white font-bold text-sm sm:text-base border border-white/30 transition-all shadow-lg"
                   >
                     <Phone className="w-4 h-4 text-[#FACC15]" />
                     <span>+91 878 724 9407</span>
@@ -316,7 +314,7 @@ export default function ChristmasNewYearSalePage() {
                 </div>
 
                 {/* Trust Strip */}
-                <div className="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-rose-100/95 font-semibold">
+                <div className="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-white font-bold drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]">
                   <span className="inline-flex items-center gap-1.5">
                     <ShieldCheck className="w-4 h-4 text-emerald-400" /> Zero Hidden Fees
                   </span>
@@ -331,7 +329,7 @@ export default function ChristmasNewYearSalePage() {
 
               {/* Right Column: Official Festive Voucher */}
               <div className="lg:col-span-5">
-                <div className="rounded-3xl bg-[#270611]/88 backdrop-blur-xl border border-amber-400/45 p-6 sm:p-8 shadow-[0_25px_70px_rgba(0,0,0,0.55)] space-y-5">
+                <div className="rounded-3xl bg-[#1F040C]/80 border border-amber-400/55 p-6 sm:p-8 shadow-[0_25px_70px_rgba(0,0,0,0.55)] space-y-5">
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2 text-[#FACC15] text-xs font-black uppercase tracking-widest">
                       <Gift className="w-4 h-4" />
