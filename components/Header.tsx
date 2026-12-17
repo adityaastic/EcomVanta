@@ -76,7 +76,7 @@ export default function Header({ onOpenPopup }: HeaderProps) {
                 href="/christmas-new-year-sale"
                 className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white text-xs font-black border border-amber-300/40 shadow-sm hover:brightness-110 transition-all"
               >
-                <Sparkles className="w-3 h-3" /> SALE: 30% OFF on 3-Month Plans &rarr;
+                <Sparkles className="w-3 h-3" /> SALE: 30% OFF + 15 Days FREE on 3-Month Plans &rarr;
               </Link>
             </div>
           </div>
@@ -316,10 +316,10 @@ export default function Header({ onOpenPopup }: HeaderProps) {
 
               <Link
                 href="/christmas-new-year-sale"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white text-xs font-black shadow-sm shadow-red-600/25 hover:brightness-110 transition-all"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white text-xs font-black shadow-sm shadow-red-600/25 hover:brightness-110 transition-all whitespace-nowrap"
               >
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>30% OFF Sale</span>
+                <span>30% OFF + 15d Free</span>
               </Link>
 
               {/* More Dropdown (Blog, Career, Founder, Download Catalogue) */}
@@ -612,7 +612,7 @@ export default function Header({ onOpenPopup }: HeaderProps) {
               className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 text-white font-black text-sm shadow-lg shadow-red-600/25"
             >
               <Sparkles className="w-4 h-4" />
-              <span>Christmas &amp; New Year Sale — 30% OFF</span>
+              <span>Festive Sale — 30% OFF + 15d FREE</span>
             </Link>
 
             {branding.showCatalogInHeader !== false && (

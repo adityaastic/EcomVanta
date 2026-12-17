@@ -8,7 +8,6 @@ import {
   Clock,
   Copy,
   Gift,
-  Percent,
   Sparkles,
   Snowflake,
   Tag,
@@ -114,7 +113,7 @@ export function SaleMarqueeRibbon({ href = '/christmas-new-year-sale' }: { href?
                   FLAT 30% OFF
                 </span>
                 <span className="text-white/95">
-                  on ANY 3-Month Account Management Plan
+                  on ANY 3-Month Package + <strong className="text-emerald-300">15 DAYS FREE EXTRA</strong>
                 </span>
                 <span className="inline-flex items-center gap-1 text-amber-200 group-hover:translate-x-0.5 transition-transform">
                   Claim Now <ArrowRight className="w-3.5 h-3.5" />
@@ -150,14 +149,21 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
       className="relative py-10 sm:py-14 bg-gradient-to-b from-slate-50 via-white to-slate-50 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-[2rem] overflow-hidden bg-[#1D030A] border border-amber-400/45 shadow-[0_25px_70px_-15px_rgba(185,28,28,0.45)]">
-          {/* Full-bleed Christmas & New Year Fireworks Background (sharp, unblurred) */}
+        <div className="relative rounded-[2rem] overflow-hidden bg-[#21030B] border border-amber-400/50 shadow-[0_25px_70px_-15px_rgba(185,28,28,0.45)]">
+          {/* Full-bleed Christmas & New Year Fireworks Background */}
           <img
             src="/festive/christmas-new-year-bg.jpg"
             alt="Christmas and New Year fireworks festive background"
             className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-black/20 pointer-events-none" />
+
+          {/* Cheerful Santa holding Happy New Year 2027 sign in bottom-right corner */}
+          <img
+            src="/festive/santa-2027.png"
+            alt="Santa Claus wishing Happy New Year 2027"
+            className="hidden lg:block absolute right-1 xl:right-3 bottom-0 w-36 xl:w-44 h-auto object-contain z-20 pointer-events-none select-none drop-shadow-[0_12px_24px_rgba(0,0,0,0.6)]"
+          />
 
           {/* Top SALE • SALE • SALE Strip inside card */}
           <div className="relative z-10">
@@ -166,15 +172,21 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
 
           <div className="relative z-10 p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Copy & CTAs */}
-            <div className="lg:col-span-7 space-y-5 text-white">
-              <div className="flex flex-wrap items-center gap-2.5">
-                <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-rose-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-red-600/30 border border-red-300/30">
-                  <Gift className="w-3.5 h-3.5" />
-                  Christmas &amp; Happy New Year Offer
+            <div className="lg:col-span-7 space-y-5 text-white lg:pl-4">
+              <div className="flex flex-wrap items-center gap-3 pt-3">
+                {/* Red Pill Badge with Santa Cap perched on top-left corner */}
+                <span className="relative inline-flex items-center gap-1.5 pl-7 pr-4 py-1.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#B91C1C] text-white text-xs font-black tracking-wide shadow-lg shadow-black/40 border border-red-300/35">
+                  <img
+                    src="/festive/santa-cap.png"
+                    alt="Santa cap"
+                    className="absolute -top-5 -left-4 w-11 h-10 object-contain drop-shadow-[0_4px_8px_rgba(0,0,0,0.5)] pointer-events-none select-none -rotate-6"
+                  />
+                  <Snowflake className="w-3.5 h-3.5 text-amber-200 shrink-0" />
+                  <span>Christmas &amp; New Year Special Offer</span>
                 </span>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-400/15 text-amber-200 text-xs font-extrabold border border-amber-300/30">
-                  <Snowflake className="w-3.5 h-3.5" />
-                  Limited Festive Slots
+                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500 text-slate-950 text-xs font-black shadow-md">
+                  <Gift className="w-3.5 h-3.5" />
+                  + 15 Days FREE Extra
                 </span>
               </div>
 
@@ -186,14 +198,14 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                   </span>{' '}
                   on 3-Month Plans
                 </h2>
-                <p className="text-lg sm:text-xl font-bold text-rose-100">
-                  On ANY 3-Month Marketplace Account Management Plan
+                <p className="text-lg sm:text-xl font-bold text-emerald-300">
+                  + 15 Days FREE Extra (105 Days Total!) on Any 3-Month Package
                 </p>
               </div>
 
               <p className="text-sm sm:text-base text-slate-200/90 leading-relaxed max-w-2xl">
                 Kickstart 2027 with higher marketplace sales and lower ACoS. Book{' '}
-                <strong className="text-amber-200">any 3-month plan and get flat 30% OFF across all 3 months</strong> across Amazon, Flipkart,
+                <strong className="text-amber-200">any 3-month package and get flat 30% OFF + 15 Days FREE Extra</strong> across Amazon, Flipkart,
                 Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy — including a free store audit and dedicated account manager.
               </p>
 
@@ -241,58 +253,63 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
               </div>
             </div>
 
-            {/* Right Offer Pass Card */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl bg-[#1F040C]/80 border border-amber-400/55 p-6 sm:p-7 space-y-5 shadow-[0_25px_60px_rgba(0,0,0,0.5)]">
+            {/* Right Offer Pass Card (padded cleanly so bottom-right Santa never covers card controls) */}
+            <div className="lg:col-span-5 lg:pr-12 xl:pr-16 lg:pb-8">
+              <div className="relative rounded-3xl bg-[#1F040C]/80 border border-amber-400/55 p-6 sm:p-7 space-y-5 shadow-[0_25px_60px_rgba(0,0,0,0.55)]">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-widest text-amber-300">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-widest text-[#FACC15]">
                     <Tag className="w-4 h-4" />
-                    Festive Savings Pass
+                    Official Festive Voucher
                   </span>
-                  <span className="px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-black uppercase">
-                    On Any 3-Month Plan
+                  <span className="px-2.5 py-1 rounded-full bg-[#DC2626] text-white text-[10px] font-black uppercase">
+                    Limited Slots
                   </span>
                 </div>
 
-                {/* Big 30% OFF Visual Callout */}
-                <div className="rounded-2xl bg-gradient-to-br from-red-600/90 via-rose-600/90 to-amber-600/90 p-5 text-center border border-amber-200/30 shadow-inner">
-                  <div className="flex items-center justify-center gap-1.5 text-xs font-black uppercase tracking-[0.2em] text-amber-100">
-                    <Percent className="w-3.5 h-3.5" />
-                    <span>Christmas + New Year 2027</span>
+                {/* 3-Month + 15 Days FREE Visual Breakdown matching reference */}
+                <div className="flex items-center gap-1.5 text-center">
+                  {['Mo 1', 'Mo 2', 'Mo 3'].map((m) => (
+                    <React.Fragment key={m}>
+                      <div className="flex-1 rounded-xl bg-gradient-to-b from-[#E11D48] via-[#DC2626] to-[#B91C1C] border border-red-300/35 py-2.5 px-1 shadow-md">
+                        <p className="text-[9px] font-bold text-rose-100 uppercase">{m}</p>
+                        <p className="text-lg sm:text-xl font-black text-white leading-none mt-0.5">30%</p>
+                        <p className="text-[8px] font-black text-amber-200 uppercase mt-0.5">OFF</p>
+                      </div>
+                      <span className="text-[#FACC15] font-black text-xs select-none">+</span>
+                    </React.Fragment>
+                  ))}
+                  <div className="flex-1 rounded-xl bg-gradient-to-b from-emerald-400 to-teal-600 border border-emerald-200/70 py-2.5 px-1 shadow-md">
+                    <p className="text-[9px] font-black text-slate-950 uppercase">Bonus</p>
+                    <p className="text-lg sm:text-xl font-black text-slate-950 leading-none mt-0.5">+15d</p>
+                    <p className="text-[8px] font-black text-slate-950 uppercase mt-0.5">FREE</p>
                   </div>
-                  <div className="text-5xl sm:text-6xl font-black text-white tracking-tight mt-1">
-                    30% OFF
-                  </div>
-                  <p className="text-xs sm:text-sm font-bold text-amber-100 mt-1">
-                    Choose Any 3-Month Plan • Month 1 + 2 + 3
-                  </p>
                 </div>
 
                 {/* Promo Code Copy Box */}
-                <div className="flex items-center justify-between gap-3 rounded-xl bg-slate-950/60 border border-dashed border-amber-300/60 px-4 py-3">
+                <div className="flex items-center justify-between gap-3 rounded-2xl bg-[#160309]/85 border-2 border-dashed border-amber-400/75 px-4 py-3">
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-wider text-slate-300">
-                      Offer Code
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-rose-100/80">
+                      Use Promo Code:
                     </p>
-                    <p className="text-lg font-black tracking-widest text-amber-300">
+                    <p className="text-lg sm:text-xl font-black tracking-widest text-[#FACC15]">
                       ECOMVANT30
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={handleCopyCode}
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FACC15] hover:bg-[#FDE047] text-slate-950 font-black text-xs transition-colors cursor-pointer shrink-0"
                   >
                     {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                    <span>{copied ? 'Copied!' : 'Copy Code'}</span>
+                    <span>{copied ? 'Copied!' : 'Copy'}</span>
                   </button>
                 </div>
 
                 {/* Countdown */}
                 <div className="space-y-2">
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-amber-200">
+                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#FACC15]">
                     <Clock className="w-3.5 h-3.5" />
-                    <span>Offer Ends Soon:</span>
+                    <span>Offer Ends In:</span>
                   </div>
                   <SaleCountdown compact />
                 </div>
@@ -301,9 +318,18 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                   href="/christmas-new-year-sale"
                   className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-extrabold transition-colors"
                 >
-                  <span>Explore All 9 Eligible Marketplace Plans</span>
+                  <span>Explore All 9 Eligible 3-Month Plans (+15 Days Free)</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
+              </div>
+
+              {/* Mobile & Tablet Santa display cleanly below card */}
+              <div className="flex lg:hidden justify-end mt-4 -mb-6 sm:-mb-10">
+                <img
+                  src="/festive/santa-2027.png"
+                  alt="Santa Claus wishing Happy New Year 2027"
+                  className="w-36 sm:w-44 h-auto object-contain drop-shadow-[0_12px_24px_rgba(0,0,0,0.6)] pointer-events-none select-none"
+                />
               </div>
             </div>
           </div>

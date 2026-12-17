@@ -119,6 +119,7 @@ const GROWTH_MONTHS = [
   {
     month: 'Month 1',
     badge: '30% OFF Applied',
+    isBonus: false,
     title: 'Full Store Audit, SEO & Foundation',
     points: [
       'Deep catalog, keyword, pricing & competitor audit',
@@ -129,6 +130,7 @@ const GROWTH_MONTHS = [
   {
     month: 'Month 2',
     badge: '30% OFF Applied',
+    isBonus: false,
     title: 'Ad Scaling, ACoS Cut & Traffic Surge',
     points: [
       'Structured PPC / PLA campaign launch & negative keyword pruning',
@@ -139,6 +141,7 @@ const GROWTH_MONTHS = [
   {
     month: 'Month 3',
     badge: '30% OFF Applied',
+    isBonus: false,
     title: 'Buy Box Dominance & Profit Scaling',
     points: [
       'Winner SKU scaling & inventory velocity forecasting',
@@ -146,20 +149,35 @@ const GROWTH_MONTHS = [
       'Full Q2–Q4 2027 multi-channel expansion roadmap',
     ],
   },
+  {
+    month: 'Bonus • +15 Days',
+    badge: '15 DAYS FREE EXTRA',
+    isBonus: true,
+    title: 'Complimentary 15-Day Bonus Growth Sprint',
+    points: [
+      'Full uninterrupted account & ad management at ₹0 extra fee',
+      'Days 91–105 campaign optimization to lock in peak sales momentum',
+      'Complete 105-day ROI report & next-quarter scaling handover',
+    ],
+  },
 ];
 
 const SALE_FAQS = [
   {
-    q: 'How does the Flat 30% OFF on 3-Month Plans offer work?',
-    a: 'When you choose any 3-month EcomVanta marketplace account management plan during the festive sale window, you get a flat 30% discount on our management fee across all 3 months (Month 1, Month 2, and Month 3). The 30% discount is applicable on 3-month plans.',
+    q: 'How does the Flat 30% OFF + 15 Days FREE Extra on 3-Month Packages work?',
+    a: 'When you choose any 3-month EcomVanta marketplace account management package during the festive sale window, you get a flat 30% discount on our management fee across all 3 months (Month 1, Month 2, and Month 3) PLUS 15 days FREE extra management (105 days total).',
   },
   {
-    q: 'Which account management services are eligible for this 30% OFF 3-month plan offer?',
-    a: 'All 3-month marketplace account management plans are eligible — Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, and Etsy. You can choose a 3-month plan for a single platform or bundle multiple platforms together.',
+    q: 'Which account management services are eligible for this 30% OFF + 15 Days FREE 3-month package offer?',
+    a: 'All 3-month marketplace account management packages are eligible — Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, and Etsy. You can choose a 3-month package for a single platform or bundle multiple platforms together.',
   },
   {
     q: 'Can I combine multiple marketplaces under the same festive offer?',
-    a: 'Yes! If you choose a 3-month plan for 2 or more marketplaces (for example, Amazon + Flipkart, or Myntra + AJIO, or Blinkit + Zepto), the flat 30% discount applies to every 3-month marketplace plan you onboard during this offer.',
+    a: 'Yes! If you choose a 3-month package for 2 or more marketplaces (for example, Amazon + Flipkart, or Myntra + AJIO, or Blinkit + Zepto), you get Flat 30% OFF plus 15 days FREE extra on every 3-month marketplace package you onboard during this offer.',
+  },
+  {
+    q: 'Do I get full account management during the 15 Days FREE Extra period?',
+    a: 'Yes! Days 91 to 105 include the exact same full-stack account management, ad optimization, account health monitoring, and weekly reporting at ₹0 extra management fee.',
   },
   {
     q: 'Are there any hidden charges or extra onboarding fees?',
@@ -216,9 +234,9 @@ export default function ChristmasNewYearSalePage() {
           phone: formData.phone,
           email: formData.email,
           city: formData.city,
-          service: `${selectedService} (3-Month Plan — 30% OFF)`,
-          message: `[Christmas & New Year Sale — Code: ECOMVANT30 | 30% OFF on 3-Month Plan] ${formData.message}`.trim(),
-          sourcePage: 'Christmas & New Year Sale Page (30% OFF on 3-Month Plan)',
+          service: `${selectedService} (3-Month Package — 30% OFF + 15 Days FREE Extra)`,
+          message: `[Christmas & New Year Sale — Code: ECOMVANT30 | 30% OFF + 15 Days FREE Extra on 3-Month Package] ${formData.message}`.trim(),
+          sourcePage: 'Christmas & New Year Sale Page (30% OFF + 15 Days FREE on 3-Month Package)',
         }),
       });
       const data = await res.json();
@@ -244,8 +262,8 @@ export default function ChristmasNewYearSalePage() {
         <SaleMarqueeRibbon href="#claim-offer" />
 
         {/* FESTIVE HERO SECTION */}
-        <section className="relative overflow-hidden bg-[#1D030A] text-white py-14 sm:py-20 lg:py-24">
-          {/* Full-bleed Christmas & New Year Fireworks Background (sharp, unblurred) */}
+        <section className="relative overflow-hidden bg-[#21030B] text-white pt-14 pb-16 sm:pt-18 sm:pb-20 lg:py-20">
+          {/* Full-bleed Christmas & New Year Fireworks Background */}
           <img
             src="/festive/christmas-new-year-bg.jpg"
             alt="Christmas and New Year fireworks festive background"
@@ -254,41 +272,58 @@ export default function ChristmasNewYearSalePage() {
           {/* Light gradient scrim only for text contrast — keeps tree, snow, gifts & fireworks clearly visible */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-black/20 pointer-events-none" />
 
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Cheerful Santa holding Happy New Year 2027 wooden sign — positioned left of FloatingActions */}
+          <img
+            src="/festive/santa-2027.png"
+            alt="Santa Claus wishing Happy New Year 2027"
+            className="hidden lg:block absolute right-20 xl:right-24 bottom-0 w-40 lg:w-44 xl:w-52 2xl:w-56 h-auto object-contain z-20 pointer-events-none select-none drop-shadow-[0_14px_28px_rgba(0,0,0,0.6)]"
+          />
+
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 relative z-10">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               {/* Left Column */}
-              <div className="lg:col-span-7 space-y-6">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#B91C1C] text-white text-xs font-black tracking-wide shadow-lg shadow-black/40 border border-red-300/35">
-                    <Snowflake className="w-3.5 h-3.5 text-amber-200" />
-                    Christmas &amp; New Year Special Offer
+              <div className="lg:col-span-7 space-y-5 sm:space-y-6 lg:pl-8 xl:pl-14">
+                <div className="flex flex-wrap items-center gap-3 pt-3">
+                  {/* Red Pill Badge with Santa Cap perched on top-left corner */}
+                  <span className="relative inline-flex items-center gap-2 pl-7 pr-4 py-1.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#B91C1C] text-white text-xs sm:text-sm font-extrabold tracking-wide shadow-lg shadow-black/40 border border-red-300/35">
+                    <img
+                      src="/festive/santa-cap.png"
+                      alt="Santa cap"
+                      className="absolute -top-5 -left-4 w-11 h-10 object-contain drop-shadow-[0_4px_8px_rgba(0,0,0,0.5)] pointer-events-none select-none -rotate-6"
+                    />
+                    <Snowflake className="w-3.5 h-3.5 text-amber-200 shrink-0" />
+                    <span>Christmas &amp; New Year Special Offer</span>
                   </span>
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#2B0712]/80 text-amber-200 text-xs font-extrabold border border-amber-300/40">
-                    <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                    SALE • 2026–2027
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-500 text-slate-950 text-xs font-black shadow-lg shadow-black/35">
+                    <Gift className="w-3.5 h-3.5" />
+                    + 15 DAYS FREE EXTRA
                   </span>
                 </div>
 
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black !text-white leading-[1.06] tracking-tight drop-shadow-[0_3px_14px_rgba(0,0,0,0.8)]">
+                <h1 className="text-4xl sm:text-5xl lg:text-[3.45rem] font-black !text-white leading-[1.06] tracking-tight drop-shadow-[0_3px_14px_rgba(0,0,0,0.8)]">
                   Flat{' '}
                   <span className="bg-gradient-to-r from-[#FDE047] via-[#FACC15] to-[#F59E0B] bg-clip-text text-transparent">
                     30% OFF
                   </span>{' '}
-                  on 3-Month Plans
-                  <span className="block text-2xl sm:text-3xl lg:text-[2rem] text-white mt-3 font-extrabold drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
-                    On ANY 3-Month Account Management Plan
+                  on 3-Month Packages
+                  <span className="block text-xl sm:text-2xl lg:text-[1.75rem] text-white mt-3 font-extrabold drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
+                    On ANY Account Management Service{' '}
+                    <span className="text-emerald-300">+ 15 Days FREE Extra</span>
                   </span>
                 </h1>
 
-                <p className="text-base sm:text-lg text-white/95 leading-relaxed max-w-2xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] font-medium">
-                  Make 2027 your highest-revenue year across Indian and global marketplaces. Enroll in{' '}
-                  <strong className="text-[#FDE047]">any 3-month plan and get flat 30% OFF across all 3 months</strong>{' '}
+                <p className="text-sm sm:text-base lg:text-[1.02rem] text-white/90 leading-relaxed max-w-xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] font-medium">
+                  Make 2027 your highest-revenue year across Indian and global marketplaces. Start with EcomVanta this
+                  Christmas &amp; New Year — enroll in{' '}
+                  <strong className="text-[#FDE047]">
+                    any 3-month package to save 30% OFF + get 15 Days FREE Extra (105 days total)
+                  </strong>{' '}
                   on Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy account management.
                 </p>
 
                 {/* Countdown */}
                 <div className="space-y-2.5 pt-1">
-                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-300 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">
+                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#FACC15] drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">
                     <Clock className="w-4 h-4" />
                     <span>Offer Ends In:</span>
                   </div>
@@ -296,10 +331,10 @@ export default function ChristmasNewYearSalePage() {
                 </div>
 
                 {/* Primary Hero CTAs */}
-                <div className="pt-3 flex flex-wrap items-center gap-4">
+                <div className="pt-2 flex flex-wrap items-center gap-3.5">
                   <a
                     href="#claim-offer"
-                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#EAB308] hover:from-[#FDE047] hover:to-[#FACC15] text-slate-950 font-black text-base shadow-[0_14px_35px_rgba(0,0,0,0.45)] transition-all hover:-translate-y-0.5"
+                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#EAB308] hover:from-[#FDE047] hover:to-[#FACC15] text-slate-950 font-black text-sm sm:text-base shadow-[0_14px_35px_rgba(0,0,0,0.45)] transition-all hover:-translate-y-0.5"
                   >
                     <span>Claim My 30% OFF Now</span>
                     <ArrowRight className="w-5 h-5" />
@@ -314,7 +349,7 @@ export default function ChristmasNewYearSalePage() {
                 </div>
 
                 {/* Trust Strip */}
-                <div className="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-white font-bold drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]">
+                <div className="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-white/95 font-bold drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]">
                   <span className="inline-flex items-center gap-1.5">
                     <ShieldCheck className="w-4 h-4 text-emerald-400" /> Zero Hidden Fees
                   </span>
@@ -327,9 +362,9 @@ export default function ChristmasNewYearSalePage() {
                 </div>
               </div>
 
-              {/* Right Column: Official Festive Voucher */}
-              <div className="lg:col-span-5">
-                <div className="rounded-3xl bg-[#1F040C]/80 border border-amber-400/55 p-6 sm:p-8 shadow-[0_25px_70px_rgba(0,0,0,0.55)] space-y-5">
+              {/* Right Column: Official Festive Voucher (offset cleanly so bottom-right Santa never obscures content) */}
+              <div className="lg:col-span-5 lg:pr-14 xl:pr-20 lg:pb-10">
+                <div className="relative rounded-3xl bg-[#1F040C]/80 border border-amber-400/55 p-6 sm:p-7 shadow-[0_25px_70px_rgba(0,0,0,0.6)] space-y-5">
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2 text-[#FACC15] text-xs font-black uppercase tracking-widest">
                       <Gift className="w-4 h-4" />
@@ -341,52 +376,55 @@ export default function ChristmasNewYearSalePage() {
                   </div>
 
                   {/* 3-Month Plan Eligibility Highlight */}
-                  <div className="rounded-xl bg-amber-400/15 border border-amber-300/45 px-4 py-2 text-center">
+                  <div className="rounded-xl bg-amber-400/15 border border-amber-300/40 px-3.5 py-2 text-center">
                     <p className="text-xs font-extrabold text-[#FDE047] tracking-wide">
-                      Applicable on ANY 3-Month Plan — Get Flat 30% OFF
+                      Any 3-Month Package — Flat 30% OFF + 15 Days FREE Extra!
                     </p>
                   </div>
 
-                  {/* 3-Month Discount Breakdown with + connectors */}
+                  {/* 3-Month Discount + 15 Days Free Breakdown with + connectors */}
                   <div className="flex items-center gap-1.5 sm:gap-2 text-center">
-                    {['Month 1', 'Month 2', 'Month 3'].map((m, idx) => (
+                    {['Month 1', 'Month 2', 'Month 3'].map((m) => (
                       <React.Fragment key={m}>
-                        <div className="flex-1 rounded-2xl bg-gradient-to-b from-[#DC2626] to-[#B91C1C] border border-red-300/35 py-3.5 px-2 shadow-md">
-                          <p className="text-[11px] font-bold text-rose-100 uppercase">{m}</p>
-                          <p className="text-2xl sm:text-[1.7rem] font-black text-white mt-0.5 leading-none">30%</p>
-                          <p className="text-[10px] font-black text-amber-200 uppercase mt-1">OFF</p>
+                        <div className="flex-1 rounded-2xl bg-gradient-to-b from-[#E11D48] via-[#DC2626] to-[#B91C1C] border border-red-300/35 py-3 px-1.5 shadow-md">
+                          <p className="text-[10px] font-bold text-rose-100 uppercase">{m}</p>
+                          <p className="text-xl sm:text-2xl font-black text-white mt-0.5 leading-none">30%</p>
+                          <p className="text-[9px] font-black text-amber-200 uppercase mt-1">OFF</p>
                         </div>
-                        {idx < 2 && (
-                          <span className="text-amber-300 font-black text-sm select-none">+</span>
-                        )}
+                        <span className="text-[#FACC15] font-black text-xs select-none">+</span>
                       </React.Fragment>
                     ))}
+                    <div className="flex-1 rounded-2xl bg-gradient-to-b from-emerald-400 to-teal-600 border border-emerald-200/70 py-3 px-1.5 shadow-md">
+                      <p className="text-[10px] font-black text-slate-950 uppercase">Bonus</p>
+                      <p className="text-xl sm:text-2xl font-black text-slate-950 mt-0.5 leading-none">+15d</p>
+                      <p className="text-[9px] font-black text-slate-950 uppercase mt-1">FREE</p>
+                    </div>
                   </div>
 
                   {/* Coupon Code Box */}
-                  <div className="flex items-center justify-between gap-3 rounded-2xl bg-[#14040A]/85 border-2 border-dashed border-amber-400/75 px-5 py-4">
+                  <div className="flex items-center justify-between gap-3 rounded-2xl bg-[#160309]/85 border-2 border-dashed border-amber-400/75 px-4 sm:px-5 py-3.5">
                     <div>
                       <p className="text-[11px] font-bold text-rose-100/80">
                         Use Promo Code:
                       </p>
-                      <p className="text-2xl font-black tracking-[0.14em] text-[#FACC15]">
+                      <p className="text-xl sm:text-2xl font-black tracking-[0.14em] text-[#FACC15]">
                         ECOMVANT30
                       </p>
                     </div>
                     <button
                       type="button"
                       onClick={handleCopyCode}
-                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#FDE047] text-slate-950 font-black text-xs transition-colors cursor-pointer shadow-md"
+                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#FDE047] text-slate-950 font-black text-xs transition-colors cursor-pointer shadow-md shrink-0"
                     >
                       {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                       <span>{copied ? 'Copied!' : 'Copy'}</span>
                     </button>
                   </div>
 
-                  <ul className="space-y-2.5 text-sm text-rose-50/95">
+                  <ul className="space-y-2 text-xs sm:text-sm text-rose-50/95">
                     {[
-                      'Flat 30% OFF when you choose any 3-month plan (Month 1, 2 & 3)',
-                      'Valid on ANY single or multi-platform 3-month account management plan',
+                      'Flat 30% OFF on any 3-month package (Month 1, 2 & 3)',
+                      'BONUS: +15 Days FREE Extra included (105 Days Total)',
                       'Dedicated Key Account Manager • Weekly Growth Calls',
                       'FREE Listing, SEO & Ad Account Audit (Worth ₹10,000)',
                     ].map((point) => (
@@ -396,6 +434,15 @@ export default function ChristmasNewYearSalePage() {
                       </li>
                     ))}
                   </ul>
+                </div>
+
+                {/* Mobile & Tablet Santa display cleanly below voucher */}
+                <div className="flex lg:hidden justify-end mt-4 -mb-16 sm:-mb-20">
+                  <img
+                    src="/festive/santa-2027.png"
+                    alt="Santa Claus wishing Happy New Year 2027"
+                    className="w-40 sm:w-48 h-auto object-contain drop-shadow-[0_12px_24px_rgba(0,0,0,0.6)] pointer-events-none select-none"
+                  />
                 </div>
               </div>
             </div>
@@ -411,10 +458,10 @@ export default function ChristmasNewYearSalePage() {
                 Applies to Every Platform
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-                Choose Any 3-Month Account Management Plan — Get Flat 30% OFF
+                Choose Any 3-Month Package — Get Flat 30% OFF + 15 Days FREE Extra
               </h2>
               <p className="text-sm sm:text-base text-slate-600">
-                Click any marketplace below to pre-select it in the claim form and lock in your Christmas &amp; New Year discount.
+                Click any marketplace below to pre-select it in the claim form and lock in 30% OFF + 15 free extra days (105 days total).
               </p>
             </div>
 
@@ -441,7 +488,7 @@ export default function ChristmasNewYearSalePage() {
                         </div>
                         <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-red-600 to-amber-600 text-white text-[11px] font-black uppercase tracking-wide shadow-xs">
                           <Percent className="w-3 h-3" />
-                          30% OFF • 3-Mo Plan
+                          30% OFF + 15d Free
                         </span>
                       </div>
 
@@ -466,7 +513,7 @@ export default function ChristmasNewYearSalePage() {
                         onClick={() => handleSelectPlatform(srv.id)}
                         className="flex-1 py-2.5 px-4 rounded-xl bg-[#081325] hover:bg-red-600 text-white font-extrabold text-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
                       >
-                        <span>Claim 30% OFF</span>
+                        <span>Claim 30% OFF + 15d Free</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </button>
                       <Link
@@ -483,46 +530,80 @@ export default function ChristmasNewYearSalePage() {
           </div>
         </section>
 
-        {/* 3-MONTH GROWTH SPRINT ROADMAP */}
+        {/* 3-MONTH + 15 DAYS FREE GROWTH SPRINT ROADMAP */}
         <section className="py-16 lg:py-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div className="text-center max-w-3xl mx-auto space-y-3">
               <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 text-[#0066FF] border border-blue-200 text-xs font-black uppercase tracking-wider">
                 <Calendar className="w-3.5 h-3.5" />
-                90-Day Festive Growth Plan
+                105-Day Festive Growth Plan (3 Months + 15 Days FREE)
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-                What Happens in Your First 3 Discounted Months
+                What Happens in Your 3 Months + 15 Free Extra Days
               </h2>
               <p className="text-sm sm:text-base text-slate-600">
-                You pay 30% less — while receiving our complete, full-stack senior account management execution.
+                You pay 30% less and get 15 bonus days free — while receiving our complete, full-stack senior account management execution.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {GROWTH_MONTHS.map((step, i) => (
                 <div
                   key={step.month}
-                  className="relative rounded-3xl p-7 bg-gradient-to-b from-slate-50 to-white border border-slate-200 shadow-sm space-y-4"
+                  className={`relative rounded-3xl p-6 space-y-4 ${
+                    step.isBonus
+                      ? 'bg-gradient-to-br from-[#064E3B] via-[#047857] to-[#081325] text-white border-2 border-emerald-400 shadow-xl shadow-emerald-900/20'
+                      : 'bg-gradient-to-b from-slate-50 to-white border border-slate-200 shadow-sm'
+                  }`}
                 >
-                  <div className="flex items-center justify-between">
-                    <span className="w-11 h-11 rounded-2xl bg-[#0066FF] text-white font-black text-lg flex items-center justify-center shadow-md shadow-blue-600/25">
-                      0{i + 1}
+                  <div className="flex items-center justify-between gap-2">
+                    <span
+                      className={`w-11 h-11 rounded-2xl font-black text-base flex items-center justify-center shadow-md ${
+                        step.isBonus
+                          ? 'bg-emerald-300 text-slate-950 shadow-emerald-500/30'
+                          : 'bg-[#0066FF] text-white shadow-blue-600/25'
+                      }`}
+                    >
+                      {step.isBonus ? '+15' : `0${i + 1}`}
                     </span>
-                    <span className="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-extrabold">
+                    <span
+                      className={`px-2.5 py-1 rounded-full text-[10px] font-black uppercase tracking-wider ${
+                        step.isBonus
+                          ? 'bg-amber-300 text-slate-950'
+                          : 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                      }`}
+                    >
                       {step.badge}
                     </span>
                   </div>
                   <div>
-                    <p className="text-xs font-black uppercase tracking-wider text-red-600">
+                    <p
+                      className={`text-xs font-black uppercase tracking-wider ${
+                        step.isBonus ? 'text-emerald-200' : 'text-red-600'
+                      }`}
+                    >
                       {step.month}
                     </p>
-                    <h3 className="text-xl font-black text-slate-900 mt-1">{step.title}</h3>
+                    <h3
+                      className={`text-lg font-black mt-1 ${
+                        step.isBonus ? '!text-white' : 'text-slate-900'
+                      }`}
+                    >
+                      {step.title}
+                    </h3>
                   </div>
-                  <ul className="space-y-2.5 text-sm text-slate-600">
+                  <ul
+                    className={`space-y-2.5 text-sm ${
+                      step.isBonus ? 'text-emerald-50' : 'text-slate-600'
+                    }`}
+                  >
                     {step.points.map((pt) => (
                       <li key={pt} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-[#0066FF] shrink-0 mt-0.5" />
+                        <CheckCircle2
+                          className={`w-4 h-4 shrink-0 mt-0.5 ${
+                            step.isBonus ? 'text-emerald-300' : 'text-[#0066FF]'
+                          }`}
+                        />
                         <span>{pt}</span>
                       </li>
                     ))}
@@ -548,11 +629,11 @@ export default function ChristmasNewYearSalePage() {
                     Code: ECOMVANT30
                   </span>
                   <h2 className="text-3xl font-black !text-white leading-tight">
-                    Lock Your Flat 30% OFF on Any 3-Month Plan
+                    Lock Flat 30% OFF + 15 Days FREE Extra on Any 3-Month Package
                   </h2>
                   <p className="text-sm text-rose-100 leading-relaxed">
-                    Fill in your details and our senior marketplace strategist will share your discounted 3-month plan
-                    proposal (30% OFF) + a complimentary store audit within 2 business hours.
+                    Fill in your details and our senior marketplace strategist will share your discounted 3-month package
+                    proposal (30% OFF + 15 Days FREE Extra = 105 Days Total) + a complimentary store audit within 2 business hours.
                   </p>
                 </div>
 
@@ -584,12 +665,12 @@ export default function ChristmasNewYearSalePage() {
                       <CheckCircle2 className="w-9 h-9" />
                     </div>
                     <h3 className="text-2xl font-black text-slate-900">
-                      Your 30% OFF Festive Slot is Locked!
+                      Your 30% OFF + 15 Days FREE Slot is Locked!
                     </h3>
                     <p className="text-sm text-slate-600 max-w-md mx-auto">
                       Thank you for claiming EcomVanta&apos;s Christmas &amp; Happy New Year Offer (Code:{' '}
                       <strong>ECOMVANT30</strong>). Our growth strategist will contact you shortly with your 3-month
-                      discounted proposal.
+                      discounted proposal + <strong>15 Days FREE Extra (105 Days Total)</strong>.
                     </p>
                     <button
                       type="button"
@@ -604,7 +685,7 @@ export default function ChristmasNewYearSalePage() {
                     <div className="flex items-center justify-between gap-2 pb-2 border-b border-slate-100">
                       <h3 className="text-xl font-black text-slate-900">Claim Christmas &amp; New Year Offer</h3>
                       <span className="text-xs font-extrabold text-red-600 bg-red-50 px-2.5 py-1 rounded-full">
-                        30% OFF • 3-Mo Plan
+                        30% OFF + 15d FREE
                       </span>
                     </div>
 
@@ -687,7 +768,7 @@ export default function ChristmasNewYearSalePage() {
 
                     <div>
                       <label className="block text-xs font-bold text-slate-700 mb-1.5">
-                        Select 3-Month Account Management Plan (Flat 30% OFF) *
+                        Select 3-Month Package (Flat 30% OFF + 15 Days FREE Extra) *
                       </label>
                       <div className="relative">
                         <Store className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -698,11 +779,11 @@ export default function ChristmasNewYearSalePage() {
                         >
                           {ELIGIBLE_SERVICES.map((s) => (
                             <option key={s.id} value={s.id}>
-                              {s.name} — 3-Month Plan (30% OFF)
+                              {s.name} — 3-Month Package (30% OFF + 15 Days FREE)
                             </option>
                           ))}
                           <option value="Multi-Marketplace Bundle (2+ Platforms)">
-                            Multi-Marketplace Bundle (2+ Platforms) — 3-Month Plan (30% OFF)
+                            Multi-Marketplace Bundle (2+ Platforms) — 3-Month Package (30% OFF + 15 Days FREE)
                           </option>
                         </select>
                       </div>
@@ -733,7 +814,7 @@ export default function ChristmasNewYearSalePage() {
                         </>
                       ) : (
                         <>
-                          <span>Claim Flat 30% OFF on 3-Month Plan</span>
+                          <span>Claim 30% OFF + 15 Days FREE Extra</span>
                           <ArrowRight className="w-5 h-5" />
                         </>
                       )}
@@ -766,7 +847,7 @@ export default function ChristmasNewYearSalePage() {
                 <span>Festive Offer FAQs</span>
               </h2>
               <p className="text-sm text-slate-600">
-                Everything you need to know about our Christmas &amp; Happy New Year 30% OFF offer.
+                Everything you need to know about our 3-month package 30% OFF + 15 Days FREE Extra offer.
               </p>
             </div>
 
@@ -790,7 +871,7 @@ export default function ChristmasNewYearSalePage() {
       <ContactPopupModal
         isOpen={popupOpen}
         onClose={() => setPopupOpen(false)}
-        sourcePage="Christmas & New Year Sale Page (30% OFF - 3 Months)"
+        sourcePage="Christmas & New Year Sale Page (30% OFF + 15 Days FREE - 3 Months)"
       />
     </>
   );

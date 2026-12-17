@@ -254,6 +254,19 @@ const CORE_STATIC_PAGES: {
     }),
   },
   {
+    path: '/christmas-new-year-sale',
+    slug: 'christmas-new-year-sale',
+    title: 'Christmas & Happy New Year Sale — Flat 30% OFF + 15 Days FREE on 3-Month Packages',
+    category: 'Promotional Offer',
+    adminEditUrl: '/admin/seo/bulk-editor',
+    getExcerptAndHtml: () => ({
+      excerpt: 'Get Flat 30% OFF plus 15 Days FREE Extra (105 Days Total) on any 3-month EcomVanta marketplace account management package.',
+      html: `<h2>Christmas &amp; Happy New Year Offer — 30% OFF + 15 Days FREE Extra</h2><p>Take any 3-month marketplace account management package across <a href="/amazon-seller-account-management-services">Amazon</a>, <a href="/flipkart-account-management-services">Flipkart</a>, <a href="/myntra-account-management-services">Myntra</a>, <a href="/meesho-account-management-services">Meesho</a>, <a href="/shopify-store-management-services">Shopify</a>, or <a href="/blinkit-seller-account-management-services">Blinkit</a> and lock in Flat 30% OFF plus 15 extra days completely free using promo code ECOMVANT30.</p>`,
+      image: '/festive/christmas-new-year-bg.jpg',
+      imageAlt: 'EcomVanta Christmas and New Year Sale Offer',
+    }),
+  },
+  {
     path: '/privacy-policy',
     slug: 'privacy-policy',
     title: 'Privacy Policy',
