@@ -15,8 +15,9 @@ const sora = Sora({
 
 export async function generateMetadata(): Promise<Metadata> {
   const dynamicMeta = await buildNextMetadataForRoute("/");
+  const { alternates: _rootAlternates, openGraph: _rootOg, ...sharedMeta } = dynamicMeta;
   return {
-    ...dynamicMeta,
+    ...sharedMeta,
     icons: {
       icon: [
         { url: "/favicon.ico?v=20260908", sizes: "any" },

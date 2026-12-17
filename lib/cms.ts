@@ -12,6 +12,7 @@ import {
 } from './cmsTypes';
 import { supabaseAdmin, supabase } from './supabase';
 import { getR2ObjectText } from './r2';
+import { CANONICAL_SERVICE_REDIRECTS, DEPRECATED_SERVICE_SLUGS } from './seoRedirects';
 
 export * from './cmsTypes';
 
@@ -104,6 +105,26 @@ export function normalizeBlogs(rawBlogs?: BlogPostItem[]): BlogPostItem[] {
 
 export function mergeSeoConfig(raw?: Partial<SeoSystemConfig>): SeoSystemConfig {
   if (!raw) return DEFAULT_SEO_CONFIG;
+
+  const baseRedirects = Array.isArray(raw.redirects) ? [...raw.redirects] : [...DEFAULT_SEO_CONFIG.redirects];
+  for (const [source, destination] of Object.entries(CANONICAL_SERVICE_REDIRECTS)) {
+    if (!baseRedirects.some((r) => r.source === source)) {
+      const defaultMatch = DEFAULT_SEO_CONFIG.redirects.find((r) => r.source === source);
+      baseRedirects.push(
+        defaultMatch || {
+          id: `canonical-${source.slice(1)}`,
+          source,
+          destination,
+          type: 301,
+          enabled: true,
+          hits: 0,
+          notes: 'Canonical duplicate route consolidation',
+          createdAt: '2026-12-17T00:00:00.000Z',
+        }
+      );
+    }
+  }
+
   return {
     ...DEFAULT_SEO_CONFIG,
     ...raw,
@@ -123,7 +144,7 @@ export function mergeSeoConfig(raw?: Partial<SeoSystemConfig>): SeoSystemConfig 
       ...DEFAULT_SEO_CONFIG.pageSeo,
       ...(raw.pageSeo || {}),
     },
-    redirects: Array.isArray(raw.redirects) ? raw.redirects : DEFAULT_SEO_CONFIG.redirects,
+    redirects: baseRedirects,
     robotsTxt: {
       ...DEFAULT_SEO_CONFIG.robotsTxt,
       ...(raw.robotsTxt || {}),
@@ -155,6 +176,10 @@ export function mergeSeoConfig(raw?: Partial<SeoSystemConfig>): SeoSystemConfig 
 
 export function mergeWithDefaults(rawData: any): SiteContentData {
   const data = sanitizeRestrictedMediaUrls(rawData || {});
+  const mergedServices = { ...DEFAULT_SITE_CONTENT.services, ...(data?.services || {}) };
+  for (const deprecatedSlug of DEPRECATED_SERVICE_SLUGS) {
+    delete mergedServices[deprecatedSlug];
+  }
   return {
     ...DEFAULT_SITE_CONTENT,
     ...data,
@@ -175,7 +200,7 @@ export function mergeWithDefaults(rawData: any): SiteContentData {
       seoContentBlocks: data?.homepage?.seoContentBlocks || DEFAULT_SITE_CONTENT.homepage.seoContentBlocks,
       showFounderSection: data?.homepage?.showFounderSection !== undefined ? data.homepage.showFounderSection : true,
     },
-    services: { ...DEFAULT_SITE_CONTENT.services, ...(data?.services || {}) },
+    services: mergedServices,
     caseStudies: { ...DEFAULT_SITE_CONTENT.caseStudies, ...(data?.caseStudies || {}) },
     blogs: normalizeBlogs(data?.blogs),
     careers: data?.careers || DEFAULT_SITE_CONTENT.careers,

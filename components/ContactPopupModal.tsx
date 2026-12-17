@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { Mail, User, Phone, MapPin, MessageSquare, X, CheckCircle2, Loader2 } from 'lucide-react';
 
 interface ContactPopupModalProps {
@@ -216,6 +217,18 @@ export default function ContactPopupModal({ isOpen, onClose, sourcePage = 'Consu
                   <span>Submit Query & Request Call</span>
                 )}
               </button>
+
+              <p className="text-[11px] text-slate-500 text-center leading-relaxed pt-1">
+                By submitting your details, you agree to our{' '}
+                <Link href="/privacy-policy" onClick={onClose} className="text-[#0066FF] hover:underline font-semibold">
+                  Privacy Policy
+                </Link>{' '}
+                and{' '}
+                <Link href="/terms-and-conditions" onClick={onClose} className="text-[#0066FF] hover:underline font-semibold">
+                  Terms &amp; Conditions
+                </Link>
+                .
+              </p>
             </form>
           )}
         </div>

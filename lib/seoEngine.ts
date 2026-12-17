@@ -15,6 +15,7 @@ import {
   stripHtmlToText,
   SeoAnalysisReport,
 } from './seoAnalyzer';
+import { DEPRECATED_SERVICE_SLUGS } from './seoRedirects';
 
 export interface SiteSeoPageEntry {
   id: string;
@@ -252,6 +253,45 @@ const CORE_STATIC_PAGES: {
       imageAlt: 'Ecommerce Service Provider in Delhi NCR - EcomVanta',
     }),
   },
+  {
+    path: '/privacy-policy',
+    slug: 'privacy-policy',
+    title: 'Privacy Policy',
+    category: 'Legal & Policy',
+    adminEditUrl: '/admin/seo/bulk-editor',
+    getExcerptAndHtml: () => ({
+      excerpt: 'Read the EcomVanta Privacy Policy explaining how we collect, use, protect, and handle personal and business contact information.',
+      html: `<h2>Privacy Policy</h2><p>EcomVanta Marketplace Solutions respects your privacy and protects the personal and business details submitted through our website and lead forms. Review our <a href="/terms-and-conditions">Terms &amp; Conditions</a>, <a href="/disclaimer">Disclaimer</a>, or <a href="/contact-us">Contact Us</a> for privacy requests.</p>`,
+      image: '/ecomvanta-logo.png',
+      imageAlt: 'EcomVanta Privacy Policy',
+    }),
+  },
+  {
+    path: '/terms-and-conditions',
+    slug: 'terms-and-conditions',
+    title: 'Terms & Conditions',
+    category: 'Legal & Policy',
+    adminEditUrl: '/admin/seo/bulk-editor',
+    getExcerptAndHtml: () => ({
+      excerpt: 'Terms and Conditions governing access to the EcomVanta website, consultations, and e-commerce marketplace management services.',
+      html: `<h2>Terms &amp; Conditions</h2><p>These Terms and Conditions govern your use of the EcomVanta website and marketplace growth services. See our <a href="/privacy-policy">Privacy Policy</a>, <a href="/disclaimer">Disclaimer</a>, or <a href="/contact-us">Contact Us</a>.</p>`,
+      image: '/ecomvanta-logo.png',
+      imageAlt: 'EcomVanta Terms and Conditions',
+    }),
+  },
+  {
+    path: '/disclaimer',
+    slug: 'disclaimer',
+    title: 'Disclaimer',
+    category: 'Legal & Policy',
+    adminEditUrl: '/admin/seo/bulk-editor',
+    getExcerptAndHtml: () => ({
+      excerpt: 'Legal disclaimer covering EcomVanta website information, independent agency status, third-party marketplace trademarks, and performance illustrations.',
+      html: `<h2>Disclaimer</h2><p>EcomVanta is an independent e-commerce agency and is not affiliated with or endorsed by third-party marketplaces unless expressly stated. See our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms-and-conditions">Terms &amp; Conditions</a>.</p>`,
+      image: '/ecomvanta-logo.png',
+      imageAlt: 'EcomVanta Legal Disclaimer',
+    }),
+  },
 ];
 
 export function buildValidInternalPathsSet(content: SiteContentData = DEFAULT_SITE_CONTENT): Set<string> {
@@ -260,7 +300,9 @@ export function buildValidInternalPathsSet(content: SiteContentData = DEFAULT_SI
   valid.add('/amazon-seller-account-management-services');
 
   Object.keys(content.services || {}).forEach((slug) => {
-    valid.add(`/${slug}`);
+    if (!DEPRECATED_SERVICE_SLUGS.has(slug)) {
+      valid.add(`/${slug}`);
+    }
   });
   Object.keys(content.caseStudies || {}).forEach((slug) => {
     valid.add(`/${slug}`);
@@ -346,6 +388,7 @@ export function buildSiteSeoInventory(content: SiteContentData = DEFAULT_SITE_CO
   };
 
   for (const [slug, srv] of Object.entries(allServicesMap)) {
+    if (DEPRECATED_SERVICE_SLUGS.has(slug)) continue;
     const urlPath = `/${slug}`;
     const savedSeo =
       cfg.pageSeo?.[urlPath] ||

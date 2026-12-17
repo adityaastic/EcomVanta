@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingActions from '@/components/FloatingActions';
@@ -329,6 +330,18 @@ export default function ContactUsPage() {
                         </>
                       )}
                     </button>
+
+                    <p className="text-xs text-slate-500 text-center leading-relaxed pt-1">
+                      By submitting this form, you agree to our{' '}
+                      <Link href="/privacy-policy" className="text-[#0066FF] hover:underline font-semibold">
+                        Privacy Policy
+                      </Link>{' '}
+                      and{' '}
+                      <Link href="/terms-and-conditions" className="text-[#0066FF] hover:underline font-semibold">
+                        Terms &amp; Conditions
+                      </Link>
+                      .
+                    </p>
                   </form>
                 )}
 

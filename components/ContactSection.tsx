@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { 
   CheckCircle2, 
   Loader2,
@@ -285,6 +286,18 @@ export default function ContactSection({ sourcePage = 'Website Lead Section' }: 
                     </span>
                     <span className="shine" />
                   </button>
+
+                  <p className="text-[11px] text-slate-400 text-center leading-relaxed">
+                    By submitting this form, you agree to our{' '}
+                    <Link href="/privacy-policy" className="text-[#00C2FF] hover:underline font-semibold">
+                      Privacy Policy
+                    </Link>{' '}
+                    and{' '}
+                    <Link href="/terms-and-conditions" className="text-[#00C2FF] hover:underline font-semibold">
+                      Terms &amp; Conditions
+                    </Link>
+                    .
+                  </p>
                 </form>
               )}
 

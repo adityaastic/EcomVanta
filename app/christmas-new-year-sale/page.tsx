@@ -724,6 +724,18 @@ export default function ChristmasNewYearSalePage() {
                         </>
                       )}
                     </button>
+
+                    <p className="text-[11px] text-slate-500 text-center leading-relaxed">
+                      By submitting this form, you agree to our{' '}
+                      <Link href="/privacy-policy" className="text-[#0066FF] hover:underline font-semibold">
+                        Privacy Policy
+                      </Link>{' '}
+                      and{' '}
+                      <Link href="/terms-and-conditions" className="text-[#0066FF] hover:underline font-semibold">
+                        Terms &amp; Conditions
+                      </Link>
+                      .
+                    </p>
                   </form>
                 )}
               </div>
