@@ -95,7 +95,7 @@ export function SaleMarqueeRibbon({ href = '/christmas-new-year-sale' }: { href?
   return (
     <Link
       href={href}
-      aria-label="Christmas and Happy New Year Sale - 30% Off for 3 Months on Any Account Management Service"
+      aria-label="Christmas and Happy New Year Sale - Flat 30% Off on Any 3-Month Account Management Plan"
       className="block w-full overflow-hidden bg-gradient-to-r from-[#991B1B] via-[#DC2626] to-[#B45309] text-white border-y border-amber-300/40 shadow-md group"
     >
       <div className="py-2.5 animate-sale-marquee">
@@ -111,10 +111,10 @@ export function SaleMarqueeRibbon({ href = '/christmas-new-year-sale' }: { href?
                   Christmas &amp; Happy New Year Offer 2027:
                 </span>
                 <span className="text-amber-200 underline decoration-amber-300/70 underline-offset-4">
-                  FLAT 30% OFF for 3 Months
+                  FLAT 30% OFF
                 </span>
                 <span className="text-white/95">
-                  on ANY Account Management Service
+                  on ANY 3-Month Account Management Plan
                 </span>
                 <span className="inline-flex items-center gap-1 text-amber-200 group-hover:translate-x-0.5 transition-transform">
                   Claim Now <ArrowRight className="w-3.5 h-3.5" />
@@ -179,16 +179,16 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                   <span className="bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400 bg-clip-text text-transparent">
                     30% OFF
                   </span>{' '}
-                  for 3 Months
+                  on 3-Month Plans
                 </h2>
                 <p className="text-lg sm:text-xl font-bold text-rose-100">
-                  On ANY Marketplace Account Management Service
+                  On ANY 3-Month Marketplace Account Management Plan
                 </p>
               </div>
 
               <p className="text-sm sm:text-base text-slate-200/90 leading-relaxed max-w-2xl">
-                Kickstart 2027 with higher marketplace sales and lower ACoS. Lock in{' '}
-                <strong className="text-amber-200">30% OFF for your first 3 full months</strong> across Amazon, Flipkart,
+                Kickstart 2027 with higher marketplace sales and lower ACoS. Book{' '}
+                <strong className="text-amber-200">any 3-month plan and get flat 30% OFF across all 3 months</strong> across Amazon, Flipkart,
                 Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy — including a free store audit and dedicated account manager.
               </p>
 
@@ -245,7 +245,7 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                     Festive Savings Pass
                   </span>
                   <span className="px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-black uppercase">
-                    Valid for 3 Months
+                    On Any 3-Month Plan
                   </span>
                 </div>
 
@@ -259,7 +259,7 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                     30% OFF
                   </div>
                   <p className="text-xs sm:text-sm font-bold text-amber-100 mt-1">
-                    Month 1 + Month 2 + Month 3 • Any Marketplace
+                    Choose Any 3-Month Plan • Month 1 + 2 + 3
                   </p>
                 </div>
 

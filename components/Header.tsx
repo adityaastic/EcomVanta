@@ -76,7 +76,7 @@ export default function Header({ onOpenPopup }: HeaderProps) {
                 href="/christmas-new-year-sale"
                 className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white text-xs font-black border border-amber-300/40 shadow-sm hover:brightness-110 transition-all"
               >
-                <Sparkles className="w-3 h-3" /> SALE: 30% OFF (3 Months) &rarr;
+                <Sparkles className="w-3 h-3" /> SALE: 30% OFF on 3-Month Plans &rarr;
               </Link>
             </div>
           </div>

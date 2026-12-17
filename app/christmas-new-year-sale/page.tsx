@@ -150,16 +150,16 @@ const GROWTH_MONTHS = [
 
 const SALE_FAQS = [
   {
-    q: 'How does the 30% OFF for 3 months Christmas & New Year offer work?',
-    a: 'When you sign up for any EcomVanta marketplace account management service during the festive sale window, you get a flat 30% discount on our monthly management fee for your first 3 consecutive months (Month 1, Month 2, and Month 3).',
+    q: 'How does the Flat 30% OFF on 3-Month Plans offer work?',
+    a: 'When you choose any 3-month EcomVanta marketplace account management plan during the festive sale window, you get a flat 30% discount on our management fee across all 3 months (Month 1, Month 2, and Month 3). The 30% discount is applicable on 3-month plans.',
   },
   {
-    q: 'Which account management services are eligible for this 30% OFF offer?',
-    a: 'All marketplace account management plans are eligible — Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, and Etsy. You can apply the 30% discount to one platform or bundle multiple platforms together.',
+    q: 'Which account management services are eligible for this 30% OFF 3-month plan offer?',
+    a: 'All 3-month marketplace account management plans are eligible — Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, and Etsy. You can choose a 3-month plan for a single platform or bundle multiple platforms together.',
   },
   {
     q: 'Can I combine multiple marketplaces under the same festive offer?',
-    a: 'Yes! If you want us to manage 2 or more marketplaces (for example, Amazon + Flipkart, or Myntra + AJIO, or Blinkit + Zepto), the flat 30% discount for 3 months applies to every marketplace you onboard during this offer.',
+    a: 'Yes! If you choose a 3-month plan for 2 or more marketplaces (for example, Amazon + Flipkart, or Myntra + AJIO, or Blinkit + Zepto), the flat 30% discount applies to every 3-month marketplace plan you onboard during this offer.',
   },
   {
     q: 'Are there any hidden charges or extra onboarding fees?',
@@ -216,9 +216,9 @@ export default function ChristmasNewYearSalePage() {
           phone: formData.phone,
           email: formData.email,
           city: formData.city,
-          service: `${selectedService} (30% OFF × 3 Months)`,
-          message: `[Christmas & New Year Sale — Code: ECOMVANT30 | 30% OFF for 3 Months] ${formData.message}`.trim(),
-          sourcePage: 'Christmas & New Year Sale Page (30% OFF - 3 Months)',
+          service: `${selectedService} (3-Month Plan — 30% OFF)`,
+          message: `[Christmas & New Year Sale — Code: ECOMVANT30 | 30% OFF on 3-Month Plan] ${formData.message}`.trim(),
+          sourcePage: 'Christmas & New Year Sale Page (30% OFF on 3-Month Plan)',
         }),
       });
       const data = await res.json();
@@ -269,15 +269,15 @@ export default function ChristmasNewYearSalePage() {
                   <span className="bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400 bg-clip-text text-transparent">
                     30% OFF
                   </span>{' '}
-                  for 3 Months
+                  on 3-Month Plans
                   <span className="block text-2xl sm:text-3xl lg:text-4xl text-rose-100 mt-3 font-extrabold">
-                    On ANY Account Management Service
+                    On ANY 3-Month Account Management Plan
                   </span>
                 </h1>
 
                 <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-2xl">
-                  Make 2027 your highest-revenue year across Indian and global marketplaces. Start with EcomVanta this
-                  Christmas &amp; New Year and save <strong className="text-amber-200">30% every month for 3 full months</strong>{' '}
+                  Make 2027 your highest-revenue year across Indian and global marketplaces. Enroll in{' '}
+                  <strong className="text-amber-200">any 3-month plan and get flat 30% OFF across all 3 months</strong>{' '}
                   on Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy account management.
                 </p>
 
@@ -335,6 +335,13 @@ export default function ChristmasNewYearSalePage() {
                     </span>
                   </div>
 
+                  {/* 3-Month Plan Eligibility Highlight */}
+                  <div className="rounded-xl bg-amber-400/15 border border-amber-300/40 px-4 py-2.5 text-center">
+                    <p className="text-xs font-extrabold text-amber-200 tracking-wide">
+                      Applicable on ANY 3-Month Plan — Get Flat 30% OFF
+                    </p>
+                  </div>
+
                   {/* 3-Month Discount Breakdown */}
                   <div className="grid grid-cols-3 gap-2.5 text-center">
                     {['Month 1', 'Month 2', 'Month 3'].map((m) => (
@@ -371,8 +378,8 @@ export default function ChristmasNewYearSalePage() {
 
                   <ul className="space-y-2.5 text-sm text-slate-100">
                     {[
-                      'Flat 30% OFF every month for 3 full months',
-                      'Valid on ANY single or multi-platform account management plan',
+                      'Flat 30% OFF when you choose any 3-month plan (Month 1, 2 & 3)',
+                      'Valid on ANY single or multi-platform 3-month account management plan',
                       'Dedicated Key Account Manager + Weekly Growth Calls',
                       'FREE Listing, SEO & Ad Account Audit (Worth ₹10,000)',
                     ].map((point) => (
@@ -397,7 +404,7 @@ export default function ChristmasNewYearSalePage() {
                 Applies to Every Platform
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-                Choose Any Account Management Service — Get 30% OFF for 3 Months
+                Choose Any 3-Month Account Management Plan — Get Flat 30% OFF
               </h2>
               <p className="text-sm sm:text-base text-slate-600">
                 Click any marketplace below to pre-select it in the claim form and lock in your Christmas &amp; New Year discount.
@@ -427,7 +434,7 @@ export default function ChristmasNewYearSalePage() {
                         </div>
                         <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-red-600 to-amber-600 text-white text-[11px] font-black uppercase tracking-wide shadow-xs">
                           <Percent className="w-3 h-3" />
-                          30% OFF × 3 Mo
+                          30% OFF • 3-Mo Plan
                         </span>
                       </div>
 
@@ -534,11 +541,11 @@ export default function ChristmasNewYearSalePage() {
                     Code: ECOMVANT30
                   </span>
                   <h2 className="text-3xl font-black !text-white leading-tight">
-                    Lock Your Flat 30% OFF for 3 Months
+                    Lock Your Flat 30% OFF on Any 3-Month Plan
                   </h2>
                   <p className="text-sm text-rose-100 leading-relaxed">
-                    Fill in your details and our senior marketplace strategist will share your discounted 3-month plan + a
-                    complimentary store audit within 2 business hours.
+                    Fill in your details and our senior marketplace strategist will share your discounted 3-month plan
+                    proposal (30% OFF) + a complimentary store audit within 2 business hours.
                   </p>
                 </div>
 
@@ -590,7 +597,7 @@ export default function ChristmasNewYearSalePage() {
                     <div className="flex items-center justify-between gap-2 pb-2 border-b border-slate-100">
                       <h3 className="text-xl font-black text-slate-900">Claim Christmas &amp; New Year Offer</h3>
                       <span className="text-xs font-extrabold text-red-600 bg-red-50 px-2.5 py-1 rounded-full">
-                        30% OFF × 3 Mo
+                        30% OFF • 3-Mo Plan
                       </span>
                     </div>
 
@@ -673,7 +680,7 @@ export default function ChristmasNewYearSalePage() {
 
                     <div>
                       <label className="block text-xs font-bold text-slate-700 mb-1.5">
-                        Select Account Management Service (30% OFF for 3 Months) *
+                        Select 3-Month Account Management Plan (Flat 30% OFF) *
                       </label>
                       <div className="relative">
                         <Store className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -684,11 +691,11 @@ export default function ChristmasNewYearSalePage() {
                         >
                           {ELIGIBLE_SERVICES.map((s) => (
                             <option key={s.id} value={s.id}>
-                              {s.name} — 30% OFF (3 Months)
+                              {s.name} — 3-Month Plan (30% OFF)
                             </option>
                           ))}
                           <option value="Multi-Marketplace Bundle (2+ Platforms)">
-                            Multi-Marketplace Bundle (2+ Platforms) — 30% OFF (3 Months)
+                            Multi-Marketplace Bundle (2+ Platforms) — 3-Month Plan (30% OFF)
                           </option>
                         </select>
                       </div>
@@ -719,7 +726,7 @@ export default function ChristmasNewYearSalePage() {
                         </>
                       ) : (
                         <>
-                          <span>Claim Flat 30% OFF for 3 Months</span>
+                          <span>Claim Flat 30% OFF on 3-Month Plan</span>
                           <ArrowRight className="w-5 h-5" />
                         </>
                       )}
