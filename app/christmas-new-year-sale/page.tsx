@@ -263,14 +263,12 @@ export default function ChristmasNewYearSalePage() {
 
         {/* FESTIVE HERO SECTION */}
         <section className="relative overflow-hidden bg-[#21030B] text-white pt-14 pb-16 sm:pt-18 sm:pb-20 lg:py-20">
-          {/* Full-bleed Christmas & New Year Fireworks Background */}
+          {/* Full-bleed Christmas & New Year Fireworks Background (zero overlay) */}
           <img
             src="/festive/christmas-new-year-bg.jpg"
             alt="Christmas and New Year fireworks festive background"
             className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
           />
-          {/* Light gradient scrim only for text contrast — keeps tree, snow, gifts & fireworks clearly visible */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-black/20 pointer-events-none" />
 
           {/* Cheerful Santa holding Happy New Year 2027 wooden sign — positioned left of FloatingActions */}
           <img

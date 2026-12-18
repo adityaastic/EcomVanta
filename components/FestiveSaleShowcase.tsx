@@ -150,13 +150,12 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative rounded-[2rem] overflow-hidden bg-[#21030B] border border-amber-400/50 shadow-[0_25px_70px_-15px_rgba(185,28,28,0.45)]">
-          {/* Full-bleed Christmas & New Year Fireworks Background */}
+          {/* Full-bleed Christmas & New Year Fireworks Background (zero overlay) */}
           <img
             src="/festive/christmas-new-year-bg.jpg"
             alt="Christmas and New Year fireworks festive background"
             className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-black/20 pointer-events-none" />
 
           {/* Cheerful Santa holding Happy New Year 2027 sign in bottom-right corner */}
           <img
