@@ -118,7 +118,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
 const GROWTH_MONTHS = [
   {
     month: 'Month 1',
-    badge: '30% OFF Applied',
+    badge: '3-Mo Bundle • 30% OFF',
     isBonus: false,
     title: 'Full Store Audit, SEO & Foundation',
     points: [
@@ -129,7 +129,7 @@ const GROWTH_MONTHS = [
   },
   {
     month: 'Month 2',
-    badge: '30% OFF Applied',
+    badge: '3-Mo Bundle • 30% OFF',
     isBonus: false,
     title: 'Ad Scaling, ACoS Cut & Traffic Surge',
     points: [
@@ -140,7 +140,7 @@ const GROWTH_MONTHS = [
   },
   {
     month: 'Month 3',
-    badge: '30% OFF Applied',
+    badge: '3-Mo Bundle • 30% OFF',
     isBonus: false,
     title: 'Buy Box Dominance & Profit Scaling',
     points: [
@@ -164,16 +164,20 @@ const GROWTH_MONTHS = [
 
 const SALE_FAQS = [
   {
-    q: 'How does the Flat 30% OFF + 15 Days FREE Extra on 3-Month Packages work?',
-    a: 'When you choose any 3-month EcomVanta marketplace account management package during the festive sale window, you get a flat 30% discount on our management fee across all 3 months (Month 1, Month 2, and Month 3) PLUS 15 days FREE extra management (105 days total).',
+    q: 'How does the Flat 30% OFF + 15 Days FREE Extra festive offer work?',
+    a: 'When you book 3 months together as a single upfront 3-month EcomVanta marketplace account management package during the festive sale window, you get a flat 30% discount on the total 3-month package fee PLUS 15 days FREE extra management (105 days total).',
   },
   {
-    q: 'Which account management services are eligible for this 30% OFF + 15 Days FREE 3-month package offer?',
-    a: 'All 3-month marketplace account management packages are eligible — Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, and Etsy. You can choose a 3-month package for a single platform or bundle multiple platforms together.',
+    q: 'Is this 30% OFF + 15 Days FREE offer valid on 1-month (month-to-month) plans?',
+    a: 'No. This festive discount is exclusively applicable when you book all 3 months together in one single 3-month package. It does not apply to standalone 1-month or month-by-month billing plans.',
+  },
+  {
+    q: 'Which account management services are eligible for this 3-month bundle offer?',
+    a: 'All 3-month marketplace account management packages are eligible — Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, and Etsy. You can book a 3-month bundle for a single platform or combine multiple platforms together.',
   },
   {
     q: 'Can I combine multiple marketplaces under the same festive offer?',
-    a: 'Yes! If you choose a 3-month package for 2 or more marketplaces (for example, Amazon + Flipkart, or Myntra + AJIO, or Blinkit + Zepto), you get Flat 30% OFF plus 15 days FREE extra on every 3-month marketplace package you onboard during this offer.',
+    a: 'Yes! When you book 3 months together for 2 or more marketplaces (for example, Amazon + Flipkart, or Myntra + AJIO, or Blinkit + Zepto), you get Flat 30% OFF plus 15 days FREE extra on every 3-month marketplace package you onboard during this offer.',
   },
   {
     q: 'Do I get full account management during the 15 Days FREE Extra period?',
@@ -181,11 +185,11 @@ const SALE_FAQS = [
   },
   {
     q: 'Are there any hidden charges or extra onboarding fees?',
-    a: 'No hidden charges. Your discounted monthly fee covers dedicated account management, catalog optimization, ad management, account health monitoring, and weekly reporting. Marketplace ad spend is paid directly to the platform.',
+    a: 'No hidden charges. Your discounted 3-month bundle fee covers dedicated account management, catalog optimization, ad management, account health monitoring, and weekly reporting. Marketplace ad spend is paid directly to the platform.',
   },
   {
     q: 'Until when is the Christmas & Happy New Year 2027 offer valid?',
-    a: 'This festive offer is valid through January 5, 2027 (or until our limited festive onboarding slots are filled). Submit the claim form below to lock your 30% discount rate immediately.',
+    a: 'This festive offer is valid through January 5, 2027 (or until our limited festive onboarding slots are filled). Submit the claim form below to lock your 30% discount + 15 free days rate immediately.',
   },
 ];
 
@@ -303,20 +307,20 @@ export default function ChristmasNewYearSalePage() {
                   <span className="bg-gradient-to-r from-[#FDE047] via-[#FACC15] to-[#F59E0B] bg-clip-text text-transparent">
                     30% OFF
                   </span>{' '}
-                  on 3-Month Packages
+                  on 3 Months Together
                   <span className="block text-xl sm:text-2xl lg:text-[1.75rem] text-white mt-3 font-extrabold drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
-                    On ANY Account Management Service{' '}
+                    Book a 3-Month Bundle Together &amp; Get{' '}
                     <span className="text-emerald-300">+ 15 Days FREE Extra</span>
                   </span>
                 </h1>
 
-                <p className="text-sm sm:text-base lg:text-[1.02rem] text-white/90 leading-relaxed max-w-xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] font-medium">
-                  Make 2027 your highest-revenue year across Indian and global marketplaces. Start with EcomVanta this
-                  Christmas &amp; New Year — enroll in{' '}
+                <p className="text-sm sm:text-base lg:text-[1.02rem] text-white/95 leading-relaxed max-w-xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] font-medium">
+                  Make 2027 your highest-revenue year across Indian and global marketplaces. Book{' '}
                   <strong className="text-[#FDE047]">
-                    any 3-month package to save 30% OFF + get 15 Days FREE Extra (105 days total)
+                    all 3 months together in one single package to unlock Flat 30% OFF + 15 Days FREE Extra (105 days total)
                   </strong>{' '}
-                  on Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy account management.
+                  on Amazon, Flipkart, Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy.{' '}
+                  <span className="text-amber-200 font-semibold">(Valid on 3-month upfront bundle only — not on 1-month plans.)</span>
                 </p>
 
                 {/* Countdown */}
@@ -373,29 +377,40 @@ export default function ChristmasNewYearSalePage() {
                     </span>
                   </div>
 
-                  {/* 3-Month Plan Eligibility Highlight */}
-                  <div className="rounded-xl bg-amber-400/15 border border-amber-300/40 px-3.5 py-2 text-center">
+                  {/* 3-Month Upfront Bundle Eligibility Highlight */}
+                  <div className="rounded-xl bg-amber-400/15 border border-amber-300/45 px-3.5 py-2 text-center">
                     <p className="text-xs font-extrabold text-[#FDE047] tracking-wide">
-                      Any 3-Month Package — Flat 30% OFF + 15 Days FREE Extra!
+                      Book 3 Months Together → Flat 30% OFF + 15 Days FREE!
+                    </p>
+                    <p className="text-[10px] font-semibold text-rose-100/90 mt-0.5">
+                      Single 3-Month Upfront Bundle Only • Not Valid on Month-by-Month Plans
                     </p>
                   </div>
 
-                  {/* 3-Month Discount + 15 Days Free Breakdown with + connectors */}
-                  <div className="flex items-center gap-1.5 sm:gap-2 text-center">
-                    {['Month 1', 'Month 2', 'Month 3'].map((m) => (
-                      <React.Fragment key={m}>
-                        <div className="flex-1 rounded-2xl bg-gradient-to-b from-[#E11D48] via-[#DC2626] to-[#B91C1C] border border-red-300/35 py-3 px-1.5 shadow-md">
-                          <p className="text-[10px] font-bold text-rose-100 uppercase">{m}</p>
-                          <p className="text-xl sm:text-2xl font-black text-white mt-0.5 leading-none">30%</p>
-                          <p className="text-[9px] font-black text-amber-200 uppercase mt-1">OFF</p>
-                        </div>
-                        <span className="text-[#FACC15] font-black text-xs select-none">+</span>
-                      </React.Fragment>
-                    ))}
-                    <div className="flex-1 rounded-2xl bg-gradient-to-b from-emerald-400 to-teal-600 border border-emerald-200/70 py-3 px-1.5 shadow-md">
-                      <p className="text-[10px] font-black text-slate-950 uppercase">Bonus</p>
-                      <p className="text-xl sm:text-2xl font-black text-slate-950 mt-0.5 leading-none">+15d</p>
-                      <p className="text-[9px] font-black text-slate-950 uppercase mt-1">FREE</p>
+                  {/* Unified 3-Month Bundle + 15 Days Free Visual (NOT month-by-month) */}
+                  <div className="flex items-center gap-2.5 text-center">
+                    <div className="flex-[1.35] rounded-2xl bg-gradient-to-b from-[#E11D48] via-[#DC2626] to-[#B91C1C] border border-red-300/40 py-4 px-3 shadow-md">
+                      <p className="text-[10px] font-extrabold text-amber-200 uppercase tracking-wider">
+                        3 Months Together
+                      </p>
+                      <p className="text-3xl sm:text-[2rem] font-black text-white mt-1 leading-none">
+                        30% OFF
+                      </p>
+                      <p className="text-[10px] font-bold text-rose-100 uppercase mt-1.5">
+                        One Single Bundle
+                      </p>
+                    </div>
+                    <span className="text-[#FACC15] font-black text-lg select-none">+</span>
+                    <div className="flex-1 rounded-2xl bg-gradient-to-b from-emerald-400 to-teal-600 border border-emerald-200/80 py-4 px-2.5 shadow-md">
+                      <p className="text-[10px] font-black text-slate-950 uppercase tracking-wider">
+                        Bonus Extra
+                      </p>
+                      <p className="text-3xl sm:text-[2rem] font-black text-slate-950 mt-1 leading-none">
+                        +15 Days
+                      </p>
+                      <p className="text-[10px] font-black text-slate-950 uppercase mt-1.5">
+                        FREE (105d Total)
+                      </p>
                     </div>
                   </div>
 
@@ -421,7 +436,7 @@ export default function ChristmasNewYearSalePage() {
 
                   <ul className="space-y-2 text-xs sm:text-sm text-rose-50/95">
                     {[
-                      'Flat 30% OFF on any 3-month package (Month 1, 2 & 3)',
+                      'Flat 30% OFF when you book 3 months together (not valid on 1-month plans)',
                       'BONUS: +15 Days FREE Extra included (105 Days Total)',
                       'Dedicated Key Account Manager • Weekly Growth Calls',
                       'FREE Listing, SEO & Ad Account Audit (Worth ₹10,000)',
@@ -456,10 +471,10 @@ export default function ChristmasNewYearSalePage() {
                 Applies to Every Platform
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-                Choose Any 3-Month Package — Get Flat 30% OFF + 15 Days FREE Extra
+                Book 3 Months Together — Get Flat 30% OFF + 15 Days FREE Extra
               </h2>
               <p className="text-sm sm:text-base text-slate-600">
-                Click any marketplace below to pre-select it in the claim form and lock in 30% OFF + 15 free extra days (105 days total).
+                Click any marketplace below to pre-select your single 3-month bundle and lock in 30% OFF + 15 free extra days (105 days total — not valid on 1-month plans).
               </p>
             </div>
 
@@ -627,11 +642,11 @@ export default function ChristmasNewYearSalePage() {
                     Code: ECOMVANT30
                   </span>
                   <h2 className="text-3xl font-black !text-white leading-tight">
-                    Lock Flat 30% OFF + 15 Days FREE Extra on Any 3-Month Package
+                    Book 3 Months Together: Flat 30% OFF + 15 Days FREE Extra
                   </h2>
                   <p className="text-sm text-rose-100 leading-relaxed">
-                    Fill in your details and our senior marketplace strategist will share your discounted 3-month package
-                    proposal (30% OFF + 15 Days FREE Extra = 105 Days Total) + a complimentary store audit within 2 business hours.
+                    Fill in your details and our senior marketplace strategist will share your discounted 3-month upfront bundle
+                    proposal (Flat 30% OFF + 15 Days FREE Extra = 105 Days Total) + a complimentary store audit within 2 business hours.
                   </p>
                 </div>
 
@@ -766,7 +781,7 @@ export default function ChristmasNewYearSalePage() {
 
                     <div>
                       <label className="block text-xs font-bold text-slate-700 mb-1.5">
-                        Select 3-Month Package (Flat 30% OFF + 15 Days FREE Extra) *
+                        Select 3-Month Upfront Bundle (Flat 30% OFF + 15 Days FREE Extra) *
                       </label>
                       <div className="relative">
                         <Store className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />

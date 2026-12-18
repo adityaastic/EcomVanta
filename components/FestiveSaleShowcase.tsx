@@ -94,7 +94,7 @@ export function SaleMarqueeRibbon({ href = '/christmas-new-year-sale' }: { href?
   return (
     <Link
       href={href}
-      aria-label="Christmas and Happy New Year Sale - Flat 30% Off on Any 3-Month Account Management Plan"
+      aria-label="Christmas and Happy New Year Sale - Book 3 Months Together for Flat 30% Off plus 15 Days Free Extra"
       className="block w-full overflow-hidden bg-gradient-to-r from-[#991B1B] via-[#DC2626] to-[#B45309] text-white border-y border-amber-300/40 shadow-md group"
     >
       <div className="py-2.5 animate-sale-marquee">
@@ -113,7 +113,7 @@ export function SaleMarqueeRibbon({ href = '/christmas-new-year-sale' }: { href?
                   FLAT 30% OFF
                 </span>
                 <span className="text-white/95">
-                  on ANY 3-Month Package + <strong className="text-emerald-300">15 DAYS FREE EXTRA</strong>
+                  when you Book 3 Months Together + <strong className="text-emerald-300">15 DAYS FREE EXTRA</strong>
                 </span>
                 <span className="inline-flex items-center gap-1 text-amber-200 group-hover:translate-x-0.5 transition-transform">
                   Claim Now <ArrowRight className="w-3.5 h-3.5" />
@@ -190,22 +190,23 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
               </div>
 
               <div className="space-y-2">
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black !text-white leading-[1.08] tracking-tight">
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black !text-white leading-[1.08] tracking-tight drop-shadow-[0_3px_14px_rgba(0,0,0,0.85)]">
                   FLAT{' '}
                   <span className="bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400 bg-clip-text text-transparent">
                     30% OFF
                   </span>{' '}
-                  on 3-Month Plans
+                  on 3 Months Together
                 </h2>
-                <p className="text-lg sm:text-xl font-bold text-emerald-300">
-                  + 15 Days FREE Extra (105 Days Total!) on Any 3-Month Package
+                <p className="text-lg sm:text-xl font-bold text-emerald-300 drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
+                  Book 3 Months Together &amp; Get +15 Days FREE Extra (105 Days Total!)
                 </p>
               </div>
 
-              <p className="text-sm sm:text-base text-slate-200/90 leading-relaxed max-w-2xl">
+              <p className="text-sm sm:text-base text-white/95 leading-relaxed max-w-2xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] font-medium">
                 Kickstart 2027 with higher marketplace sales and lower ACoS. Book{' '}
-                <strong className="text-amber-200">any 3-month package and get flat 30% OFF + 15 Days FREE Extra</strong> across Amazon, Flipkart,
-                Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy — including a free store audit and dedicated account manager.
+                <strong className="text-amber-200">all 3 months together in one single bundle to get Flat 30% OFF + 15 Days FREE Extra</strong> across Amazon, Flipkart,
+                Myntra, Meesho, Shopify, Blinkit, Zepto, AJIO, or Etsy.{' '}
+                <span className="text-amber-200 font-semibold">(Valid on 3-month upfront bundle only — not on 1-month plans.)</span>
               </p>
 
               {/* Eligible Platforms Pills */}
@@ -265,22 +266,37 @@ export function HomeFestiveSaleSection({ onClaimPopup }: HomeFestiveSaleSectionP
                   </span>
                 </div>
 
-                {/* 3-Month + 15 Days FREE Visual Breakdown matching reference */}
-                <div className="flex items-center gap-1.5 text-center">
-                  {['Mo 1', 'Mo 2', 'Mo 3'].map((m) => (
-                    <React.Fragment key={m}>
-                      <div className="flex-1 rounded-xl bg-gradient-to-b from-[#E11D48] via-[#DC2626] to-[#B91C1C] border border-red-300/35 py-2.5 px-1 shadow-md">
-                        <p className="text-[9px] font-bold text-rose-100 uppercase">{m}</p>
-                        <p className="text-lg sm:text-xl font-black text-white leading-none mt-0.5">30%</p>
-                        <p className="text-[8px] font-black text-amber-200 uppercase mt-0.5">OFF</p>
-                      </div>
-                      <span className="text-[#FACC15] font-black text-xs select-none">+</span>
-                    </React.Fragment>
-                  ))}
-                  <div className="flex-1 rounded-xl bg-gradient-to-b from-emerald-400 to-teal-600 border border-emerald-200/70 py-2.5 px-1 shadow-md">
-                    <p className="text-[9px] font-black text-slate-950 uppercase">Bonus</p>
-                    <p className="text-lg sm:text-xl font-black text-slate-950 leading-none mt-0.5">+15d</p>
-                    <p className="text-[8px] font-black text-slate-950 uppercase mt-0.5">FREE</p>
+                {/* 3-Month Upfront Bundle Eligibility Strip */}
+                <div className="rounded-xl bg-amber-400/15 border border-amber-300/45 px-3 py-2 text-center">
+                  <p className="text-[11px] font-extrabold text-[#FDE047]">
+                    Book 3 Months Together — Not Valid on 1-Month Plans
+                  </p>
+                </div>
+
+                {/* Unified 3-Month Bundle + 15 Days FREE Visual (NOT month-by-month) */}
+                <div className="flex items-center gap-2 text-center">
+                  <div className="flex-[1.35] rounded-2xl bg-gradient-to-b from-[#E11D48] via-[#DC2626] to-[#B91C1C] border border-red-300/40 py-3.5 px-2.5 shadow-md">
+                    <p className="text-[9px] font-extrabold text-amber-200 uppercase tracking-wider">
+                      3 Months Together
+                    </p>
+                    <p className="text-2xl sm:text-[1.65rem] font-black text-white leading-none mt-1">
+                      30% OFF
+                    </p>
+                    <p className="text-[9px] font-bold text-rose-100 uppercase mt-1">
+                      Upfront Bundle
+                    </p>
+                  </div>
+                  <span className="text-[#FACC15] font-black text-base select-none">+</span>
+                  <div className="flex-1 rounded-2xl bg-gradient-to-b from-emerald-400 to-teal-600 border border-emerald-200/80 py-3.5 px-2 shadow-md">
+                    <p className="text-[9px] font-black text-slate-950 uppercase tracking-wider">
+                      Bonus Extra
+                    </p>
+                    <p className="text-2xl sm:text-[1.65rem] font-black text-slate-950 leading-none mt-1">
+                      +15 Days
+                    </p>
+                    <p className="text-[9px] font-black text-slate-950 uppercase mt-1">
+                      FREE (105d)
+                    </p>
                   </div>
                 </div>
 
