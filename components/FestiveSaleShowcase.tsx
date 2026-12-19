@@ -18,14 +18,14 @@ import {
 const SALE_END_TIMESTAMP = new Date('2027-01-05T23:59:59+05:30').getTime();
 
 export const SALE_PLATFORMS = [
-  { name: 'Amazon', slug: '/amazon-seller-account-management-services', logo: '/ecommerce-logos/amazon.svg' },
-  { name: 'Flipkart', slug: '/flipkart-account-management-services', logo: '/ecommerce-logos/flipkart.svg' },
-  { name: 'Myntra', slug: '/myntra-account-management-services', logo: '/ecommerce-logos/myntra.svg' },
-  { name: 'Meesho', slug: '/meesho-account-management-services', logo: '/ecommerce-logos/meesho.svg' },
+  { name: 'Amazon', slug: '/amazon-seller-account-management-services', logo: '/header-img/Amazon-logo.webp' },
+  { name: 'Flipkart', slug: '/flipkart-account-management-services', logo: '/flipkart-logo.webp' },
+  { name: 'Myntra', slug: '/myntra-account-management-services', logo: '/header-img/Myntra-logo.png' },
+  { name: 'Meesho', slug: '/meesho-account-management-services', logo: '/header-img/Meesho Logo.webp' },
   { name: 'Shopify', slug: '/shopify-store-management-services', logo: '/header-img/shopify_logo.png' },
-  { name: 'Blinkit', slug: '/blinkit-seller-account-management-services', logo: '/ecommerce-logos/blinkit.svg' },
-  { name: 'Zepto', slug: '/contact-us', logo: '/ecommerce-logos/zepto.svg' },
-  { name: 'AJIO', slug: '/contact-us', logo: '/ecommerce-logos/ajio.svg' },
+  { name: 'Blinkit', slug: '/blinkit-seller-account-management-services', logo: '/header-img/Blinkit-logo.svg' },
+  { name: 'Zepto', slug: '/contact-us', logo: '/header-img/zepto-logo.webp' },
+  { name: 'AJIO', slug: '/contact-us', logo: '/header-img/Ajio logo.png' },
   { name: 'Etsy', slug: '/etsy-account-management-services', logo: '/header-img/Etsy-logo.png' },
 ];
 

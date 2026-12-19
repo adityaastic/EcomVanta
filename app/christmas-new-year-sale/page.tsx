@@ -45,7 +45,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
     id: 'Amazon Account Management',
     name: 'Amazon Account Management',
     tagline: 'Seller Central & FBA Scaling',
-    logo: '/ecommerce-logos/amazon.svg',
+    logo: '/header-img/Amazon-logo.webp',
     href: '/amazon-seller-account-management-services',
     highlights: ['Listing SEO & A+ Content', 'PPC & ACoS Optimization', 'Account Health & Buy Box'],
   },
@@ -53,7 +53,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
     id: 'Flipkart Account Management',
     name: 'Flipkart Account Management',
     tagline: 'F-Assured & PLA Growth',
-    logo: '/ecommerce-logos/flipkart.svg',
+    logo: '/flipkart-logo.webp',
     href: '/flipkart-account-management-services',
     highlights: ['Catalog & Quality Score', 'PLA Campaigns & Promotions', 'Returns & Claims Recovery'],
   },
@@ -61,7 +61,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
     id: 'Myntra Account Management',
     name: 'Myntra Account Management',
     tagline: 'Fashion Brand Scaling & EORS',
-    logo: '/ecommerce-logos/myntra.svg',
+    logo: '/header-img/Myntra-logo.png',
     href: '/myntra-account-management-services',
     highlights: ['Partner Portal & Style Tagging', 'PLA Ads & Visibility Boost', 'Size Charts & Return Reduction'],
   },
@@ -69,7 +69,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
     id: 'Meesho Account Management',
     name: 'Meesho Account Management',
     tagline: 'High-Volume Order Scaling',
-    logo: '/ecommerce-logos/meesho.svg',
+    logo: '/header-img/Meesho Logo.webp',
     href: '/meesho-account-management-services',
     highlights: ['Catalog Optimization & Pricing', 'Meesho Ads ROI Management', 'RTO & Claims Protection'],
   },
@@ -85,7 +85,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
     id: 'Blinkit Account Management',
     name: 'Blinkit Account Management',
     tagline: '10-Minute Quick Commerce',
-    logo: '/ecommerce-logos/blinkit.svg',
+    logo: '/header-img/Blinkit-logo.svg',
     href: '/blinkit-seller-account-management-services',
     highlights: ['Onboarding & Dark Store POs', 'Inventory Fill Rate Tracking', 'Search Ads & Promo Calendar'],
   },
@@ -93,7 +93,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
     id: 'Zepto Account Management',
     name: 'Zepto Account Management',
     tagline: 'PO, ASN & GRN Execution',
-    logo: '/ecommerce-logos/zepto.svg',
+    logo: '/header-img/zepto-logo.webp',
     href: '/blogs/zepto-seller-registration-guide',
     highlights: ['Brand Portal & Catalogue Setup', 'City-wise Replenishment Sync', 'GRN & Payout Reconciliation'],
   },
@@ -101,7 +101,7 @@ const ELIGIBLE_SERVICES: EligibleService[] = [
     id: 'AJIO Account Management',
     name: 'AJIO Account Management',
     tagline: 'JIT & Dropship Fashion Growth',
-    logo: '/ecommerce-logos/ajio.svg',
+    logo: '/header-img/Ajio logo.png',
     href: '/blogs/how-to-sell-on-ajio-seller-registration-guide',
     highlights: ['Seller Central Onboarding', 'Attribute & Lookbook Compliance', 'All Stars & Big Bold Sale Prep'],
   },
@@ -491,12 +491,12 @@ export default function ChristmasNewYearSalePage() {
                     }`}
                   >
                     <div className="space-y-4">
-                      <div className="flex items-start justify-between gap-3">
-                        <div className="w-14 h-14 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center p-2.5 shrink-0">
+                      <div className="flex items-center justify-between gap-3">
+                        <div className="w-14 h-14 flex items-center justify-center shrink-0">
                           <img
                             src={srv.logo}
                             alt={srv.name}
-                            className="w-full h-full object-contain"
+                            className="w-full h-full object-contain rounded-xl"
                           />
                         </div>
                         <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-red-600 to-amber-600 text-white text-[11px] font-black uppercase tracking-wide shadow-xs">
