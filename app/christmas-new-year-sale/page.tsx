@@ -261,7 +261,7 @@ export default function ChristmasNewYearSalePage() {
     <>
       <Header onOpenPopup={() => setPopupOpen(true)} />
 
-      <main className="min-h-screen pt-[88px] md:pt-[130px] bg-white">
+      <main className="min-h-screen pt-[80px] md:pt-[114px] bg-white">
         {/* Top Animated SALE • SALE • SALE Ticker */}
         <SaleMarqueeRibbon href="#claim-offer" />
 
