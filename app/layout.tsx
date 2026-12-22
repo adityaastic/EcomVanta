@@ -5,6 +5,7 @@ import { getLatestContentFromCloud } from "@/lib/cms";
 import { CmsProvider } from "@/lib/useCmsContent";
 import { buildNextMetadataForRoute } from "@/lib/seoServer";
 import SeoJsonLd from "@/components/SeoJsonLd";
+import SnowfallOverlay from "@/components/SnowfallOverlay";
 
 const sora = Sora({
   subsets: ["latin"],
@@ -148,6 +149,7 @@ export default async function RootLayout({
         )}
         <CmsProvider initialContent={initialContent}>
           {children}
+          <SnowfallOverlay />
         </CmsProvider>
       </body>
     </html>

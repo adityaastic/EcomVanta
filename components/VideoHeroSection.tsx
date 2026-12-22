@@ -49,6 +49,7 @@ export default function VideoHeroSection({
   return (
     <section
       id="home"
+      data-snow-theme="dark"
       className="relative w-full mt-[88px] md:mt-[130px] aspect-video sm:aspect-auto sm:h-[480px] md:h-[560px] lg:h-[640px] xl:h-[720px] overflow-hidden bg-black"
     >
       {/* Fallback Poster Background while video loads (for YouTube) */}

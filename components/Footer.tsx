@@ -3,6 +3,9 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useCmsContent } from '@/lib/useCmsContent';
+import FooterSnowman from '@/components/FooterSnowman';
+import FooterChristmasTree from '@/components/FooterChristmasTree';
+import FooterFrostEdge from '@/components/FooterFrostEdge';
 import { 
   MapPin, 
   Mail, 
@@ -70,17 +73,43 @@ export default function Footer() {
   const address = contactFooter.officeAddress || 'New Delhi, India';
 
   return (
-    <footer className="bg-[#07101E] text-white pt-16 pb-8 relative overflow-hidden border-t border-slate-800">
-      {/* Background radial glow */}
-      <div className="absolute top-0 right-10 w-[500px] h-[500px] bg-[#0066FF]/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-10 w-[500px] h-[500px] bg-[#00C2FF]/10 rounded-full blur-3xl pointer-events-none" />
+    <footer
+      data-snow-theme="dark"
+      className="bg-[#07101E] text-white pt-16 pb-8 relative overflow-x-clip border-t border-slate-800"
+    >
+      {/* Crystalline hoarfrost ice fringe along the top edge of the footer */}
+      <FooterFrostEdge />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      {/* Festive Snowman perched at bottom-left of the footer */}
+      <FooterSnowman />
+
+      {/* Festive illuminated Christmas Tree at bottom-right of the footer */}
+      <FooterChristmasTree />
+
+      {/* Background radial glow (clipped inside footer bounds) */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div className="absolute top-0 right-10 w-[500px] h-[500px] bg-[#0066FF]/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-10 w-[500px] h-[500px] bg-[#00C2FF]/10 rounded-full blur-3xl pointer-events-none" />
+      </div>
+
+      <div className="ev-footer-container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
           
           {/* Column 1: Brand & About */}
           <div className="space-y-5">
-            <Link href="/" className="inline-block bg-white p-3 rounded-2xl shadow-xl shadow-blue-500/10 transition-transform duration-300 hover:scale-102">
+            <Link href="/" className="relative inline-block bg-white p-3 rounded-2xl shadow-xl shadow-blue-500/10 transition-transform duration-300 hover:scale-102">
+              {/* Festive Santa Cap perched on top-left of footer EcomVanta logo */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/festive/santa-cap.webp"
+                alt=""
+                aria-hidden="true"
+                width={320}
+                height={297}
+                loading="lazy"
+                decoding="async"
+                className="pointer-events-none select-none absolute -top-5 -left-3 w-12 h-auto z-10 -rotate-6 drop-shadow-[0_3px_6px_rgba(0,0,0,0.4)]"
+              />
               <img 
                 src={logoSrc} 
                 alt={siteName} 
@@ -302,6 +331,30 @@ export default function Footer() {
           <ArrowUp className="w-5 h-5" />
         </button>
       )}
+      <style>{`
+        @media (max-width: 1679px) and (min-width: 1280px) {
+          .ev-footer-container {
+            padding-left: clamp(148px, 11.4vw, 192px) !important;
+            padding-right: clamp(220px, 16.5vw, 276px) !important;
+          }
+        }
+        @media (max-width: 1279px) and (min-width: 1025px) {
+          .ev-footer-container {
+            padding-left: 118px !important;
+            padding-right: 196px !important;
+          }
+        }
+        @media (max-width: 1024px) {
+          .ev-footer-container {
+            padding-bottom: 150px !important;
+          }
+        }
+        @media (max-width: 640px) {
+          .ev-footer-container {
+            padding-bottom: 122px !important;
+          }
+        }
+      `}</style>
     </footer>
   );
 }

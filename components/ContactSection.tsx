@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import SnowDriftIcicleEdge from '@/components/SnowDriftIcicleEdge';
 import { 
   CheckCircle2, 
   Loader2,
@@ -73,7 +74,19 @@ export default function ContactSection({ sourcePage = 'Website Lead Section' }: 
   };
 
   return (
-    <section className="relative py-16 lg:py-24 overflow-hidden bg-[#07101E] text-white border-t border-slate-800">
+    <>
+      {/* Festive Snowdrift Ridge with Christmas Tree, Snowman & Running Santa Sleigh */}
+      <div
+        aria-hidden="true"
+        className="relative w-full bg-white h-28 sm:h-40 lg:h-48 overflow-visible pointer-events-none select-none z-20"
+      >
+        <SnowDriftIcicleEdge />
+      </div>
+
+      <section
+        data-snow-theme="dark"
+        className="relative pt-20 pb-16 lg:pt-28 lg:pb-24 overflow-hidden bg-[#07101E] text-white"
+      >
       {/* Background ambient lighting effects */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <div className="absolute inset-0 bg-gradient-to-tr from-[#07101E] via-[#0B1B36] to-[#07101E]" />
@@ -307,6 +320,7 @@ export default function ContactSection({ sourcePage = 'Website Lead Section' }: 
         </div>
       </div>
     </section>
+    </>
   );
 }
 

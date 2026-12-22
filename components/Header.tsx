@@ -85,8 +85,18 @@ export default function Header({ onOpenPopup }: HeaderProps) {
         {/* Main Navigation Header */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center gap-4 xl:gap-6 h-20">
-            {/* Brand Logo */}
-            <Link href="/" className="shrink-0 flex items-center py-2 group">
+            {/* Brand Logo with Festive Santa Cap */}
+            <Link href="/" className="relative shrink-0 flex items-center py-2 group">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/festive/santa-cap.webp"
+                alt=""
+                aria-hidden="true"
+                width={320}
+                height={297}
+                decoding="async"
+                className="pointer-events-none select-none absolute -top-0.5 left-[14%] w-7 sm:w-8 md:w-9 h-auto z-10 -rotate-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] transition-transform duration-300 group-hover:scale-105"
+              />
               <img 
                 src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
                 alt={branding.siteName || 'EcomVanta'} 
@@ -451,11 +461,23 @@ export default function Header({ onOpenPopup }: HeaderProps) {
         }`}
       >
         <div className="flex justify-between items-center pb-6 border-b border-slate-100">
-          <img 
-            src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
-            alt={branding.siteName || 'EcomVanta'} 
-            className="h-13 w-auto object-contain max-w-[200px]"
-          />
+          <div className="relative inline-flex items-center">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/festive/santa-cap.webp"
+              alt=""
+              aria-hidden="true"
+              width={320}
+              height={297}
+              decoding="async"
+              className="pointer-events-none select-none absolute -top-2.5 left-[14%] w-8 h-auto z-10 -rotate-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]"
+            />
+            <img 
+              src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
+              alt={branding.siteName || 'EcomVanta'} 
+              className="h-13 w-auto object-contain max-w-[200px]"
+            />
+          </div>
           <button 
             onClick={() => setMobileMenuOpen(false)}
             className="p-2 text-slate-600 hover:text-[#0066FF] rounded-full hover:bg-blue-50"
