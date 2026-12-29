@@ -14,7 +14,6 @@ import {
   Store, 
   ShoppingBag,
   ArrowRight,
-  Sparkles,
   Download,
   FileText,
   Star,
@@ -72,12 +71,6 @@ export default function Header({ onOpenPopup }: HeaderProps) {
               >
                 Sitemap
               </a>
-              <Link
-                href="/christmas-new-year-sale"
-                className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gradient-to-r from-red-600 to-amber-500 text-white text-[11px] font-black border border-amber-300/40 shadow-sm hover:brightness-110 transition-all"
-              >
-                <Sparkles className="w-3 h-3 shrink-0" /> SALE: 30% OFF + 15d FREE (3 Months Together) &rarr;
-              </Link>
             </div>
           </div>
         </div>
@@ -85,18 +78,8 @@ export default function Header({ onOpenPopup }: HeaderProps) {
         {/* Main Navigation Header */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center gap-4 xl:gap-6 h-20">
-            {/* Brand Logo with Festive Santa Cap */}
-            <Link href="/" className="relative shrink-0 flex items-center py-2 group">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/festive/santa-cap.webp"
-                alt=""
-                aria-hidden="true"
-                width={320}
-                height={297}
-                decoding="async"
-                className="pointer-events-none select-none absolute -top-0.5 left-[14%] w-7 sm:w-8 md:w-9 h-auto z-10 -rotate-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] transition-transform duration-300 group-hover:scale-105"
-              />
+            {/* Brand Logo */}
+            <Link href="/" className="shrink-0 flex items-center py-2 group">
               <img 
                 src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
                 alt={branding.siteName || 'EcomVanta'} 
@@ -461,23 +444,11 @@ export default function Header({ onOpenPopup }: HeaderProps) {
         }`}
       >
         <div className="flex justify-between items-center pb-6 border-b border-slate-100">
-          <div className="relative inline-flex items-center">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/festive/santa-cap.webp"
-              alt=""
-              aria-hidden="true"
-              width={320}
-              height={297}
-              decoding="async"
-              className="pointer-events-none select-none absolute -top-2.5 left-[14%] w-8 h-auto z-10 -rotate-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]"
-            />
-            <img 
-              src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
-              alt={branding.siteName || 'EcomVanta'} 
-              className="h-13 w-auto object-contain max-w-[200px]"
-            />
-          </div>
+          <img 
+            src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
+            alt={branding.siteName || 'EcomVanta'} 
+            className="h-13 w-auto object-contain max-w-[200px]"
+          />
           <button 
             onClick={() => setMobileMenuOpen(false)}
             className="p-2 text-slate-600 hover:text-[#0066FF] rounded-full hover:bg-blue-50"
@@ -620,15 +591,6 @@ export default function Header({ onOpenPopup }: HeaderProps) {
           </a>
 
           <div className="pt-4 space-y-2.5">
-            <Link
-              href="/christmas-new-year-sale"
-              onClick={() => setMobileMenuOpen(false)}
-              className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 text-white font-black text-sm shadow-lg shadow-red-600/25"
-            >
-              <Sparkles className="w-4 h-4" />
-              <span>Festive Sale — 30% OFF + 15d FREE</span>
-            </Link>
-
             {branding.showCatalogInHeader !== false && (
               <a
                 href={branding.catalogPdfUrl || '/contact-us'}
