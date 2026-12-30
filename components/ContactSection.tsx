@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { NewYearCelebrationDivider } from '@/components/NewYearDecorations';
 import { 
   CheckCircle2, 
   Loader2,
@@ -74,11 +73,7 @@ export default function ContactSection({ sourcePage = 'Website Lead Section' }: 
   };
 
   return (
-    <>
-      {/* Festive New Year 2027 Celebration Bunting & Emblem Divider */}
-      <NewYearCelebrationDivider />
-
-      <section className="relative py-16 lg:py-24 overflow-hidden bg-[#07101E] text-white border-t border-amber-400/20">
+    <section className="relative py-16 lg:py-24 overflow-hidden bg-[#07101E] text-white border-t border-slate-800">
       {/* Background ambient lighting effects */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <div className="absolute inset-0 bg-gradient-to-tr from-[#07101E] via-[#0B1B36] to-[#07101E]" />
@@ -312,7 +307,6 @@ export default function ContactSection({ sourcePage = 'Website Lead Section' }: 
         </div>
       </div>
     </section>
-    </>
   );
 }
 
