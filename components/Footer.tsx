@@ -83,7 +83,7 @@ export default function Footer() {
         aria-hidden="true"
         loading="lazy"
         decoding="async"
-        className="absolute right-0 top-0 h-full w-full lg:w-2/3 object-cover object-right opacity-[0.16] mix-blend-screen pointer-events-none select-none"
+        className="absolute right-0 top-0 h-full w-full lg:w-2/3 object-cover object-right opacity-[0.20] mix-blend-screen pointer-events-none select-none animate-ny-kenburns"
       />
 
       {/* Background radial glow */}
@@ -295,8 +295,10 @@ export default function Footer() {
 
         {/* Bottom Copyright and Legal Links */}
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-300 gap-4">
-          <p>
-            {contactFooter.copyrightText || `Copyright © ${new Date().getFullYear()} ${siteName}. All rights reserved. Powering Brands. Scaling E-commerce.`}
+          <p className="flex flex-wrap items-center gap-2">
+            <span>{contactFooter.copyrightText || `Copyright © ${new Date().getFullYear()} ${siteName}. All rights reserved. Powering Brands. Scaling E-commerce.`}</span>
+            <span className="hidden sm:inline text-slate-600">•</span>
+            <span className="text-[#E5C17B] font-semibold">Wishing You a Prosperous New Year 2027</span>
           </p>
           <div className="flex items-center gap-6">
             <Link href="/disclaimer" className="hover:text-white transition-colors">Disclaimer</Link>

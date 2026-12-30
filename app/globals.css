@@ -448,8 +448,38 @@
   animation-play-state: paused;
 }
 
+/* Slow, cinematic Ken Burns motion for photographic New Year fireworks backdrops */
+@keyframes nyKenBurns {
+  0% {
+    transform: scale(1) translate3d(0%, 0%, 0);
+  }
+  100% {
+    transform: scale(1.07) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+.animate-ny-kenburns {
+  animation: nyKenBurns 26s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes nyModalIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-ny-modal-in {
+  animation: nyModalIn 0.3s ease-out both;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .animate-ny-marquee {
+  .animate-ny-marquee,
+  .animate-ny-kenburns,
+  .animate-ny-modal-in {
     animation: none !important;
   }
 }

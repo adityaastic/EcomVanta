@@ -74,10 +74,20 @@ export default function ContactSection({ sourcePage = 'Website Lead Section' }: 
 
   return (
     <section className="relative py-16 lg:py-24 overflow-hidden bg-[#07101E] text-white border-t border-slate-800">
-      {/* Background ambient lighting effects */}
+      {/* Background ambient lighting effects + subtle living photographic New Year fireworks */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <div className="absolute inset-0 bg-gradient-to-tr from-[#07101E] via-[#0B1B36] to-[#07101E]" />
-        <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-[#0066FF]/15 rounded-full blur-[150px] mix-blend-screen animate-pulse duration-10000" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#E5C17B]/45 to-transparent" />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/new-year/fireworks-backdrop.jpg"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
+          className="absolute right-0 top-0 h-full w-full lg:w-3/4 object-cover object-right opacity-[0.22] mix-blend-screen animate-ny-kenburns select-none"
+        />
+        <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-[#0066FF]/15 rounded-full blur-[150px] mix-blend-screen" />
         <div className="absolute top-1/3 -right-40 w-[500px] h-[500px] bg-[#00C2FF]/15 rounded-full blur-[130px] mix-blend-screen" />
         <div className="absolute -bottom-40 left-1/3 w-[600px] h-[600px] bg-[#0066FF]/15 rounded-full blur-[160px] mix-blend-screen" />
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:4rem_4rem]" />
@@ -89,10 +99,16 @@ export default function ContactSection({ sourcePage = 'Website Lead Section' }: 
           {/* Left Column: Information & Value Pillars */}
           <div className="lg:col-span-5 space-y-8">
             <div>
-              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 backdrop-blur-md border border-cyan-500/20 text-[#00C2FF] text-xs font-bold shadow-inner">
-                <span className="w-2 h-2 rounded-full bg-[#00C2FF] animate-ping" />
-                Connect With Us
-              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 backdrop-blur-md border border-cyan-500/20 text-[#00C2FF] text-xs font-bold shadow-inner">
+                  <span className="w-2 h-2 rounded-full bg-[#00C2FF] animate-ping" />
+                  Connect With Us
+                </span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#E5C17B]/12 border border-[#E5C17B]/35 text-[#F3D382] text-[11px] font-bold">
+                  <Sparkles className="w-3 h-3 text-[#E5C17B]" />
+                  New Year 2027
+                </span>
+              </div>
 
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-black mt-4 leading-tight text-white tracking-tight">
                 Scale Your Marketplace <br />

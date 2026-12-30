@@ -109,7 +109,7 @@ export function NewYearCelebrationBanner({ onOpenPopup }: NewYearCelebrationBann
             aria-hidden="true"
             loading="eager"
             decoding="async"
-            className="absolute inset-0 w-full h-full object-cover object-right opacity-90 pointer-events-none select-none"
+            className="absolute inset-0 w-full h-full object-cover object-right opacity-90 pointer-events-none select-none animate-ny-kenburns"
           />
 
           {/* Smooth architectural navy gradient so left typography stays crisp & calm */}

@@ -551,6 +551,16 @@ export default function HomePage() {
 
             {/* AUDIT CTA BANNER */}
             <div className="rounded-3xl bg-gradient-to-r from-[#081325] via-[#004ecc] to-[#0066FF] text-white p-8 sm:p-12 shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
+              {/* Subtle photographic New Year fireworks sheen */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/new-year/fireworks-backdrop.jpg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                decoding="async"
+                className="absolute inset-0 w-full h-full object-cover object-right opacity-[0.18] mix-blend-screen pointer-events-none select-none animate-ny-kenburns"
+              />
               <div className="absolute right-0 top-0 w-96 h-96 bg-[#00C2FF]/20 rounded-full blur-3xl pointer-events-none" />
               
               <div className="space-y-2 text-center md:text-left z-10">
@@ -824,6 +834,16 @@ export default function HomePage() {
             <section className="py-20 bg-white">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="rounded-[2.5rem] bg-gradient-to-r from-[#081325] via-[#091E3A] to-[#0052CC] text-white p-8 sm:p-12 lg:p-16 shadow-2xl border border-blue-900/60 relative overflow-hidden">
+                  {/* Subtle photographic New Year fireworks sheen */}
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/new-year/fireworks-backdrop.jpg"
+                    alt=""
+                    aria-hidden="true"
+                    loading="lazy"
+                    decoding="async"
+                    className="absolute inset-0 w-full h-full object-cover object-right opacity-[0.16] mix-blend-screen pointer-events-none select-none animate-ny-kenburns"
+                  />
                   <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#00C2FF]/15 rounded-full blur-[120px] pointer-events-none" />
                   
                   <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
@@ -911,6 +931,16 @@ export default function HomePage() {
           <section className="py-20 bg-gradient-to-b from-white via-slate-50/70 to-white border-t border-slate-100">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="bg-gradient-to-br from-[#081325] via-[#0B1E36] to-[#07101E] rounded-3xl p-8 sm:p-12 lg:p-14 text-white shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-10 items-center border border-blue-900/40 relative overflow-hidden">
+                {/* Subtle photographic New Year fireworks sheen */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/new-year/fireworks-backdrop.jpg"
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  decoding="async"
+                  className="absolute inset-0 w-full h-full object-cover object-right opacity-[0.18] mix-blend-screen pointer-events-none select-none animate-ny-kenburns"
+                />
                 <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-[#00C2FF]/10 rounded-full blur-[120px] pointer-events-none" />
                 
                 <div className="lg:col-span-4 flex justify-center">

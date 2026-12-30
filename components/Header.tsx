@@ -39,6 +39,24 @@ export default function Header({ onOpenPopup }: HeaderProps) {
   return (
     <>
       <header className="fixed top-0 left-0 right-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-[0_4px_20px_rgba(0,102,255,0.06)] border-b border-slate-100 transition-all duration-300">
+        {/* Subtle champagne-gold hairline accent at top of site */}
+        <div
+          aria-hidden="true"
+          className="h-[2px] w-full bg-gradient-to-r from-[#081325] via-[#E5C17B]/75 to-[#081325]"
+        />
+
+        {/* Mobile slim New Year 2027 bar */}
+        <div className="md:hidden bg-[#081325] text-center py-1 px-3 border-b border-slate-800/80">
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent('ev-open-ny-greeting'))}
+            className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#F3D382] tracking-wide cursor-pointer"
+          >
+            <Sparkles className="w-3 h-3 text-[#E5C17B] shrink-0" />
+            <span>Happy New Year 2027 — Team EcomVanta</span>
+          </button>
+        </div>
+
         {/* Top bar */}
         <div className="bg-[#081325] text-xs text-slate-300 py-2 hidden md:block border-b border-slate-800/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center gap-4">
@@ -74,11 +92,9 @@ export default function Header({ onOpenPopup }: HeaderProps) {
               </a>
               <button
                 type="button"
-                onClick={() =>
-                  window.dispatchEvent(new CustomEvent('ev-launch-fireworks', { detail: { count: 2 } }))
-                }
+                onClick={() => window.dispatchEvent(new CustomEvent('ev-open-ny-greeting'))}
                 className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#E5C17B]/12 text-[#F3D382] text-[11px] font-semibold border border-[#E5C17B]/35 hover:bg-[#E5C17B]/20 transition-colors cursor-pointer"
-                title="Happy New Year 2027"
+                title="View Happy New Year 2027 Greeting"
               >
                 <Sparkles className="w-3 h-3 text-[#E5C17B] shrink-0" />
                 <span>Happy New Year 2027</span>

@@ -11,6 +11,7 @@ import ClientReviewsSlider from '@/components/ClientReviewsSlider';
 import FaqAccordion from '@/components/FaqAccordion';
 import ContactSection from '@/components/ContactSection';
 import EcommercePlatformsSlider from '@/components/EcommercePlatformsSlider';
+import { NewYearMarqueeRibbon } from '@/components/NewYearBanner';
 import { useCmsContent } from '@/lib/useCmsContent';
 import { SERVICES_DATABASE } from '@/lib/serviceData';
 import { ArrowRight } from 'lucide-react';
@@ -141,12 +142,14 @@ export default function ServicePageClient({ fixedSlug }: { fixedSlug?: string })
     <>
       <Header onOpenPopup={() => setPopupOpen(true)} />
 
-      <main className="min-h-screen pt-20 bg-white">
-        
+      <main className="min-h-screen pt-[108px] md:pt-[118px] bg-white">
+        {/* Subtle site-wide New Year 2027 Celebration Ribbon */}
+        <NewYearMarqueeRibbon />
+
         {/* HERO SECTION */}
         <section className="relative py-16 lg:py-24 bg-gradient-to-b from-blue-50/50 via-white to-white border-b border-gray-100 overflow-hidden">
           <div className="absolute top-10 right-10 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-10 w-96 h-96 bg-cyan-400/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-10 w-96 h-96 bg-[#E5C17B]/12 rounded-full blur-3xl pointer-events-none" />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">

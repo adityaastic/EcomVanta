@@ -6,6 +6,7 @@ import { CmsProvider } from "@/lib/useCmsContent";
 import { buildNextMetadataForRoute } from "@/lib/seoServer";
 import SeoJsonLd from "@/components/SeoJsonLd";
 import NewYearFireworksOverlay from "@/components/NewYearFireworksOverlay";
+import NewYearWelcomeModal from "@/components/NewYearWelcomeModal";
 
 const sora = Sora({
   subsets: ["latin"],
@@ -150,6 +151,7 @@ export default async function RootLayout({
         <CmsProvider initialContent={initialContent}>
           {children}
           <NewYearFireworksOverlay />
+          <NewYearWelcomeModal />
         </CmsProvider>
       </body>
     </html>
