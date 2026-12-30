@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useCmsContent } from '@/lib/useCmsContent';
+import { FooterNewYearFireworks, NewYearFairyLightGarland } from '@/components/NewYearDecorations';
 import { 
   MapPin, 
   Mail, 
@@ -70,7 +71,11 @@ export default function Footer() {
   const address = contactFooter.officeAddress || 'New Delhi, India';
 
   return (
-    <footer className="bg-[#07101E] text-white pt-16 pb-8 relative overflow-hidden border-t border-slate-800">
+    <footer className="bg-[#07101E] text-white pt-16 pb-8 relative overflow-hidden border-t border-amber-400/25">
+      {/* New Year 2027 Golden Fairy-Light Garland & Ambient Firework Starbursts */}
+      <NewYearFairyLightGarland variant="footer" />
+      <FooterNewYearFireworks />
+
       {/* Background radial glow */}
       <div className="absolute top-0 right-10 w-[500px] h-[500px] bg-[#0066FF]/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-10 w-[500px] h-[500px] bg-[#00C2FF]/10 rounded-full blur-3xl pointer-events-none" />
@@ -80,7 +85,13 @@ export default function Footer() {
           
           {/* Column 1: Brand & About */}
           <div className="space-y-5">
-            <Link href="/" className="inline-block bg-white p-3 rounded-2xl shadow-xl shadow-blue-500/10 transition-transform duration-300 hover:scale-102">
+            <Link href="/" className="relative inline-block bg-white p-3 rounded-2xl shadow-xl shadow-blue-500/10 transition-transform duration-300 hover:scale-102">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none select-none absolute -top-2.5 -right-2.5 px-2 py-0.5 rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 text-[#081325] text-[10px] font-black leading-tight shadow-md border border-white/80 rotate-6"
+              >
+                ✨ 2027
+              </span>
               <img 
                 src={logoSrc} 
                 alt={siteName} 

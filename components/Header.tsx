@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useCmsContent } from '@/lib/useCmsContent';
+import { NewYearFairyLightGarland } from '@/components/NewYearDecorations';
 import { 
   Mail, 
   Phone, 
@@ -14,6 +15,7 @@ import {
   Store, 
   ShoppingBag,
   ArrowRight,
+  Sparkles,
   Download,
   FileText,
   Star,
@@ -71,6 +73,17 @@ export default function Header({ onOpenPopup }: HeaderProps) {
               >
                 Sitemap
               </a>
+              <button
+                type="button"
+                onClick={() =>
+                  window.dispatchEvent(new CustomEvent('ev-launch-fireworks', { detail: { count: 4 } }))
+                }
+                className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 text-slate-950 text-[11px] font-black border border-amber-200/70 shadow-sm hover:brightness-105 transition-all cursor-pointer"
+                title="Click to launch New Year 2027 fireworks!"
+              >
+                <Sparkles className="w-3 h-3 shrink-0" />
+                <span>Happy New Year 2027!</span>
+              </button>
             </div>
           </div>
         </div>
@@ -78,13 +91,19 @@ export default function Header({ onOpenPopup }: HeaderProps) {
         {/* Main Navigation Header */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center gap-4 xl:gap-6 h-20">
-            {/* Brand Logo */}
-            <Link href="/" className="shrink-0 flex items-center py-2 group">
+            {/* Brand Logo with Festive New Year 2027 Badge */}
+            <Link href="/" className="relative shrink-0 flex items-center py-2 group">
               <img 
                 src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
                 alt={branding.siteName || 'EcomVanta'} 
                 className="h-12 sm:h-14 md:h-15 w-auto object-contain max-w-[175px] xl:max-w-[210px] transition-transform duration-300 group-hover:scale-102"
               />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none select-none absolute top-1 -right-2.5 px-1.5 py-0.5 rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 text-[#081325] text-[9px] font-black leading-none tracking-tight shadow-sm border border-white/80 rotate-6"
+              >
+                ✨2027
+              </span>
             </Link>
 
             {/* Desktop Navigation */}
@@ -427,6 +446,9 @@ export default function Header({ onOpenPopup }: HeaderProps) {
             </button>
           </div>
         </div>
+
+        {/* Festive New Year 2027 Twinkling Fairy-Light Garland */}
+        <NewYearFairyLightGarland variant="header" />
       </header>
 
       {/* Mobile Drawer Overlay */}
@@ -444,11 +466,19 @@ export default function Header({ onOpenPopup }: HeaderProps) {
         }`}
       >
         <div className="flex justify-between items-center pb-6 border-b border-slate-100">
-          <img 
-            src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
-            alt={branding.siteName || 'EcomVanta'} 
-            className="h-13 w-auto object-contain max-w-[200px]"
-          />
+          <div className="relative inline-flex items-center">
+            <img 
+              src={branding.headerLogo || '/images/ecomvanta-logo.png'} 
+              alt={branding.siteName || 'EcomVanta'} 
+              className="h-13 w-auto object-contain max-w-[200px]"
+            />
+            <span
+              aria-hidden="true"
+              className="pointer-events-none select-none absolute -top-1 -right-3 px-1.5 py-0.5 rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 text-[#081325] text-[9px] font-black leading-none shadow-sm border border-white rotate-6"
+            >
+              ✨2027
+            </span>
+          </div>
           <button 
             onClick={() => setMobileMenuOpen(false)}
             className="p-2 text-slate-600 hover:text-[#0066FF] rounded-full hover:bg-blue-50"
